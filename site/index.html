@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Balance the federal budget</title>
+<meta name="claude:search" content="An interactive United States federal budget simulator and balancing game. A person sets tax rates, chooses Social Security and Medicare reforms, moves sliders for other spending programs, tries preset plans, and watches the deficit shrink or grow against fiscal 2026 actual figures. Hovering or tapping a term such as payroll tax or value-added tax shows a definition with numbered sources. Dense white page with slate bars and a yellow block marking the deficit. Also known as a budget puzzle, deficit calculator or fiscal ship style game.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#eef1f4);--soft:light-dark(#4d5965,#a9b4bf);--line:light-dark(#d5dade,#323b44);--track:light-dark(#dfe4e8,#2d363f);--seg:light-dark(#52606d,#5d6c7a);--lock:light-dark(#101418,#8896a3);--lockink:light-dark(#fff,#101418);--y:#ffd84a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.4 Manrope,system-ui,sans-serif;font-variant-numeric:tabular-nums;overflow-x:clip}
+header,main,footer,.in{max-width:1600px;margin:auto;padding-inline:max(16px,2.2vw)}
+h1{font-size:clamp(28px,2.6vw,36px);line-height:1.05;margin:18px 0 4px;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:20px;line-height:1.2;margin:0;font-weight:800;letter-spacing:-.01em}
+p{margin:0}.soft{color:var(--soft);font-size:13px}
+a{color:inherit}
+html{scroll-padding-top:90px}
+/* picture */
+.bars{margin:12px 0;display:grid;gap:4px}
+.bars>div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:10px;align-items:center}
+.cap{line-height:1.25}.cap b{display:block;font-weight:800;font-size:16px}
+.bar{display:flex;gap:2px;height:54px}
+.bar div{background:var(--seg);color:#fff;font-size:13px;line-height:1.2;font-weight:600;padding:6px 7px;overflow:hidden;flex:none;cursor:help}
+.bar .k{background:var(--lock);color:var(--lockink)}
+.bar .gap{background:var(--y);color:#101418;font-weight:800;font-size:17px}
+.bar .tiny{padding:0;font-size:0}
+/* score */
+.score{position:sticky;top:0;z-index:5;background:var(--bg);border-block:2px solid var(--ink)}
+.in{padding-block:6px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:2px 18px;align-items:center}
+.big{background:var(--y);color:#101418;font-weight:800;font-size:22px;line-height:1.1;padding:7px 12px;grid-row:span 2;white-space:nowrap}
+.meter{height:12px;background:var(--track)}.meter i{display:block;height:100%;background:var(--ink);transition:width .25s}
+#split{font-size:13px;color:var(--soft);grid-column:2}
+.acts{grid-column:3;grid-row:1/3;display:flex;gap:6px}
+/* controls */
+.tools{display:flex;flex-wrap:wrap;gap:6px 14px;margin:10px 0 14px}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.row b{margin-right:2px;font-size:14px}
+button{font:600 13px/1.2 Manrope,system-ui,sans-serif;min-height:32px;padding:5px 10px;border:1.5px solid var(--ink);background:none;color:inherit;cursor:pointer;border-radius:3px}
+button:hover{background:var(--track)}button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:3px solid light-dark(#0a5cff,#7fb0ff);outline-offset:2px}
+.cols{display:grid;gap:28px clamp(24px,2.4vw,40px);grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.ref{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(24px,2.4vw,40px)}
+.lev{border-top:1px solid var(--line);padding:4px 0 3px}
+.t{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:baseline}
+.now{color:var(--soft);font-size:13px}
+.val{margin-left:9px;font-weight:800;white-space:nowrap}
+.eff:empty{display:none}.eff{margin-left:9px;font-size:13px;font-weight:600;color:var(--soft);white-space:nowrap;text-align:right}
+.say{font-size:13px;color:var(--soft);line-height:1.3}.say:empty{display:none}
+.warn{color:var(--ink);font-weight:600}
+.term{cursor:help;font-weight:700;text-decoration:underline dotted var(--soft) 1.5px;text-underline-offset:3px}
+.term:hover{text-decoration-color:var(--ink)}.term:focus-visible{outline:3px solid light-dark(#0a5cff,#7fb0ff);outline-offset:2px}
+.cap .term{font-weight:600}p .term,.soft .term{font-weight:inherit}
+sup{font-size:11px;line-height:0;font-weight:600;margin-left:1px}sup a{color:var(--soft);text-decoration:none;padding:2px 1px}sup a:hover{text-decoration:underline;color:var(--ink)}
+input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:20px;margin:0;background:none;cursor:pointer;display:block}
+input[type=range]::-webkit-slider-runnable-track{height:5px;background:var(--fill)}
+input[type=range]::-moz-range-track{height:5px;background:var(--fill)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;margin-top:-5.5px;border-radius:50%;background:var(--ink);border:2px solid var(--bg);box-shadow:0 0 0 1.5px var(--ink)}
+input[type=range]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;background:var(--ink);border:2px solid var(--bg);box-shadow:0 0 0 1.5px var(--ink)}
+input[type=checkbox]{width:18px;height:18px;margin:0 8px 0 0;vertical-align:-4px;accent-color:var(--seg)}
+.grp{border-top:2px solid var(--ink);padding:5px 0 3px;font-size:16px}.grp~.grp{margin-top:8px}
+.pol .term{font-weight:600}
+select{font:600 13px/1.2 Manrope,system-ui,sans-serif;width:100%;min-height:30px;margin:3px 0 2px;padding:3px 6px;border:1.5px solid var(--ink);border-radius:3px;background:var(--bg);color:inherit;cursor:pointer}
+.locked{background:var(--lock);color:var(--lockink);padding:8px 12px;margin:8px 0;font-size:14px}
+.hb{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr) 2.8em;gap:8px;align-items:center;font-size:14px;line-height:1.25}
+.hb i{display:block;height:14px;background:var(--seg);border-radius:0 3px 3px 0}.hb span:last-child{font-weight:800;text-align:right}
+.track{align-self:stretch;display:grid;align-items:center;min-height:23px;border-right:3px solid var(--y)}
+.ref p{margin:3px 0 8px}
+dl{margin:0}dl div{border-top:1px solid var(--line);padding:4px 0;display:flex;justify-content:space-between;gap:12px;font-size:14px}dd{margin:0;text-align:right;font-weight:800;flex:none}
+footer{border-top:2px solid var(--ink);margin-top:28px;padding-block:18px 40px;font-size:14px}
+.notes{columns:3 340px;column-gap:36px;margin:8px 0 24px}.notes p{break-inside:avoid;margin-bottom:9px}
+#fn{columns:3 340px;column-gap:36px;margin:8px 0 0;padding-left:26px;font-size:13px}#fn li{break-inside:avoid;margin-bottom:5px;padding-left:3px;overflow-wrap:anywhere}#fn li:target{background:var(--y);color:#101418}
+#tip{position:fixed;z-index:9;width:min(340px,calc(100vw - 24px));background:var(--bg);color:var(--ink);border:2px solid var(--ink);padding:10px 12px;font-size:14px;line-height:1.45;box-shadow:0 6px 24px #0004}
+#tip b{display:block;font-size:15px;margin-bottom:2px}#tip small{display:block;margin-top:6px;font-size:13px;color:var(--soft)}#tip[hidden]{display:none}
+@media(min-width:1180px){.cols,.ref{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:641px) and (max-width:1179px){.cols>div:first-child{grid-row:1/3}.ref>div:last-child{grid-column:1/-1}}
+@media(max-width:640px){.cols,.ref{grid-template-columns:minmax(0,1fr)}.bars>div{grid-template-columns:minmax(0,1fr);gap:2px}.cap{display:flex;justify-content:space-between}.cap b{font-size:15px}.in{grid-template-columns:minmax(0,1fr) auto;gap:5px 10px}.big{grid-row:auto;justify-self:start;font-size:19px;padding:5px 9px}.acts{grid-row:1;grid-column:2}.meter,#split{grid-column:1/-1}}
+@media(pointer:coarse){select{min-height:44px;font-size:16px}button{min-height:44px;padding-inline:12px}input[type=range]{height:44px}input[type=range]::-webkit-slider-thumb{width:24px;height:24px;margin-top:-9.5px}.lev{padding-block:8px 2px}input[type=checkbox]{width:24px;height:24px}.term{padding-block:6px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header>
+<h1>To balance the budget, find $1.99 trillion a year</h1>
+<p>In <span data-d="fy">fiscal 2026</span> the federal government spent $7.40 trillion and collected $5.40 trillion, leaving a gap worth 6.2% of <span data-d="gdp">GDP</span>. Move the levers to close the gap. Hover or tap any dotted term for a definition.</p>
+<div class="bars">
+<div><div class="cap"><span data-d="out">Spending</span><b id="sT"></b></div><div class="bar" id="sB"></div></div>
+<div><div class="cap"><span data-d="rec">Revenue</span><b id="rT"></b></div><div class="bar" id="rB"></div></div>
+</div>
+</header>
+<div class="score"><div class="in"><output class="big" id="big"></output><div class="meter"><i id="m"></i></div><div id="split"></div><div class="acts"><button id="undo">Undo</button><button id="reset">Reset</button></div></div></div>
+<main>
+<div class="tools">
+<div class="row" id="goals"><b>Goal</b><button data-g="0">Balanced budget</button><button data-g="963">Deficit of 3% of GDP</button></div>
+<div class="row" id="pre"><b>Try a plan</b></div>
+<div class="row"><button id="copy">Copy my plan</button></div>
+</div>
+<div class="cols">
+<div><h2>Social Security and Medicare</h2><p class="soft">Policies CBO has scored.<span data-c="opt"></span> Savings are for the tenth year, 2036, scaled to 2026, because most phase in slowly.</p><div id="E"></div>
+<p class="locked"><b>$1,052 billion in net interest is locked.</b> It is owed on debt already issued, so no budget vote can cut it directly. It alone is more than half the deficit.</p><div id="I"></div></div>
+<div><h2>Other programs</h2><p class="soft">Change each program's 2026 <span data-d="out">outlays</span> by a percentage.</p><div id="S"></div></div>
+<div><h2>Tax rates</h2><p class="soft">Set the rate. Yields are official estimates scaled to 2026.</p><div id="R"></div></div>
+<div class="ref">
+<div><h2>No single program is big enough</h2><p class="soft">Share of the <span data-d="def">deficit</span> closed by eliminating a program completely. The yellow line is a balanced budget.</p><div id="Z"></div></div>
+<div><h2>Benefit reforms start small</h2><p class="soft">Share of the deficit each policy closes at its CBO-tested setting, on the same scale.</p><div id="Y"></div></div>
+<div><h2>No single tax gets there easily</h2><p class="soft">The rate each tax would need alone, if every step raised as much as the first. People and companies respond, so true figures would be higher.</p><dl id="A"></dl></div>
+</div></div>
+</main>
+<footer><h2>How the numbers work</h2>
+<div class="notes">
+<p><b>Starting point.</b> Actual fiscal 2026 totals by function, October 2025 to September 2026.<span data-c="mts"></span> Customs duties were lowered by refunds of tariffs the Supreme Court struck down, about $126 billion.<span data-c="rev"></span></p>
+<p><b>Social Security and Medicare policies use CBO scores.</b> Most apply only to new retirees, so savings start near zero and keep growing for decades. The page takes the tenth-year figure, 2036, and scales it by GDP<span data-c="outl"></span> (2026 ÷ 2036 = 0.683). The Medicare age estimate dates from 2018 and covers its sixth year. Policies that overlap are simply added, which overstates the total.</p>
+<p><b>Other spending levers are arithmetic.</b> A 10% cut saves 10% of outlays. Real cuts need changes in law and usually phase in over years.</p>
+<p><b>Tax levers use published estimates.</b> They come from CBO's December 2026 options report,<span data-c="opt"></span> with tax figures largely from the Joint Committee on Taxation. Most take the 2029 yield, when the change is fully running, and scales it by projected GDP<span data-c="outl"></span> (2026 ÷ 2029 = 0.886). Moving further than CBO tested extends a straight line, and the lever says so. CBO scores income tax rates in groups of brackets, so the sliders move those groups. Payroll rate yields come from its December 2020 estimates for 2026,<span data-c="osr,ohi"></span> scaled by GDP as projected then<span data-c="b20"></span> and now. The tariff lever starts from CBO's 10% average rate, while 2026 collections were held down by refunds.</p>
+<p><b>What is left out.</b> The effect of your plan on growth, jobs and interest rates, overlap between levers, and the interest saved by borrowing less. Changes near $2 trillion, about 6% of GDP, would move the economy a great deal. Treat results as a sense of scale, not a forecast. The 3% goal uses 2026 GDP of about $32.1 trillion.</p>
+<p><b>One year only.</b> CBO projects larger deficits later, reaching $3.1 trillion in 2036 in its February 2026 outlook.<span data-c="outl"></span> A plan that balances 2026 would not stay balanced on its own.</p>
+<p><b>Small print.</b> The "all other programs" bar is net of $155 billion in <span data-d="off">offsetting receipts</span>, which have no lever. Interest-rate changes apply to the $32.4 trillion of debt held by the public<span data-c="gao"></span> as if all of it repriced at once.</p>
+</div>
+<h2>Footnotes</h2><ol id="fn"></ol></footer>
+<div id="tip" role="tooltip" hidden></div>
+<script>{
+const $=i=>document.getElementById(i),SP=7395.8,RV=5403.3,DEF=SP-RV,GDP=32100,K=31902/36010;
+const f=n=>Math.round(Math.abs(n)).toLocaleString('en-US'),sg=n=>n>0?'+':n<0?'−':'';
+const bn=n=>'$'+f(n)+' billion',tr=n=>Math.abs(n)>=999.5?'$'+(Math.abs(n)/1000).toFixed(2)+' trillion':bn(n);
+const ml=(v,a,b)=>v<0?a:b, cash=n=>'$'+f(n);
+// footnotes, numbered in this order: key, publisher, title, url
+const src=[
+['mts','U.S. Treasury','Monthly Treasury Statement, September 2026','https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf'],
+['glo','Government Accountability Office','A Glossary of Terms Used in the Federal Budget Process','https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-05-734SP/html/GAOREPORTS-GAO-05-734SP.htm'],
+['rev','Congressional Budget Office','Monthly Budget Review: Summary for Fiscal Year 2026','https://www.cbo.gov/publication/61986'],
+['bea','Bureau of Economic Analysis','Glossary: Gross domestic product','https://bea.gov/help/glossary/gross-domestic-product-gdp'],
+['fun','House Budget Committee Democrats','Budget Functions','https://democrats-budget.house.gov/budgets/budget-functions'],
+['crs','Congressional Research Service','Functional Categories of the Federal Budget','https://www.everycrsreport.com/reports/98-280.html'],
+['ssa','Social Security Administration','Monthly Statistical Snapshot, November 2026','https://www.ssa.gov/policy/docs/quickfacts/stat_snapshot/'],
+['hhs','Department of Health and Human Services','What is the difference between Medicare and Medicaid?','https://www.hhs.gov/answers/medicare-and-medicaid/what-is-the-difference-between-medicare-medicaid'],
+['kff','KFF','Medicare Advantage in 2026: Enrollment Update and Key Trends','https://www.kff.org/medicare/medicare-advantage-in-2026-enrollment-update-and-key-trends/'],
+['cms','Medicaid.gov','Medicaid and CHIP Enrollment Snapshot, August 2026','https://www.medicaid.gov/resources-for-states/downloads/eligib-oper-and-enrol-snap-aug2026.pdf'],
+['opt','Congressional Budget Office','Options for Reducing the Deficit: 2027 to 2036','https://www.cbo.gov/publication/62259'],
+['irs','Internal Revenue Service','Tax inflation adjustments for tax year 2026','https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill'],
+['otf','Congressional Budget Office','Updated Budgetary Projections of Tariffs as of July 31, 2026','https://www.cbo.gov/publication/62704'],
+['oit','Congressional Budget Office','Option: Increase Individual Income Tax Rates on Ordinary Income','https://www.cbo.gov/budget-options/62984'],
+['tpp','Tax Policy Center','What are the major federal payroll taxes, and how much money do they raise?','https://www.taxpolicycenter.org/briefing-book/what-are-major-federal-payroll-taxes-and-how-much-money-do-they-raise'],
+['cbb','Social Security Administration','Contribution and Benefit Base','https://www.ssa.gov/OACT/COLA/cbb.html'],
+['oca','Congressional Budget Office','Option: Subject All Earnings to the Social Security Payroll Tax','https://www.cbo.gov/budget-options/62996'],
+['tpc','Tax Policy Center','How does the corporate income tax work?','https://taxpolicycenter.org/briefing-book/how-does-corporate-income-tax-work'],
+['oco','Congressional Budget Office','Option: Increase the Corporate Income Tax Rate','https://www.cbo.gov/budget-options/62998'],
+['tpv','Tax Policy Center','What is a VAT?','https://taxpolicycenter.org/briefing-book/what-vat'],
+['tpi','Tax Policy Center','How would a VAT be collected?','https://taxpolicycenter.org/briefing-book/how-would-vat-be-collected'],
+['ovt','Congressional Budget Office','Option: Impose a Value-Added Tax','https://www.cbo.gov/budget-options/63007'],
+['tpb','Tax Policy Center','What is a carbon tax?','https://www.taxpolicycenter.org/briefing-book/what-carbon-tax'],
+['ocb','Congressional Budget Office','Option: Impose a Tax on Emissions of Greenhouse Gases','https://www.cbo.gov/budget-options/63008'],
+['crt','Congressional Research Service','U.S. Tariff Policy: Overview','https://www.everycrsreport.com/reports/IF11030.html'],
+['usf','USAFacts','What are tariffs and how do they work?','https://usafacts.org/articles/what-are-tariffs-and-how-do-they-work/'],
+['nip','Congressional Budget Office','Net interest primer, December 2020','https://www.cbo.gov/system/files/2020-12/56780-Net-Interest-Primer.pdf'],
+['gao','Government Accountability Office','Audit of the federal debt schedules, fiscal 2026','https://www.gao.gov/products/gao-27-108795'],
+['outl','Congressional Budget Office','The Budget and Economic Outlook: 2026 to 2036','https://www.cbo.gov/publication/62105'],
+['b20','Congressional Budget Office','An Update to the Budget Outlook: 2020 to 2030','https://www.cbo.gov/publication/56542'],
+['ofr','Congressional Budget Office','Option: Raise the Full Retirement Age for Social Security','https://www.cbo.gov/budget-options/62966'],
+['ohe','Congressional Budget Office','Option: Reduce Social Security Benefits for High Earners','https://www.cbo.gov/budget-options/62964'],
+['oun','Congressional Budget Office','Option: Establish a Uniform Social Security Benefit','https://www.cbo.gov/budget-options/62965'],
+['oin','Congressional Budget Office','Option: Use an Alternative Measure of Inflation to Index Social Security and Other Mandatory Programs','https://www.cbo.gov/budget-options/62969'],
+['odi','Congressional Budget Office','Option: Require Disability Insurance Applicants to Have Worked More in Recent Years','https://www.cbo.gov/budget-options/62967'],
+['opb','Congressional Budget Office','Option: Increase the Premiums Paid for Medicare Part B','https://www.cbo.gov/budget-options/62957'],
+['oma','Congressional Budget Office','Option: Modify Payments to Medicare Advantage Plans','https://www.cbo.gov/budget-options/62962'],
+['oop','Congressional Budget Office','Option: Reduce Payments for Hospital Outpatient Departments','https://www.cbo.gov/budget-options/62961'],
+['ogm','Congressional Budget Office','Option: Consolidate and Limit Medicare Payments for Graduate Medical Education','https://www.cbo.gov/budget-options/62956'],
+['obd','Congressional Budget Office','Option: Reduce Medicare’s Coverage of Bad Debt','https://www.cbo.gov/budget-options/62955'],
+['oag','Congressional Budget Office','Option: Raise the Age of Eligibility for Medicare to 67 (2018)','https://www.cbo.gov/budget-options/54733'],
+['ocg','Congressional Budget Office','Option: Increase the Tax Rates on Long-Term Capital Gains and Qualified Dividends','https://www.cbo.gov/budget-options/62992'],
+['osr','Congressional Budget Office','Option: Increase the Payroll Tax Rate for Social Security (2020)','https://www.cbo.gov/budget-options/56861'],
+['ohi','Congressional Budget Office','Option: Increase the Payroll Tax Rate for Medicare Hospital Insurance (2020)','https://www.cbo.gov/budget-options/56860'],
+['ogs','Congressional Budget Office','Option: Increase Excise Taxes on Motor Fuels and Adjust Them for Inflation','https://www.cbo.gov/budget-options/63006'],
+['otr','Congressional Budget Office','Option: Increase Tariff Rates','https://www.cbo.gov/budget-options/63010']];
+const num=Object.fromEntries(src.map((x,i)=>[x[0],i+1]));
+// definitions: id -> [title, text, source keys]
+const def={
+fy:['Fiscal year','The government’s accounting year. Fiscal 2026 ran from October 1, 2025 to September 30, 2026.',['mts']],
+out:['Outlays','Money the government actually pays out during the year. This page uses “spending” and “outlays” to mean the same thing.',['mts']],
+rec:['Revenue','Money the government collects, mostly from income taxes and payroll taxes. Treasury calls these receipts.',['mts']],
+def:['Deficit','The amount by which spending exceeds revenue in a year. The government borrows to cover it, which adds to the debt. In 2026 it was 6.2% of GDP.',['glo','rev']],
+off:['Offsetting receipts','Money the government takes in that is counted as negative spending rather than as revenue. The $155 billion here is mostly agencies’ payments toward their own employees’ retirement, plus items such as offshore oil royalties.',['glo','crs','mts']],
+gdp:['GDP (gross domestic product)','The value of final goods and services produced within the United States. Comparing budgets with GDP shows their size relative to the whole economy.',['bea']],
+ss:['Social Security','Monthly benefits for retired workers, survivors and people with disabilities, funded mainly by payroll taxes. It pays 71.8 million people an average of $1,947 a month. CBO expects its retirement trust fund to run out in 2032.',['fun','ssa','ofr']],
+mc:['Medicare','Federal health insurance for people 65 or older and some younger people with disabilities. It covers about 70 million people. This figure is net of premiums.',['hhs','kff','rev']],
+nd:['Defense','The military activities of the Defense Department, nuclear weapons work at the Energy Department, and related security activities.',['fun']],
+md:['Medicaid','Health coverage for people with limited income, run by states and paid for jointly by states and the federal government. It often covers nursing home care, which Medicare generally doesn’t. This is the federal share only.',['hhs','cms']],
+is:['Income support','Aid for people with low incomes, such as food, housing and disability assistance, plus unemployment benefits and federal employees’ pensions. The budget calls this category “income security”.',['fun','crs']],
+va:['Veterans','Health care, disability compensation, pensions, education and housing programs for veterans.',['fun']],
+he:['Other health','Health spending outside Medicare and Medicaid, including children’s health insurance, marketplace insurance subsidies, medical research and disease prevention.',['fun','mts']],
+tr:['Transportation','Highways, transit, aviation and maritime programs, plus the Coast Guard and airport security.',['fun']],
+ju:['Justice and border','Federal law enforcement, including border and immigration enforcement, plus courts, prisons and aid to local justice systems.',['fun','crs']],
+ed:['Education and training','Aid to schools and college students, job training and social services. Most public school funding comes from states and localities, not this budget.',['fun','crs']],
+fa:['Foreign affairs','Embassies and diplomacy, economic and humanitarian aid, military aid, and payments to international organizations.',['fun','crs']],
+sc:['Science and space','The National Science Foundation, NASA apart from aviation, and basic science at the Energy Department.',['fun']],
+ot:['Everything else','Agriculture, disaster relief, natural resources, energy, commerce and general government, combined.',['fun','crs']],
+all:['All other programs','Transportation, justice, education, foreign affairs, science and everything else, less $155 billion in offsetting receipts.',['mts','crs']],
+it:['Income tax','Tax on income is charged in layers called brackets. In 2026 a single filer pays 10% on the first $12,400 of taxable income, 12% on the next layer, and so on up to 37%. A higher rate applies only to income inside its bracket.',['irs','oit']],
+b1:['Bottom three brackets','The 10%, 12% and 22% rates. In 2026 they cover taxable income up to $105,700 for a single filer. Nearly every taxpayer pays them on at least part of their income, including high earners, so they raise the most per point.',['irs','oit']],
+b2:['Middle two brackets','The 24% and 32% rates. In 2026 they cover taxable income from $105,700 to $256,225 for a single filer.',['irs','oit']],
+b3:['Top two brackets','The 35% and 37% rates. In 2026 they apply only to taxable income above $256,225 for a single filer, or $512,450 for a married couple.',['irs','oit']],
+cg:['Capital gains tax','Tax on profit from selling assets held more than a year, such as stocks, and on most dividends. The rates are 0%, 15% or 20% depending on income, lower than for wages. This lever moves all three together.',['ocg']],
+sr:['Social Security payroll tax','A tax on wages that funds Social Security: 12.4%, half paid by the worker and half by the employer, up to a yearly wage cap. Most economists believe workers bear the employer’s half too, through lower pay.',['tpp','cbb','osr']],
+hi:['Medicare payroll tax','A tax on all wages, with no cap, that funds Medicare hospital insurance: 2.9%, half paid by the worker and half by the employer. High earners pay an extra 0.9%, which this lever leaves alone.',['tpp','cbb','ohi']],
+gs:['Federal gas tax','A federal tax of 18.4 cents a gallon on gasoline, unchanged since 1993, that mostly pays for highways. CBO’s estimate also raises the diesel tax by about a third more.',['ogs']],
+fra:['Full retirement age','The age at which you can claim your full Social Security benefit, now 67. This raises it two months per birth year until it reaches 70 for people born in 1983 or later. You could still claim at 62, but for less. Benefits would fall about 10% for people born in the 1970s and 17% for those born in the 1980s.',['ofr']],
+fm:['Benefit formula','Social Security replaces a larger share of pay for low earners than high earners. “Trim” lowers the share for earnings above a midpoint. “Flat” gives every new retiree the same base amount, tied to the poverty line. Under a flat benefit, the lowest earners gain and most others lose. Current recipients are not affected.',['ohe','oun']],
+col:['Cost-of-living adjustment','The yearly increase that keeps benefits up with inflation. This switches to the chained CPI, a measure that grows about 0.25 points a year slower. It applies to current recipients too. About a quarter of the savings come from other programs, such as veterans’ benefits.',['oin']],
+di:['Disability work requirement','To get Social Security disability benefits, most workers over 30 must have worked 5 of the past 10 years. This would require 4 of the past 6 years, for new applicants only.',['odi']],
+pb:['Part B premium','Part B covers doctor visits and outpatient care. The standard premium, $209.40 a month in 2027, covers about 25% of its cost and taxpayers cover most of the rest. This raises the share enrollees pay.',['opb']],
+ma:['Medicare Advantage','Private plans that Medicare pays to cover enrollees instead of the traditional program. This cuts the benchmarks that set those payments. Enrollees would pay more out of pocket and get fewer extra benefits, on average.',['oma','kff']],
+op:['Hospital outpatient prices','Medicare pays hospital outpatient departments more than doctors’ offices for nearly identical services. This would pay both the same for services commonly done in offices.',['oop']],
+gm:['Teaching hospital payments','Medicare pays hospitals extra for training new doctors. This replaces those payments with a grant that grows only with inflation.',['ogm']],
+bd:['Hospital bad debt','When patients don’t pay their Medicare cost-sharing, Medicare reimburses hospitals and other facilities for 65% of it. This ends that.',['obd']],
+ag:['Medicare eligibility age','Now 65. This raises it three months a year until it reaches 67. Net savings are small because many people aged 65 and 66 would move to Medicaid or subsidized insurance.',['oag']],
+ptx:['Payroll taxes','Taxes on wages that fund Social Security and part of Medicare. Workers and employers each pay 6.2% for Social Security, up to a wage cap, and 1.45% for Medicare.',['tpp','cbb']],
+cap:['Social Security wage cap','Social Security tax applies only up to a yearly earnings limit: $184,500 in 2026 and $192,300 in 2027. Wages above it are exempt. This lever taxes all wages without raising the benefits of the people who pay more.',['cbb','oca']],
+co:['Corporate income tax','A 21% federal tax on corporate profits, meaning receipts minus costs such as wages, materials and interest. Many businesses, such as partnerships, don’t pay it. Their owners pay individual income tax instead.',['tpc','oco']],
+vt:['Value-added tax (VAT)','A tax on consumption collected in steps. Each business pays tax on its sales and gets credit for the tax already paid on its purchases, so the full tax lands on the final sale to a consumer. More than 160 countries have one. The U.S. does not.',['tpv','tpi','ovt']],
+cb:['Carbon tax','A charge on greenhouse gas emissions. It raises the price of burning fossil fuels and of goods that depend on them, to encourage lower emissions. A $40-a-ton tax would add about 36 cents to a gallon of gasoline.',['tpb','ocb']],
+cu:['Tariffs','Taxes on imported goods, also called customs duties. The importing company pays at the border, but the cost often reaches consumers through higher prices. CBO puts the average rate at about 10%, up from about 2% in 2024. Higher rates also shrink imports.',['crt','usf','otf','otr']],
+ir:['Net interest and rates','Net interest is what the government pays on its debt minus the interest it receives. It depends mostly on interest rates and on how much debt the public holds, $32.4 trillion at the end of fiscal 2026.',['nip','gao']],
+oth:['Other revenue','Excise taxes such as the gas tax, unemployment insurance taxes, estate and gift taxes, other retirement contributions and miscellaneous receipts.',['mts']],
+nt:['New taxes','The value-added tax and carbon tax you have switched on. Neither exists at the federal level today.',['ovt','ocb']]};
+const ref=k=>`<sup>${[...k].sort((a,b)=>num[a]-num[b]).map(x=>`<a href="#fn-${num[x]}" aria-label="Footnote ${num[x]}">${num[x]}</a>`).join(' ')}</sup>`;
+const term=(id,label)=>`<span role="button" tabindex="0" class="term" data-t="${id}" aria-describedby="tip">${label}</span>`;
+// spending: id, name, 2026 outlays ($bn), optional consequence text
+const prog=[
+['ss','Social Security',1667.1,v=>`About ${cash(1947*v/100)} a month ${ml(v,'less','more')} on the average benefit of $1,947, for 71.8 million people`],
+['mc','Medicare',1072.6,v=>`About ${cash(1072600/70*v/100)} a year ${ml(v,'less','more')} per person, for about 70 million people`],
+['nd','Defense',965.2,v=>`Defense goes from 3.0% of GDP to ${(965.2*(1+v/100)/GDP*100).toFixed(1)}%`],
+['md','Medicaid',723,v=>`About ${cash(723000/65.6*v/100)} a year ${ml(v,'less','more')} per person, for 65.6 million people`],
+['is','Income support',694.2],
+['va','Veterans',416.2],
+['he','Other health',302.6],
+['tr','Transportation',142.9],
+['ju','Justice and border',109.9],
+['ed','Education and training',107.6],
+['fa','Foreign affairs',48],
+['sc','Science and space',39.9],
+['ot','Everything else',209.9]
+].map(([id,name,amt,say])=>({id,name,amt,say,min:-100,max:50,step:1,z:0,per:amt/100,spend:1,fmt:v=>v?sg(v)+Math.abs(v)+'%':'0%'}));
+const pc=v=>+v.toFixed(1)+'%';
+// Social Security and Medicare policies. per = change in 2026 outlays ($bn) = CBO 2036 estimate * K10
+const K10=31902/46712;
+const pol=[
+{id:'fra',g:'ss',name:'Raise full retirement age to 70',chk:1,per:-50*K10},
+{id:'fm',g:'ss',name:'Benefit formula for new retirees',opts:[['Current law',0],['Trim top 30% of earners, over 9 years',-18*K10],['Trim top half of earners, over 9 years',-44*K10],['Trim top half of earners, over 5 years',-68*K10],['Flat benefit, 150% of poverty line',-100*K10],['Flat benefit, 125% of poverty line',-193*K10]]},
+{id:'col',g:'ss',name:'Slower cost-of-living increases',chk:1,per:-64.7*K10},
+{id:'di',g:'ss',name:'Stricter disability work rule',chk:1,per:-12.3*K10},
+{id:'ag',g:'mc',name:'Raise Medicare age to 67',chk:1,per:-7.1*31902/29803},
+{id:'pb',g:'mc',name:'Part B premium share',now:'now 25% of cost',min:25,max:50,step:1,z:25,per:-101/10*K10,lim:10,lt:'35%',fmt:v=>v+'%',tested:35},
+{id:'ma',g:'mc',name:'Cut Medicare Advantage rates',now:'',min:0,max:30,step:1,z:0,per:-89/10*K10,lim:10,lt:'10%',fmt:v=>v?'−'+v+'%':'0%',tested:10},
+{id:'op',g:'mc',name:'Equal pay for outpatient care',chk:1,per:-30*K10},
+{id:'gm',g:'mc',name:'Cap teaching hospital payments',chk:1,per:-26*K10},
+{id:'bd',g:'mc',name:'Stop covering bad debt',chk:1,per:-6.8*K10}].map(l=>({now:'',spend:1,pol:1,z:0,min:0,max:l.opts?l.opts.length-1:1,step:1,fmt:v=>l.opts?'':v?'On':'Off',...l}));
+// taxes: value is the rate itself. per = $bn of 2026 revenue per point = CBO 2029 estimate / tested size * K
+const K20=31902/26130,span=(a,v)=>a.map(x=>+(x+v).toFixed(1)).join(', ')+'%';
+const split=(a,z)=>v=>`${cash(60000*(v-z)/200)} a year ${ml(v-z,'less','more')} from a $60,000 worker, and the same from the employer`;
+const tax=[
+{id:'b1',name:'Income tax, bottom three brackets',min:-3,max:20,step:.5,z:0,per:(267.4-68.5)/2*K,lim:2,lt:'2 points',fmt:v=>span([10,12,22],v)},
+{id:'b2',name:'Income tax, middle two',min:-3,max:30,step:.5,z:0,per:(68.5-32.9)/2*K,lim:2,lt:'2 points',fmt:v=>span([24,32],v)},
+{id:'b3',name:'Income tax, top two',min:-3,max:40,step:.5,z:0,per:32.9/2*K,lim:2,lt:'2 points',fmt:v=>span([35,37],v)},
+{id:'cg',name:'Capital gains',min:0,max:20,step:.5,z:0,per:10.2/2*K,lim:2,lt:'2 points',fmt:v=>span([0,15,20],v)},
+{id:'co',name:'Corporate income tax',now:'now 21%',min:15,max:40,step:1,z:21,per:32.6/2*K,lim:2,lt:'23%',fmt:v=>v+'%'},
+{id:'sr',name:'Social Security payroll tax',now:'now 12.4%',min:6.4,max:24.4,step:.2,z:12.4,per:73.9*K20,lim:2,lt:'14.4%',fmt:pc,say:split(0,12.4)},
+{id:'cap',name:'Remove Social Security wage cap',chk:1,min:0,max:1,step:1,z:0,per:190.1*K,fmt:v=>v?'On':'Off'},
+{id:'hi',name:'Medicare payroll tax',now:'now 2.9%',min:.9,max:14.9,step:.2,z:2.9,per:91.6*K20,lim:2,lt:'4.9%',fmt:pc,say:split(0,2.9)},
+{id:'vt',name:'Value-added tax',now:'none today',min:0,max:25,step:1,z:0,per:450/5*K,lim:5,lt:'5%',fmt:v=>v+'%',say:v=>`A ${v}% tax built into the price of most goods and services`},
+{id:'cu',name:'Average tariff',now:'now about 10%',min:2,max:40,step:.5,z:10,per:46.3/2*K,lim:2,lt:'2-point increase',fmt:pc},
+{id:'gs',name:'Gas tax',now:'now 18.4¢ a gallon',min:.4,max:98.4,step:1,z:18.4,per:50.2/30*K,lim:30,lt:'48.4¢',fmt:v=>+v.toFixed(1)+'¢'},
+{id:'cb',name:'Carbon tax',now:'none today',min:0,max:100,step:5,z:0,per:88.2/25*K,lim:25,lt:'$25 a ton',fmt:v=>'$'+v+' a ton'}].map(l=>({now:'',...l}));
+const rate=[{id:'ir',name:'Interest rate on the debt',now:'',tag:'Not a policy choice, but it matters. Now about 3.4%.',min:2,max:7,step:.1,z:3.4,per:324,spend:1,int:1,fmt:pc}];
+const all=[...prog,...pol,...tax,...rate],by=Object.fromEntries(all.map(l=>[l.id,l]));
+const small=['tr','ju','ed','fa','sc','ot'],same=(a,x)=>Object.fromEntries(a.map(i=>[i,x])),P=prog.map(l=>l.id);
+const presets=[
+['Cut every program 31%',same(P,-31)],
+['Spare seniors, veterans, defense',same(P.filter(i=>!['ss','mc','va','nd'].includes(i)),-84)],
+['Eliminate smaller programs',same(small,-100)],
+['Taxes only',{b1:8,b2:8,b3:18,hi:7.1,cap:1,co:35,cb:25}],
+['Every benefit reform',{fra:1,fm:5,col:1,di:1,ag:1,pb:35,ma:10,op:1,gm:1,bd:1}],
+['Half cuts, half taxes',{...same(P,-15),b1:3,b2:3,b3:3,cap:1,co:28,vt:5}]];
+let v={},goal=0,past=[];
+const zero=()=>Object.fromEntries(all.map(l=>[l.id,l.z]));
+const old=o=>{const c=(id,x)=>{const l=by[id];return Math.max(l.min,Math.min(l.max,x))},n={...o},it=o.it||0;
+ Object.assign(n,{b1:c('b1',it),b2:c('b2',it),b3:c('b3',it+(o.tp||0)),hi:c('hi',2.9+(o.pr||0)),cu:c('cu',10*(1+(o.cu||0)/100)),ir:c('ir',3.4+(o.ir||0))});return n};
+const load=d=>{v=zero();if(d&&d.v&&'it' in d.v)d={...d,v:old(d.v)};if(d&&d.v)for(const l of all){const x=d.v[l.id];if(typeof x==='number'&&x>=l.min&&x<=l.max)v[l.id]=x}goal=d&&d.goal===963?963:0};
+// raw change to outlays or revenue
+// policies shrink with an across-the-board cut to the same program; lifting the cap is worth more at a higher rate
+const mul=l=>l.pol?1+v[l.g]/100:l.id==='cap'?v.sr/12.4:1;
+const ch=l=>(l.opts?l.opts[v[l.id]][1]:(v[l.id]-l.z)*l.per)*mul(l), gain=l=>l.spend?-ch(l):ch(l), sum=a=>a.reduce((t,l)=>t+gain(l),0);
+const own=i=>pol.filter(l=>l.g===i),row=l=>{
+ const now=l.spend&&!l.int&&!l.pol?'$'+f(l.amt)+'B':l.now,n=now&&!l.flat?` <span class="now">${now}</span>`:'',d=l.flat?null:def[l.id];
+ return `<div class="lev${l.pol||l.flat?' pol':''}"><div class="t"><span>${l.chk?`<input type="checkbox" id="${l.id}" aria-label="${l.name}">`:''}${d?term(l.id,l.name)+ref(d[2]):`<span>${l.flat}</span>`}${n}</span><span class="val" id="${l.id}-v"></span><span class="eff" id="${l.id}-e"></span></div>${l.opts?`<select id="${l.id}" aria-label="${l.name}">${l.opts.map((o,i)=>`<option value="${i}">${o[0]}</option>`).join('')}</select>`:l.chk?'':`<input type="range" id="${l.id}" aria-label="${l.flat||l.name}" min="${l.min}" max="${l.max}" step="${l.step}">`}<div class="say" id="${l.id}-d"></div></div>`};
+by.ss.flat='Change all benefits at once';by.mc.flat='Change all Medicare spending at once';
+$('E').innerHTML=['ss','mc'].map(i=>`<div class="grp">${term(i,by[i].name)}${ref(def[i][2])} <span class="now">$${f(by[i].amt)}B</span></div>`+own(i).map(row).join('')+row(by[i])).join('');
+$('S').innerHTML=prog.filter(l=>!l.flat).map(row).join('');$('R').innerHTML=tax.map(row).join('');$('I').innerHTML=rate.map(row).join('');
+document.querySelectorAll('[data-d]').forEach(e=>{const k=e.dataset.d;e.outerHTML=term(k,e.textContent)+(e.closest('.cap')?'':ref(def[k][2]))});
+document.querySelectorAll('[data-c]').forEach(e=>e.outerHTML=ref(e.dataset.c.split(',')));
+$('fn').innerHTML=src.map(([k,who,t,u],i)=>`<li id="fn-${i+1}">${who}, <a href="${u}">${t}</a></li>`).join('');
+$('pre').insertAdjacentHTML('beforeend',presets.map((p,i)=>`<button data-p="${i}">${p[0]}</button>`).join(''));
+const seg=(id,n,x,tot,c='')=>{const w=x/tot*100;return w<=0?'':`<div class="${c}" data-t="${id}" data-x="${bn(x)}" tabindex="0" aria-label="${n}, ${bn(x)}" style="width:calc(${w}% - 2px)">${n}<br>${f(x)}</div>`};
+// hide a label that does not fit its segment; its tooltip still names it
+const trim=()=>document.querySelectorAll('.bar div').forEach(d=>{d.classList.toggle('tiny',d.clientWidth<34);if(d.scrollWidth>d.clientWidth||d.scrollHeight>d.clientHeight)d.classList.add('tiny')});
+const ro=new ResizeObserver(trim);ro.observe($('sB'));document.fonts?.ready.then(trim);
+function draw(){
+ for(const l of all){const x=v[l.id],e=$(l.id),g=gain(l);
+  if(l.chk)e.checked=!!x;else if(l.opts)e.value=x;else{e.value=x;const p=q=>(q-l.min)/(l.max-l.min)*100,a=p(Math.min(x,l.z)),b=p(Math.max(x,l.z)),z=p(l.z);
+   e.style.setProperty('--fill',`linear-gradient(90deg,var(--track) ${a}%,var(--ink) ${a}% ${b}%,var(--track) ${b}%)`);e.setAttribute('aria-valuetext',l.fmt(x)+', '+(g<0?'adds ':'saves ')+bn(g))}
+  $(l.id+'-v').textContent=l.fmt(x);
+  const d=$(l.id+'-d');d.textContent=x!==l.z&&l.say?l.say(x):l.tag||'';
+  if(l.lim&&x-l.z>l.lim+1e-9){const w=document.createElement('span');w.className='warn';w.textContent=`Beyond the ${l.lt} CBO tested, so this likely overstates the effect`;if(d.textContent)d.append('. ');d.append(w)}
+  $(l.id+'-e').textContent=x===l.z?'':(g<0?'Adds ':l.spend?'Saves ':'Raises ')+'$'+f(g)+'B'}
+ const cut=sum(prog)+sum(pol)+sum(rate),rev=sum(tax),S=SP-cut,R=RV+rev,D=S-R,need=DEF-goal,left=D-goal,max=Math.max(S,R,SP);
+ $('sT').textContent=tr(S);$('rT').textContent=tr(R);
+ const o=i=>by[i].amt*(1+v[i]/100)+own(i).reduce((t,l)=>t+ch(l),0),oth=Math.max(0,small.reduce((t,i)=>t+o(i),0)-155);
+ const big=['ss','mc','nd','md','is','va','he'],raw=big.reduce((t,i)=>t+o(i),0)+oth+1051.8+ch(rate[0]),fit=S/raw;
+ $('sB').innerHTML=seg('ir','Interest',(1051.8+ch(rate[0]))*fit,max,'k')+big.map(i=>seg(i,by[i].name,o(i)*fit,max)).join('')+seg('all','All other programs',oth*fit,max);
+ const c=i=>ch(by[i]),nw=c('vt')+c('cb');
+ $('rB').innerHTML=seg('it','Income tax',2845.5+c('b1')+c('b2')+c('b3')+c('cg'),max)+seg('ptx','Payroll taxes',1754.3+c('sr')+c('hi')+c('cap'),max)+seg('co','Corporate tax',381.4+c('co'),max)+seg('cu','Tariffs',173.2+c('cu'),max)+seg('oth','Other',248.9+c('gs'),max)+seg('nt','New taxes',nw,max)+(D>0?seg('def','Deficit',D,max,'gap'):'');
+ trim();
+ $('big').textContent=left>.5?tr(left)+(goal?' to go':' short'):goal?'Goal met':D<-.5?tr(D)+' surplus':'Balanced';
+ $('m').style.width=Math.max(0,Math.min(100,(cut+rev)/need*100))+'%';
+ const w=(n,x)=>`${n} ${Math.abs(x)<.5?'$0':(x>0?'closes ':'widens the gap by ')+bn(x)}`;
+ $('split').textContent=`${w('Spending',cut)} · ${w('Revenue',rev)}`+(goal?` · Deficit ${D>0?tr(D):'gone'}`:'');
+ document.querySelectorAll('[data-g]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.g===goal));
+ document.querySelectorAll('[data-p]').forEach(b=>{const t={...zero(),...presets[b.dataset.p][1]};b.setAttribute('aria-pressed',all.every(l=>v[l.id]===t[l.id]))});
+ $('undo').disabled=!past.length;
+ try{localStorage.setItem('budget-plan',JSON.stringify({v,goal}))}catch{}
+}
+let held=null;
+const push=()=>{past.push({...v});if(past.length>100)past.shift()};
+for(const l of all){const e=$(l.id);
+ e.addEventListener('input',()=>{if(held!==l.id){push();held=l.id}v[l.id]=l.chk?+e.checked:+e.value;draw()});
+ e.addEventListener('change',()=>{held=null})}
+$('pre').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b){push();v={...zero(),...presets[b.dataset.p][1]};draw()}});
+$('goals').addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(b){goal=+b.dataset.g;draw()}});
+$('undo').addEventListener('click',()=>{if(past.length){v=past.pop();draw()}});
+$('reset').addEventListener('click',()=>{push();v=zero();draw()});
+$('copy').addEventListener('click',async()=>{const D=DEF-sum(all),t=['My federal budget plan (fiscal 2026 dollars)',...all.filter(l=>v[l.id]!==l.z).map(l=>`${l.flat?l.name+', all at once':l.name}: ${l.opts?l.opts[v[l.id]][0]:l.fmt(v[l.id])} (${gain(l)<0?'adds':'closes'} ${bn(gain(l))})`),D>.5?`Deficit left: ${tr(D)}`:`Surplus: ${tr(D)}`].join('\n');
+ let m='Copied';try{await navigator.clipboard.writeText(t)}catch{m='Copy was blocked'}$('copy').textContent=m;setTimeout(()=>$('copy').textContent='Copy my plan',1800)});
+$('Z').innerHTML=[...prog].sort((a,b)=>b.amt-a.amt).map(l=>{const p=l.amt/DEF*100;return `<div class="hb"><span>${l.name}</span><span class="track"><i style="width:${p}%"></i></span><span>${Math.round(p)}%</span></div>`}).join('');
+const pct=(n,p,w)=>`<div class="hb"><span>${n}</span><span class="track"><i style="width:${p}%"></i></span><span>${p<9.95?p.toFixed(1):Math.round(p)}%</span></div>`;
+const top=l=>-(l.opts?l.opts[5][1]:l.chk?l.per:(l.tested-l.z)*l.per)/DEF*100;
+const short={fra:'Retirement age 70',fm:'Flat benefit (125%)',col:'Slower cost-of-living',di:'Disability work rule',ag:'Medicare age 67',pb:'Part B premium 35%',ma:'Advantage rates −10%',op:'Outpatient prices',gm:'Teaching hospitals',bd:'Bad debt'};
+$('Y').innerHTML=[...pol].sort((a,b)=>top(b)-top(a)).map(l=>pct(short[l.id],top(l))).join('')+pct('<b>All ten together</b>',pol.reduce((t,l)=>t+top(l),0));
+const a=i=>DEF/by[i].per,every=DEF/(by.b1.per+by.b2.per+by.b3.per);
+$('A').innerHTML=[
+['Income tax, every bracket',`${Math.round(10+every)}% to ${Math.round(37+every)}%`],
+['Value-added tax',`${a('vt').toFixed(0)}%`],
+['Social Security payroll tax',`${(12.4+a('sr')).toFixed(0)}%`],
+['Medicare payroll tax',`${(2.9+a('hi')).toFixed(0)}%`],
+['Average tariff',`${(10+a('cu')).toFixed(0)}%`],
+['Gas tax',`About $${((18.4+a('gs'))/100).toFixed(0)} a gallon`],
+['Carbon tax',`About $${Math.round(a('cb')/10)*10} a ton`],
+['Income tax, top two brackets','Impossible (over 100%)'],
+['Corporate income tax','Impossible (over 100%)'],
+['Capital gains','Impossible (over 100%)'],
+['Remove Social Security wage cap',`Closes ${Math.round(by.cap.per/DEF*100)}% at most`]].map(([t,d])=>`<div><dt>${t}</dt><dd>${d}</dd></div>`).join('');
+// definitions: hover, focus or tap; stays open while the pointer is on it; Esc closes
+const tip=$('tip');let anchor=null,timer,pin=false;
+const hide=()=>{tip.hidden=true;anchor=null;pin=false};
+const show=e=>{clearTimeout(timer);if(anchor===e)return;pin=false;anchor=e;const [t,d,k]=def[e.dataset.t];
+ tip.innerHTML=`<b>${t}${e.dataset.x?' · '+e.dataset.x:''}</b>${d}<small>Sources: ${k.map(x=>{const q=src[num[x]-1];return `<a href="${q[3]}">${q[1]}</a> [${num[x]}]`}).join(', ')}</small>`;
+ tip.hidden=false;const b=e.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight;
+ tip.style.left=Math.max(12,Math.min(b.left,innerWidth-w-12))+'px';
+ tip.style.top=(b.bottom+h+8<innerHeight||b.top<h+8?b.bottom+4:b.top-h-4)+'px'};
+const later=()=>{clearTimeout(timer);if(!pin)timer=setTimeout(hide,220)};
+const hit=e=>e.target.closest?.('[data-t]');
+document.addEventListener('pointerover',e=>{if(e.pointerType==='touch')return;const t=hit(e);if(t)show(t);else if(tip.contains(e.target))clearTimeout(timer);else if(anchor)later()});
+document.addEventListener('focusin',e=>{const t=hit(e);if(t&&t.matches(':focus-visible'))show(t);else if(anchor&&!tip.contains(e.target)&&!t)hide()});
+document.addEventListener('click',e=>{const t=hit(e);if(t){show(t);pin=true}else if(!tip.contains(e.target))hide()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hide();else if((e.key==='Enter'||e.key===' ')&&hit(e)){e.preventDefault();show(hit(e))}});
+addEventListener('scroll',()=>{if(anchor)hide()},{passive:true});
+const start=d=>{let s=d;if(!s||!s.v)try{s=JSON.parse(localStorage.getItem('budget-plan'))}catch{}load(s);draw()};
+const h=window.claude?.hot;h?.snapshot?.(()=>({v,goal}));
+h?.ready?h.ready(start):start(h?.data);
+}</script></body></html>
