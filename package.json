@@ -13,22 +13,18 @@
     "check": "pnpm lint && pnpm typecheck && pnpm test && pnpm build",
     "golden:record": "vitest run -u test/oracle/legacy.golden.test.ts"
   },
-  "devEngines": {
-    "packageManager": {
-      "name": "pnpm",
-      "version": "^11.5.0",
-      "onFail": "download"
-    }
-  },
   "type": "module",
   "devDependencies": {
     "@biomejs/biome": "^2.6.12",
     "@types/jsdom": "^30.0.0",
     "@types/node": "^26.6.12",
     "jsdom": "^31.3.0",
+    "jsonc-parser": "^3.3.1",
     "typescript": "^7.1.2",
     "vite": "^8.4.5",
-    "vitest": "^5.1.2"
+    "vitest": "^5.1.2",
+    "wrangler": "^4.177.0"
   },
-  "private": true
+  "private": true,
+  "packageManager": "pnpm@11.29.1"
 }

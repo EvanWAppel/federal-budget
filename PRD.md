@@ -27,7 +27,7 @@ project rebuilds it as a proper TypeScript codebase without changing what a read
    and every line drawn on top is checked against it.
 3. **Real unit tests.** Data, arithmetic and formatting live in pure TypeScript modules that
    can be tested without a browser.
-4. **Shipped.** Hosted on Cloudflare Pages at the subdomain, with HTTPS, security headers,
+4. **Shipped.** Hosted on a Cloudflare Worker (static assets, D-010) at the subdomain, with HTTPS, security headers,
    social previews and cookieless analytics.
 
 ## Non-goals (v1)
@@ -93,8 +93,8 @@ Changes from the artifact, all chosen in the interview:
   sequences. For each one it records the headline, split line, meter width, bar segments,
   every lever's value, effect and note text, the reference panels and the copied plan text.
   The model tests and the DOM tests must both match those recordings exactly.
-- **Hosting:** Cloudflare Pages via its Git integration. `main` deploys to production and pull
-  requests get preview URLs. No API token is stored anywhere. A `_headers` file sets the
+- **Hosting:** an assets-only Cloudflare Worker deployed by Workers Builds (D-010). `main` deploys
+  to production and pull requests get preview builds. No API token is stored anywhere. A `_headers` file sets the
   security headers, including a strict CSP that allows only self and the analytics beacon (D-006).
 - **CI:** a GitHub Actions workflow runs lint, typecheck, tests and build. It is a required check on `main`, so only green code reaches Cloudflare (D-007).
 
@@ -113,7 +113,7 @@ spot-checks the figures against the primary sources. The agent does not re-resea
 - [ ] Public GitHub repo with standard branch protection on `main`, and CI as a required check.
 - [ ] `https://federal-budget.evanappel.me` serves the build over HTTPS (curl-verified: 200,
       title, security headers, font and assets served from self).
-- [ ] `*.pages.dev` origin status recorded in `project.toml`.
+- [ ] `*.workers.dev` origin status recorded in `project.toml`.
 - [ ] `project.toml`, README and the domain atlas updated.
 
 ## Open questions

@@ -45,10 +45,10 @@ group, and a fresh-context review before each merge to `main`.
 ## G6 · Launch polish
 - [ ] T-P01 Self-host Manrope (@fontsource) and remove the Google Fonts `<link>` from `index.html`, or the strict CSP blocks it (PR #6 review)
 - [ ] T-P02 OG/Twitter meta, `og:image`, favicon
-- [ ] T-P03 `public/_headers`: strict CSP (no `'unsafe-inline'`, D-006; `script-src` adds `https://static.cloudflareinsights.com`, `connect-src` adds `https://cloudflareinsights.com`), HSTS, nosniff, referrer, frame-ancestors
+- [ ] T-P03 `public/_headers`: strict CSP (no `'unsafe-inline'`, D-006; `script-src` adds `https://static.cloudflareinsights.com`; the auto-injected beacon reports to same-origin `/cdn-cgi/rum`, so `connect-src 'self'`), HSTS, nosniff, referrer, frame-ancestors
 
 ## G7 · Deploy
-- [ ] T-L01 Evan connects the repo in Cloudflare Pages (build `pnpm build`, out `dist`) and enables Web Analytics
-- [ ] T-L02 Custom domain `federal-budget.evanappel.me` on the Pages project
-- [ ] T-L03 curl smoke test of live domain; record `*.pages.dev` status
+- [~] T-L01 Evan created Worker `federal-budget` with Workers Builds (D-010); `wrangler.jsonc` added. Dashboard build settings to confirm (see BLOCKED.md)
+- [ ] T-L02 Custom domain `federal-budget.evanappel.me` on the Worker (proxied, so Web Analytics automatic setup works)
+- [ ] T-L03 curl smoke test of live domain; record `*.workers.dev` status
 - [ ] T-L04 Update `project.toml`, README; refresh domain atlas
