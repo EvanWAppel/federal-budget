@@ -3,7 +3,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "federal-budget",
-  "compatibility_date": "2026-12-24",
+  "compatibility_date": "2026-12-17",
   "assets": {
     "directory": "./dist"
   }
