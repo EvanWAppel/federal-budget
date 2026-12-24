@@ -49,6 +49,6 @@ group, and a fresh-context review before each merge to `main`.
 
 ## G7 · Deploy
 - [x] T-L01 Worker `federal-budget` deploys `main` via Workers Builds (D-010). Root cause of the failed builds: npm 11 enforces `devEngines.packageManager`, so `npx wrangler deploy` refused while it said pnpm; removed in PR #7
-- [ ] T-L02 Custom domain `federal-budget.evanappel.me` on the Worker (proxied, so Web Analytics automatic setup works)
+- [~] T-L02 Custom domain `federal-budget.evanappel.me` on the Worker (proxied, so Web Analytics automatic setup works)
 - [ ] T-L03 curl smoke test of live domain: every `_headers` header on `/`, `/assets/*`, the 404 and the `/index.html` 307; grep live HTML for Cloudflare-injected `<script>` (Bot Fight Mode / JS Detections would be CSP-blocked, PR #8 review); record `*.workers.dev` status
-- [ ] T-L04 Update `project.toml`, README; refresh domain atlas
+- [~] T-L04 Update `project.toml`, README; refresh domain atlas

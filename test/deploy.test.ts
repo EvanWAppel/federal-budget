@@ -38,6 +38,11 @@ describe("Worker config", () => {
     expect(cfg.compatibility_date <= `${workerd[1]}-${workerd[2]}-${workerd[3]}`).toBe(true);
   });
 
+  it("serves only on the custom domain: workers.dev and preview URLs closed (D-011)", () => {
+    expect(cfg.workers_dev).toBe(false);
+    expect(cfg.preview_urls).toBe(false);
+  });
+
   it("targets the federal-budget Worker", () => {
     expect(cfg.name).toBe("federal-budget");
   });

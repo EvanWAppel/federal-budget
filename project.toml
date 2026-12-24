@@ -11,10 +11,10 @@ on_site = false
 verified = true
 
 [deploy]
-host = "none"
-services = []
-domain = ""
-origin_urls_closed = "n/a"
+host = "self"                  # Cloudflare Worker, static assets only (D-010); "self" until _system's enum has a Cloudflare value
+services = ["federal-budget"]  # Worker name; deployed by Workers Builds from main
+domain = "federal-budget.evanappel.me"
+origin_urls_closed = true      # workers_dev and preview_urls off in wrangler.jsonc (D-011); curl-check after launch
 
 [auth]
 scheme = "none"
