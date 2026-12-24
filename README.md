@@ -12,7 +12,7 @@ numbered sources.
 
 Vite and vanilla TypeScript, with no framework. The page began as a single-file claude.ai artifact, kept
 frozen in `legacy/index.html`. The rewrite is a faithful port, and the old page is the proof: a test
-harness drives it through 127 scenarios and records everything a reader would see, and the new page has
+harness drives it through 128 scenarios and records everything a reader would see, and the new page has
 to reproduce every recording exactly. It works like tracing paper over an original drawing. See `PRD.md`
 and `DECISIONS.md` (D-002).
 
