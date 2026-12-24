@@ -1,3 +1,51 @@
 # TASKS — federal-budget
 
 `[ ]` todo · `[~]` in progress · `[x]` done · `[!]` blocked.
+
+All groups run **linear** (decided in the interview). There is one branch per group, a PR per
+group, and a fresh-context review before each merge to `main`.
+
+## G0 · Requirements
+- [~] T-R01 PRD, TASKS and DECISIONS drafted from the interview; Evan confirms
+- [~] T-R02 Switch `CLAUDE.md`/`AGENTS.md` toolchain rules from Python to TypeScript
+
+## G1 · Scaffold
+- [ ] T-S01 Create public repo `EvanWAppel/federal-budget`, push, apply branch protection
+- [ ] T-S02 pnpm + Vite + strict TS + Vitest (jsdom) + Biome; scripts `dev build test lint typecheck`
+- [ ] T-S03 prek hooks: Biome, tsc, Vitest
+- [ ] T-S04 Move `site/index.html` → `legacy/index.html` (frozen oracle); drop Python ignores
+
+## G2 · Oracle
+- [ ] T-O01 jsdom harness that loads `legacy/index.html` with stubs (ResizeObserver, fonts, clipboard)
+- [ ] T-O02 Scenario list: zero, 6 presets, every lever at min/max, both goals, undo/reset sequences
+- [ ] T-O03 Record goldens to `test/golden/*.json`; harness test asserts legacy page matches its own goldens
+
+## G3 · Data (test-first)
+- [ ] T-D01 `src/data/sources.ts` + `definitions.ts`; tests: every cited key exists, footnote order preserved
+- [ ] T-D02 `src/data/levers.ts` (programs, policies, taxes, rate) + `baseline.ts`; tests: revenue parts sum to 5,403.3, bounds sane
+- [ ] T-D03 `src/data/presets.ts`; tests: presets reference real levers within bounds
+
+## G4 · Model (test-first, against goldens)
+- [ ] T-M01 `format.ts` (f, bn, tr, cash, sg, pc)
+- [ ] T-M02 `model.ts` lever effects: ch/gain/mul incl. policy × across-the-board and cap × SS rate
+- [ ] T-M03 Totals, bar segments with fit scaling, headline, meter, split text
+- [ ] T-M04 Reference panels (Z, Y, A) and copy-plan text
+- [ ] T-M05 Plan load/validate (no legacy migration), undo stack
+
+## G5 · UI (test-first, against goldens)
+- [ ] T-U01 Port CSS verbatim; `index.html` shell
+- [ ] T-U02 Render lever rows, bars, scoreboard, reference panels, footnotes
+- [ ] T-U03 Events: inputs, presets, goals, undo (per-drag grouping), reset, copy, localStorage
+- [ ] T-U04 Tooltip: hover/focus/tap/pin, Esc, scroll-hide, positioning
+- [ ] T-U05 DOM golden test: TS build in jsdom reproduces every scenario
+
+## G6 · Launch polish
+- [ ] T-P01 Self-host Manrope (@fontsource)
+- [ ] T-P02 OG/Twitter meta, `og:image`, favicon
+- [ ] T-P03 `public/_headers`: CSP, HSTS, nosniff, referrer, frame-ancestors
+
+## G7 · Deploy
+- [ ] T-L01 Evan connects the repo in Cloudflare Pages (build `pnpm build`, out `dist`) and enables Web Analytics
+- [ ] T-L02 Custom domain `federal-budget.evanappel.me` on the Pages project
+- [ ] T-L03 curl smoke test of live domain; record `*.pages.dev` status
+- [ ] T-L04 Update `project.toml`, README; refresh domain atlas
