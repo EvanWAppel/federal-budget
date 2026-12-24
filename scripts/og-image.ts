@@ -1,5 +1,8 @@
 // Renders public/og.png, the 1200×630 social preview, from the page's own numbers.
 // Run once after a figure changes: node scripts/og-image.ts
+// Text uses system fonts (resvg can't read Fontsource's woff2), so output can differ by
+// machine; look at the PNG before committing. resvg ships per-platform binaries: if it
+// fails to load, Node and the installed binary disagree on architecture.
 import { writeFileSync } from "node:fs";
 import { Resvg } from "@resvg/resvg-js";
 import { RV, SP } from "../src/data/baseline.ts";

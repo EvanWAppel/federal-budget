@@ -45,7 +45,12 @@ describe("built page", () => {
   });
 
   it("has a description and social preview tags", () => {
-    expect(meta('name="description"')).toMatch(/^In fiscal 2026 the federal government spent/);
+    // The description is the page's own intro, so a figure change can't leave it stale.
+    const intro = doc.querySelector("header p")?.textContent?.replace(/\s+/g, " ") ?? "";
+    const description = meta('name="description"') ?? "";
+    expect(description.length).toBeGreaterThan(40);
+    expect(intro.startsWith(description)).toBe(true);
+    expect(meta('property="og:description"')).toBe(description);
     expect(meta('property="og:title"')).toBe("Balance the federal budget");
     expect(meta('property="og:type"')).toBe("website");
     expect(meta('property="og:url"')).toBe(SITE);
