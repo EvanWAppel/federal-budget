@@ -26,3 +26,13 @@ The durable *why*. One entry per decision with a **real trade-off** — what was
 **Chose:** drop the `old()` saved-plan migration and the `window.claude.hot` hooks; self-host Manrope; add OG/Twitter meta, an og:image and a favicon; enable Cloudflare Web Analytics.
 **Rejected:** a strictly byte-faithful port.
 **Why:** the migration and hooks served only the artifact runtime. Self-hosting removes the only third-party request and lets the CSP stay `self`-only apart from the analytics beacon. Golden scenarios exclude migrated plans for this reason.
+
+## D-006 · 2026-12-23 · Strict CSP; set computed widths through the CSSOM
+**Chose:** the TS port sets bar and panel widths with `el.style` instead of `style=""` inside HTML strings, so the CSP needs no `'unsafe-inline'` for styles.
+**Rejected:** allowing `'unsafe-inline'` styles to keep the markup closer to legacy.
+**Why:** review of PR #1 found the legacy page writes inline style attributes, which a strict CSP blocks, and the bars would collapse. CSSOM writes are allowed under CSP and render the same pixels. Goldens compare width values, not raw markup. Confirmed by Evan.
+
+## D-007 · 2026-12-23 · GitHub Actions as a required check (amends D-003)
+**Chose:** a CI workflow (lint, typecheck, test, build) that is a required status check on `main`.
+**Rejected:** relying on local prek hooks and the orchestrator's central Check alone.
+**Why:** D-003 assumed "green checks on the PR" would gate Cloudflare's deploy of `main`, but no checks existed. Review of PR #1 caught it. A required check means only green code merges, so only green code deploys. It needs no secrets. Confirmed by Evan.

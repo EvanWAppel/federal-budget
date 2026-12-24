@@ -13,11 +13,12 @@ group, and a fresh-context review before each merge to `main`.
 - [x] T-S01 Create public repo `EvanWAppel/federal-budget`, push, apply branch protection
 - [ ] T-S02 pnpm + Vite + strict TS + Vitest (jsdom) + Biome; scripts `dev build test lint typecheck`
 - [ ] T-S03 prek hooks: Biome, tsc, Vitest
-- [ ] T-S04 Move `site/index.html` → `legacy/index.html` (frozen oracle); drop Python ignores
+- [ ] T-S04 Move `site/index.html` → `legacy/index.html` (frozen oracle); drop Python ignores; set `project.toml` `[commands]` to pnpm
+- [ ] T-S05 GitHub Actions CI (lint, typecheck, test, build); make it a required status check on `main` (D-007)
 
 ## G2 · Oracle
-- [ ] T-O01 jsdom harness that loads `legacy/index.html` with stubs (ResizeObserver, fonts, clipboard)
-- [ ] T-O02 Scenario list: zero, 6 presets, every lever at min/max, both goals, undo/reset sequences
+- [ ] T-O01 jsdom harness that loads `legacy/index.html`. Install stubs (ResizeObserver, `document.fonts`, clipboard) *before* the script runs. Use a fresh JSDOM with a real URL per scenario so localStorage doesn't leak, and fake timers for the copy feedback. Exclude the jsdom-only `tiny` class from comparisons, since `clientWidth` is always 0
+- [ ] T-O02 Scenario list: zero, 6 presets, every lever at min/max, both goals, undo/reset sequences. Also snapshot the static DOM after startup (definitions, superscripts, footnotes) and the tooltip HTML for every `data-t`
 - [ ] T-O03 Record goldens to `test/golden/*.json`; harness test asserts legacy page matches its own goldens
 
 ## G3 · Data (test-first)
@@ -38,11 +39,12 @@ group, and a fresh-context review before each merge to `main`.
 - [ ] T-U03 Events: inputs, presets, goals, undo (per-drag grouping), reset, copy, localStorage
 - [ ] T-U04 Tooltip: hover/focus/tap/pin, Esc, scroll-hide, positioning
 - [ ] T-U05 DOM golden test: TS build in jsdom reproduces every scenario
+- [ ] T-U06 CSS parity test: built CSS keeps every legacy rule, including `light-dark()`, coarse-pointer and reduced-motion; pin `build.cssTarget`
 
 ## G6 · Launch polish
 - [ ] T-P01 Self-host Manrope (@fontsource)
 - [ ] T-P02 OG/Twitter meta, `og:image`, favicon
-- [ ] T-P03 `public/_headers`: CSP, HSTS, nosniff, referrer, frame-ancestors
+- [ ] T-P03 `public/_headers`: strict CSP (no `'unsafe-inline'`, D-006; `script-src` adds `https://static.cloudflareinsights.com`, `connect-src` adds `https://cloudflareinsights.com`), HSTS, nosniff, referrer, frame-ancestors
 
 ## G7 · Deploy
 - [ ] T-L01 Evan connects the repo in Cloudflare Pages (build `pnpm build`, out `dist`) and enables Web Analytics

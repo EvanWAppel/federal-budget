@@ -57,7 +57,7 @@ Carried over from the artifact unchanged:
 | Social Security and Medicare | Ten CBO-scored policies (checkboxes, one select, two sliders) plus across-the-board % sliders; policy savings scale with the across-the-board cut |
 | Interest | Locked net interest note; interest-rate slider (2–7%) applied to all publicly held debt |
 | Other programs | Eleven programs, −100% to +50% |
-| Taxes | Twelve tax levers with "beyond what CBO tested" warnings; the wage-cap lever scales with the Social Security payroll rate |
+| Taxes | Twelve tax levers; the eleven sliders warn when moved beyond what CBO tested; the wage-cap lever scales with the Social Security payroll rate |
 | Reference panels | Program-elimination shares, benefit-reform shares, rate each tax would need alone |
 | Definitions | Hover, focus or tap a dotted term or bar segment for a tooltip with sources; Esc closes; scroll hides |
 | Footnotes | Numbered source list; superscripts link to it |
@@ -95,7 +95,8 @@ Changes from the artifact, all chosen in the interview:
   The model tests and the DOM tests must both match those recordings exactly.
 - **Hosting:** Cloudflare Pages via its Git integration. `main` deploys to production and pull
   requests get preview URLs. No API token is stored anywhere. A `_headers` file sets the
-  security headers, including a CSP that allows only self and the analytics beacon.
+  security headers, including a strict CSP that allows only self and the analytics beacon (D-006).
+- **CI:** a GitHub Actions workflow runs lint, typecheck, tests and build. It is a required check on `main`, so only green code reaches Cloudflare (D-007).
 
 ## Data
 
@@ -109,7 +110,7 @@ spot-checks the figures against the primary sources. The agent does not re-resea
 
 - [ ] Golden-master suite green: the TS build reproduces every recorded scenario.
 - [ ] Unit tests, Biome and `tsc` green; prek hooks installed.
-- [ ] Public GitHub repo with standard branch protection on `main`.
+- [ ] Public GitHub repo with standard branch protection on `main`, and CI as a required check.
 - [ ] `https://federal-budget.evanappel.me` serves the build over HTTPS (curl-verified: 200,
       title, security headers, font and assets served from self).
 - [ ] `*.pages.dev` origin status recorded in `project.toml`.
