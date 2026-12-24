@@ -1,0 +1,519 @@
+{
+ "state": {
+  "v": {
+   "ss": 0,
+   "mc": 0,
+   "nd": 0,
+   "md": 0,
+   "is": 0,
+   "va": 0,
+   "he": 0,
+   "tr": 0,
+   "ju": 0,
+   "ed": 0,
+   "fa": 0,
+   "sc": 0,
+   "ot": 0,
+   "fra": 0,
+   "fm": 0,
+   "col": 0,
+   "di": 0,
+   "ag": 0,
+   "pb": 25,
+   "ma": 0,
+   "op": 0,
+   "gm": 0,
+   "bd": 0,
+   "b1": 0,
+   "b2": -3,
+   "b3": 0,
+   "cg": 0,
+   "co": 21,
+   "sr": 12.4,
+   "cap": 0,
+   "hi": 2.9,
+   "vt": 0,
+   "cu": 10,
+   "gs": 18.4,
+   "cb": 0,
+   "ir": 3.4
+  },
+  "goal": 0
+ },
+ "headline": "$2.04 trillion short",
+ "meter": "0%",
+ "split": "Spending $0 · Revenue widens the gap by $47 billion",
+ "spendingTotal": "$7.40 trillion",
+ "revenueTotal": "$5.36 trillion",
+ "spendingBar": [
+  {
+   "tip": "<b>Net interest and rates · $1,052 billion</b>Net interest is what the government pays on its debt minus the interest it receives. It depends mostly on interest rates and on how much debt the public holds, $32.4 trillion at the end of fiscal 2026.<small>Sources: <a href=\"https://www.cbo.gov/system/files/2020-12/56780-Net-Interest-Primer.pdf\">Congressional Budget Office</a> [27], <a href=\"https://www.gao.gov/products/gao-27-108795\">Government Accountability Office</a> [28]</small>",
+   "t": "ir",
+   "x": "$1,052 billion",
+   "className": "k",
+   "label": "Interest, $1,052 billion",
+   "html": "Interest<br>1,052",
+   "width": "calc(14.2214% - 2px)"
+  },
+  {
+   "tip": "<b>Social Security · $1,667 billion</b>Monthly benefits for retired workers, survivors and people with disabilities, funded mainly by payroll taxes. It pays 71.8 million people an average of $1,947 a month. CBO expects its retirement trust fund to run out in 2032.<small>Sources: <a href=\"https://democrats-budget.house.gov/budgets/budget-functions\">House Budget Committee Democrats</a> [5], <a href=\"https://www.ssa.gov/policy/docs/quickfacts/stat_snapshot/\">Social Security Administration</a> [7], <a href=\"https://www.cbo.gov/budget-options/62966\">Congressional Budget Office</a> [31]</small>",
+   "t": "ss",
+   "x": "$1,667 billion",
+   "className": "",
+   "label": "Social Security, $1,667 billion",
+   "html": "Social Security<br>1,667",
+   "width": "calc(22.5409% - 2px)"
+  },
+  {
+   "tip": "<b>Medicare · $1,073 billion</b>Federal health insurance for people 65 or older and some younger people with disabilities. It covers about 70 million people. This figure is net of premiums.<small>Sources: <a href=\"https://www.hhs.gov/answers/medicare-and-medicaid/what-is-the-difference-between-medicare-medicaid\">Department of Health and Human Services</a> [8], <a href=\"https://www.kff.org/medicare/medicare-advantage-in-2026-enrollment-update-and-key-trends/\">KFF</a> [9], <a href=\"https://www.cbo.gov/publication/61986\">Congressional Budget Office</a> [3]</small>",
+   "t": "mc",
+   "x": "$1,073 billion",
+   "className": "",
+   "label": "Medicare, $1,073 billion",
+   "html": "Medicare<br>1,073",
+   "width": "calc(14.5026% - 2px)"
+  },
+  {
+   "tip": "<b>Defense · $965 billion</b>The military activities of the Defense Department, nuclear weapons work at the Energy Department, and related security activities.<small>Sources: <a href=\"https://democrats-budget.house.gov/budgets/budget-functions\">House Budget Committee Democrats</a> [5]</small>",
+   "t": "nd",
+   "x": "$965 billion",
+   "className": "",
+   "label": "Defense, $965 billion",
+   "html": "Defense<br>965",
+   "width": "calc(13.0505% - 2px)"
+  },
+  {
+   "tip": "<b>Medicaid · $723 billion</b>Health coverage for people with limited income, run by states and paid for jointly by states and the federal government. It often covers nursing home care, which Medicare generally doesn’t. This is the federal share only.<small>Sources: <a href=\"https://www.hhs.gov/answers/medicare-and-medicaid/what-is-the-difference-between-medicare-medicaid\">Department of Health and Human Services</a> [8], <a href=\"https://www.medicaid.gov/resources-for-states/downloads/eligib-oper-and-enrol-snap-aug2026.pdf\">Medicaid.gov</a> [10]</small>",
+   "t": "md",
+   "x": "$723 billion",
+   "className": "",
+   "label": "Medicaid, $723 billion",
+   "html": "Medicaid<br>723",
+   "width": "calc(9.77569% - 2px)"
+  },
+  {
+   "tip": "<b>Income support · $694 billion</b>Aid for people with low incomes, such as food, housing and disability assistance, plus unemployment benefits and federal employees’ pensions. The budget calls this category “income security”.<small>Sources: <a href=\"https://democrats-budget.house.gov/budgets/budget-functions\">House Budget Committee Democrats</a> [5], <a href=\"https://www.everycrsreport.com/reports/98-280.html\">Congressional Research Service</a> [6]</small>",
+   "t": "is",
+   "x": "$694 billion",
+   "className": "",
+   "label": "Income support, $694 billion",
+   "html": "Income support<br>694",
+   "width": "calc(9.38628% - 2px)"
+  },
+  {
+   "tip": "<b>Veterans · $416 billion</b>Health care, disability compensation, pensions, education and housing programs for veterans.<small>Sources: <a href=\"https://democrats-budget.house.gov/budgets/budget-functions\">House Budget Committee Democrats</a> [5]</small>",
+   "t": "va",
+   "x": "$416 billion",
+   "className": "",
+   "label": "Veterans, $416 billion",
+   "html": "Veterans<br>416",
+   "width": "calc(5.62744% - 2px)"
+  },
+  {
+   "tip": "<b>Other health · $303 billion</b>Health spending outside Medicare and Medicaid, including children’s health insurance, marketplace insurance subsidies, medical research and disease prevention.<small>Sources: <a href=\"https://democrats-budget.house.gov/budgets/budget-functions\">House Budget Committee Democrats</a> [5], <a href=\"https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf\">U.S. Treasury</a> [1]</small>",
+   "t": "he",
+   "x": "$303 billion",
+   "className": "",
+   "label": "Other health, $303 billion",
+   "html": "Other health<br>303",
+   "width": "calc(4.09146% - 2px)"
+  },
+  {
+   "tip": "<b>All other programs · $503 billion</b>Transportation, justice, education, foreign affairs, science and everything else, less $155 billion in offsetting receipts.<small>Sources: <a href=\"https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf\">U.S. Treasury</a> [1], <a href=\"https://www.everycrsreport.com/reports/98-280.html\">Congressional Research Service</a> [6]</small>",
+   "t": "all",
+   "x": "$503 billion",
+   "className": "",
+   "label": "All other programs, $503 billion",
+   "html": "All other programs<br>503",
+   "width": "calc(6.80377% - 2px)"
+  }
+ ],
+ "revenueBar": [
+  {
+   "tip": "<b>Income tax · $2,798 billion</b>Tax on income is charged in layers called brackets. In 2026 a single filer pays 10% on the first $12,400 of taxable income, 12% on the next layer, and so on up to 37%. A higher rate applies only to income inside its bracket.<small>Sources: <a href=\"https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill\">Internal Revenue Service</a> [12], <a href=\"https://www.cbo.gov/budget-options/62984\">Congressional Budget Office</a> [14]</small>",
+   "t": "it",
+   "x": "$2,798 billion",
+   "className": "",
+   "label": "Income tax, $2,798 billion",
+   "html": "Income tax<br>2,798",
+   "width": "calc(37.8349% - 2px)"
+  },
+  {
+   "tip": "<b>Payroll taxes · $1,754 billion</b>Taxes on wages that fund Social Security and part of Medicare. Workers and employers each pay 6.2% for Social Security, up to a wage cap, and 1.45% for Medicare.<small>Sources: <a href=\"https://www.taxpolicycenter.org/briefing-book/what-are-major-federal-payroll-taxes-and-how-much-money-do-they-raise\">Tax Policy Center</a> [15], <a href=\"https://www.ssa.gov/OACT/COLA/cbb.html\">Social Security Administration</a> [16]</small>",
+   "t": "ptx",
+   "x": "$1,754 billion",
+   "className": "",
+   "label": "Payroll taxes, $1,754 billion",
+   "html": "Payroll taxes<br>1,754",
+   "width": "calc(23.7202% - 2px)"
+  },
+  {
+   "tip": "<b>Corporate income tax · $381 billion</b>A 21% federal tax on corporate profits, meaning receipts minus costs such as wages, materials and interest. Many businesses, such as partnerships, don’t pay it. Their owners pay individual income tax instead.<small>Sources: <a href=\"https://taxpolicycenter.org/briefing-book/how-does-corporate-income-tax-work\">Tax Policy Center</a> [18], <a href=\"https://www.cbo.gov/budget-options/62998\">Congressional Budget Office</a> [19]</small>",
+   "t": "co",
+   "x": "$381 billion",
+   "className": "",
+   "label": "Corporate tax, $381 billion",
+   "html": "Corporate tax<br>381",
+   "width": "calc(5.15698% - 2px)"
+  },
+  {
+   "tip": "<b>Tariffs · $173 billion</b>Taxes on imported goods, also called customs duties. The importing company pays at the border, but the cost often reaches consumers through higher prices. CBO puts the average rate at about 10%, up from about 2% in 2024. Higher rates also shrink imports.<small>Sources: <a href=\"https://www.everycrsreport.com/reports/IF11030.html\">Congressional Research Service</a> [25], <a href=\"https://usafacts.org/articles/what-are-tariffs-and-how-do-they-work/\">USAFacts</a> [26], <a href=\"https://www.cbo.gov/publication/62704\">Congressional Budget Office</a> [13], <a href=\"https://www.cbo.gov/budget-options/63010\">Congressional Budget Office</a> [46]</small>",
+   "t": "cu",
+   "x": "$173 billion",
+   "className": "",
+   "label": "Tariffs, $173 billion",
+   "html": "Tariffs<br>173",
+   "width": "calc(2.34187% - 2px)"
+  },
+  {
+   "tip": "<b>Other revenue · $249 billion</b>Excise taxes such as the gas tax, unemployment insurance taxes, estate and gift taxes, other retirement contributions and miscellaneous receipts.<small>Sources: <a href=\"https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf\">U.S. Treasury</a> [1]</small>",
+   "t": "oth",
+   "x": "$249 billion",
+   "className": "",
+   "label": "Other, $249 billion",
+   "html": "Other<br>249",
+   "width": "calc(3.36542% - 2px)"
+  },
+  {
+   "tip": "<b>Deficit · $2,040 billion</b>The amount by which spending exceeds revenue in a year. The government borrows to cover it, which adds to the debt. In 2026 it was 6.2% of GDP.<small>Sources: <a href=\"https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-05-734SP/html/GAOREPORTS-GAO-05-734SP.htm\">Government Accountability Office</a> [2], <a href=\"https://www.cbo.gov/publication/61986\">Congressional Budget Office</a> [3]</small>",
+   "t": "def",
+   "x": "$2,040 billion",
+   "className": "gap",
+   "label": "Deficit, $2,040 billion",
+   "html": "Deficit<br>2,040",
+   "width": "calc(27.5806% - 2px)"
+  }
+ ],
+ "levers": {
+  "fra": {
+   "value": "on",
+   "checked": false,
+   "shown": "Off",
+   "effect": "",
+   "note": "",
+   "valueText": null,
+   "fill": ""
+  },
+  "fm": {
+   "value": "0",
+   "checked": null,
+   "shown": "",
+   "effect": "",
+   "note": "",
+   "valueText": null,
+   "fill": ""
+  },
+  "col": {
+   "value": "on",
+   "checked": false,
+   "shown": "Off",
+   "effect": "",
+   "note": "",
+   "valueText": null,
+   "fill": ""
+  },
+  "di": {
+   "value": "on",
+   "checked": false,
+   "shown": "Off",
+   "effect": "",
+   "note": "",
+   "valueText": null,
+   "fill": ""
+  },
+  "ss": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%)"
+  },
+  "ag": {
+   "value": "on",
+   "checked": false,
+   "shown": "Off",
+   "effect": "",
+   "note": "",
+   "valueText": null,
+   "fill": ""
+  },
+  "pb": {
+   "value": "25",
+   "checked": null,
+   "shown": "25%",
+   "effect": "",
+   "note": "",
+   "valueText": "25%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 0%,var(--ink) 0% 0%,var(--track) 0%)"
+  },
+  "ma": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 0%,var(--ink) 0% 0%,var(--track) 0%)"
+  },
+  "op": {
+   "value": "on",
+   "checked": false,
+   "shown": "Off",
+   "effect": "",
+   "note": "",
+   "valueText": null,
+   "fill": ""
+  },
+  "gm": {
+   "value": "on",
+   "checked": false,
+   "shown": "Off",
+   "effect": "",
+   "note": "",
+   "valueText": null,
+   "fill": ""
+  },
+  "bd": {
+   "value": "on",
+   "checked": false,
+   "shown": "Off",
+   "effect": "",
+   "note": "",
+   "valueText": null,
+   "fill": ""
+  },
+  "mc": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%)"
+  },
+  "ir": {
+   "value": "3.4",
+   "checked": null,
+   "shown": "3.4%",
+   "effect": "",
+   "note": "Not a policy choice, but it matters. Now about 3.4%.",
+   "valueText": "3.4%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 27.999999999999996%,var(--ink) 27.999999999999996% 27.999999999999996%,var(--track) 27.999999999999996%)"
+  },
+  "nd": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%)"
+  },
+  "md": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%)"
+  },
+  "is": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%)"
+  },
+  "va": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%)"
+  },
+  "he": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%)"
+  },
+  "tr": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%)"
+  },
+  "ju": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%)"
+  },
+  "ed": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%)"
+  },
+  "fa": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%)"
+  },
+  "sc": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%)"
+  },
+  "ot": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%)"
+  },
+  "b1": {
+   "value": "0",
+   "checked": null,
+   "shown": "10, 12, 22%",
+   "effect": "",
+   "note": "",
+   "valueText": "10, 12, 22%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 13.043478260869565%,var(--ink) 13.043478260869565% 13.043478260869565%,var(--track) 13.043478260869565%)"
+  },
+  "b2": {
+   "value": "-3",
+   "checked": null,
+   "shown": "21, 29%",
+   "effect": "Adds $47B",
+   "note": "",
+   "valueText": "21, 29%, adds $47 billion",
+   "fill": "linear-gradient(90deg,var(--track) 0%,var(--ink) 0% 9.090909090909092%,var(--track) 9.090909090909092%)"
+  },
+  "b3": {
+   "value": "0",
+   "checked": null,
+   "shown": "35, 37%",
+   "effect": "",
+   "note": "",
+   "valueText": "35, 37%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 6.976744186046512%,var(--ink) 6.976744186046512% 6.976744186046512%,var(--track) 6.976744186046512%)"
+  },
+  "cg": {
+   "value": "0",
+   "checked": null,
+   "shown": "0, 15, 20%",
+   "effect": "",
+   "note": "",
+   "valueText": "0, 15, 20%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 0%,var(--ink) 0% 0%,var(--track) 0%)"
+  },
+  "co": {
+   "value": "21",
+   "checked": null,
+   "shown": "21%",
+   "effect": "",
+   "note": "",
+   "valueText": "21%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 24%,var(--ink) 24% 24%,var(--track) 24%)"
+  },
+  "sr": {
+   "value": "12.4",
+   "checked": null,
+   "shown": "12.4%",
+   "effect": "",
+   "note": "",
+   "valueText": "12.4%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 33.33333333333333%,var(--ink) 33.33333333333333% 33.33333333333333%,var(--track) 33.33333333333333%)"
+  },
+  "cap": {
+   "value": "on",
+   "checked": false,
+   "shown": "Off",
+   "effect": "",
+   "note": "",
+   "valueText": null,
+   "fill": ""
+  },
+  "hi": {
+   "value": "2.9",
+   "checked": null,
+   "shown": "2.9%",
+   "effect": "",
+   "note": "",
+   "valueText": "2.9%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 14.285714285714285%,var(--ink) 14.285714285714285% 14.285714285714285%,var(--track) 14.285714285714285%)"
+  },
+  "vt": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 0%,var(--ink) 0% 0%,var(--track) 0%)"
+  },
+  "cu": {
+   "value": "10",
+   "checked": null,
+   "shown": "10%",
+   "effect": "",
+   "note": "",
+   "valueText": "10%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 21.052631578947366%,var(--ink) 21.052631578947366% 21.052631578947366%,var(--track) 21.052631578947366%)"
+  },
+  "gs": {
+   "value": "18.4",
+   "checked": null,
+   "shown": "18.4¢",
+   "effect": "",
+   "note": "",
+   "valueText": "18.4¢, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 18.367346938775512%,var(--ink) 18.367346938775512% 18.367346938775512%,var(--track) 18.367346938775512%)"
+  },
+  "cb": {
+   "value": "0",
+   "checked": null,
+   "shown": "$0 a ton",
+   "effect": "",
+   "note": "",
+   "valueText": "$0 a ton, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 0%,var(--ink) 0% 0%,var(--track) 0%)"
+  }
+ },
+ "goalsPressed": [
+  "Balanced budget"
+ ],
+ "presetsPressed": [],
+ "undoDisabled": false,
+ "copied": "My federal budget plan (fiscal 2026 dollars)\nIncome tax, middle two: 21, 29% (adds $47 billion)\nDeficit left: $2.04 trillion"
+}

@@ -1,0 +1,79 @@
+[
+ {
+  "step": "hover term",
+  "hidden": false,
+  "title": "Fiscal year",
+  "left": "12px",
+  "top": "4px"
+ },
+ {
+  "step": "hover away, at once",
+  "hidden": false,
+  "title": "Fiscal year",
+  "left": "12px",
+  "top": "4px"
+ },
+ {
+  "step": "hover away, after delay",
+  "hidden": true,
+  "title": "",
+  "left": "12px",
+  "top": "4px"
+ },
+ {
+  "step": "touch hover term",
+  "hidden": true,
+  "title": "",
+  "left": "12px",
+  "top": "4px"
+ },
+ {
+  "step": "click term, hover away, after delay",
+  "hidden": false,
+  "title": "Fiscal year",
+  "left": "12px",
+  "top": "4px"
+ },
+ {
+  "step": "Escape",
+  "hidden": true,
+  "title": "",
+  "left": "12px",
+  "top": "4px"
+ },
+ {
+  "step": "Enter on term",
+  "hidden": false,
+  "title": "Fiscal year",
+  "left": "12px",
+  "top": "4px"
+ },
+ {
+  "step": "scroll",
+  "hidden": true,
+  "title": "",
+  "left": "12px",
+  "top": "4px"
+ },
+ {
+  "step": "click bar segment",
+  "hidden": false,
+  "title": "Net interest and rates · $1,052 billion",
+  "left": "12px",
+  "top": "4px"
+ },
+ {
+  "step": "click elsewhere",
+  "hidden": true,
+  "title": "",
+  "left": "12px",
+  "top": "4px"
+ },
+ {
+  "step": "hover term then tip, after delay",
+  "hidden": false,
+  "title": "Fiscal year",
+  "left": "12px",
+  "top": "4px"
+ }
+]

@@ -17,9 +17,9 @@ group, and a fresh-context review before each merge to `main`.
 - [x] T-S05 GitHub Actions CI (lint, typecheck, test, build); make it a required status check on `main` (D-007)
 
 ## G2 · Oracle
-- [ ] T-O01 jsdom harness that loads `legacy/index.html`. Install stubs (ResizeObserver, `document.fonts`, clipboard) *before* the script runs. Use a fresh JSDOM with a real URL per scenario so localStorage doesn't leak, and fake timers for the copy feedback. Exclude the jsdom-only `tiny` class from comparisons, since `clientWidth` is always 0
-- [ ] T-O02 Scenario list: zero, 6 presets, every lever at min/max, both goals, undo/reset sequences. Also snapshot the static DOM after startup (definitions, superscripts, footnotes) and the tooltip HTML for every `data-t`
-- [ ] T-O03 Record goldens to `test/golden/*.json`; harness test asserts legacy page matches its own goldens
+- [x] T-O01 jsdom harness that loads `legacy/index.html`. Install stubs (ResizeObserver, `document.fonts`, clipboard) *before* the script runs. Use a fresh JSDOM with a real URL per scenario so localStorage doesn't leak, and fake timers for the copy feedback. Exclude the jsdom-only `tiny` class from comparisons, since `clientWidth` is always 0
+- [x] T-O02 Scenario list: zero, 6 presets, every lever at min/max, both goals, undo/reset sequences. Also snapshot the static DOM after startup (definitions, superscripts, footnotes) and the tooltip HTML for every `data-t`
+- [x] T-O03 Record goldens to `test/golden/*.json`; harness test asserts legacy page matches its own goldens
 
 ## G3 · Data (test-first)
 - [ ] T-D01 `src/data/sources.ts` + `definitions.ts`; tests: every cited key exists, footnote order preserved
@@ -37,8 +37,8 @@ group, and a fresh-context review before each merge to `main`.
 - [ ] T-U01 Port CSS verbatim; `index.html` shell
 - [ ] T-U02 Render lever rows, bars, scoreboard, reference panels, footnotes
 - [ ] T-U03 Events: inputs, presets, goals, undo (per-drag grouping), reset, copy, localStorage
-- [ ] T-U04 Tooltip: hover/focus/tap/pin, Esc, scroll-hide, positioning
-- [ ] T-U05 DOM golden test: TS build in jsdom reproduces every scenario
+- [ ] T-U04 Tooltip: hover/focus/tap/pin, Esc, scroll-hide, positioning. Must match `_tooltip-trace` golden; focus-visible show is unit-tested (jsdom never matches `:focus-visible`)
+- [ ] T-U05 DOM golden test: TS build bundled to an inline IIFE, booted via `bootPage()`, reproduces every scenario (harness boot contract)
 - [ ] T-U06 CSS parity test: built CSS keeps every legacy rule, including `light-dark()`, coarse-pointer and reduced-motion; pin `build.cssTarget`
 
 ## G6 · Launch polish

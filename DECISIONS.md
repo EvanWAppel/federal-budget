@@ -36,3 +36,8 @@ The durable *why*. One entry per decision with a **real trade-off** — what was
 **Chose:** a CI workflow (lint, typecheck, test, build) that is a required status check on `main`.
 **Rejected:** relying on local prek hooks and the orchestrator's central Check alone.
 **Why:** D-003 assumed "green checks on the PR" would gate Cloudflare's deploy of `main`, but no checks existed. Review of PR #1 caught it. A required check means only green code merges, so only green code deploys. It needs no secrets. Confirmed by Evan.
+
+## D-008 · 2026-12-24 · Reject non-integer option indexes in saved plans *(drafted — awaiting Evan's confirmation)*
+**Chose:** when loading a saved plan, the port treats a non-integer value for the benefit-formula select (`fm`) as invalid and falls back to current law, as it already does for out-of-range values.
+**Rejected:** copying legacy exactly. Legacy accepts `fm: 1.5` because it only checks the range, then crashes `draw()` on `opts[1.5]` and leaves a half-rendered page.
+**Why:** review of PR #3 found it. Only a hand-edited or corrupted `localStorage` can produce it, but a crash is never the faithful behavior worth keeping. This is the only deliberate divergence from the oracle so far, so it is excluded from the goldens and gets its own unit test in G4.
