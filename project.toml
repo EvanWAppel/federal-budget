@@ -41,6 +41,6 @@ done = []
 description = "Balance the federal budget: fiscal 2026 actuals, CBO-scored levers for taxes, Social Security, Medicare and other spending"
 
 [commands]
-setup = "uv sync"
-test = "uv run pytest -q"
-lint = "uv run ruff check ."
+setup = "pnpm install"
+test = "pnpm test"
+lint = "pnpm lint"

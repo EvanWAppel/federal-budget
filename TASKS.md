@@ -11,10 +11,10 @@ group, and a fresh-context review before each merge to `main`.
 
 ## G1 · Scaffold
 - [x] T-S01 Create public repo `EvanWAppel/federal-budget`, push, apply branch protection
-- [ ] T-S02 pnpm + Vite + strict TS + Vitest (jsdom) + Biome; scripts `dev build test lint typecheck`
-- [ ] T-S03 prek hooks: Biome, tsc, Vitest
-- [ ] T-S04 Move `site/index.html` → `legacy/index.html` (frozen oracle); drop Python ignores; set `project.toml` `[commands]` to pnpm
-- [ ] T-S05 GitHub Actions CI (lint, typecheck, test, build); make it a required status check on `main` (D-007)
+- [x] T-S02 pnpm + Vite + strict TS + Vitest (jsdom) + Biome; scripts `dev build test lint typecheck`
+- [x] T-S03 prek hooks: Biome, tsc, Vitest
+- [x] T-S04 Move `site/index.html` → `legacy/index.html` (frozen oracle); drop Python ignores; set `project.toml` `[commands]` to pnpm
+- [x] T-S05 GitHub Actions CI (lint, typecheck, test, build); make it a required status check on `main` (D-007)
 
 ## G2 · Oracle
 - [ ] T-O01 jsdom harness that loads `legacy/index.html`. Install stubs (ResizeObserver, `document.fonts`, clipboard) *before* the script runs. Use a fresh JSDOM with a real URL per scenario so localStorage doesn't leak, and fake timers for the copy feedback. Exclude the jsdom-only `tiny` class from comparisons, since `clientWidth` is always 0
