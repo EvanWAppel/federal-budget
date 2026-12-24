@@ -17,9 +17,9 @@ group, and a fresh-context review before each merge to `main`.
 - [x] T-S05 GitHub Actions CI (lint, typecheck, test, build); make it a required status check on `main` (D-007)
 
 ## G2 · Oracle
-- [ ] T-O01 jsdom harness that loads `legacy/index.html`. Install stubs (ResizeObserver, `document.fonts`, clipboard) *before* the script runs. Use a fresh JSDOM with a real URL per scenario so localStorage doesn't leak, and fake timers for the copy feedback. Exclude the jsdom-only `tiny` class from comparisons, since `clientWidth` is always 0
-- [ ] T-O02 Scenario list: zero, 6 presets, every lever at min/max, both goals, undo/reset sequences. Also snapshot the static DOM after startup (definitions, superscripts, footnotes) and the tooltip HTML for every `data-t`
-- [ ] T-O03 Record goldens to `test/golden/*.json`; harness test asserts legacy page matches its own goldens
+- [x] T-O01 jsdom harness that loads `legacy/index.html`. Install stubs (ResizeObserver, `document.fonts`, clipboard) *before* the script runs. Use a fresh JSDOM with a real URL per scenario so localStorage doesn't leak, and fake timers for the copy feedback. Exclude the jsdom-only `tiny` class from comparisons, since `clientWidth` is always 0
+- [x] T-O02 Scenario list: zero, 6 presets, every lever at min/max, both goals, undo/reset sequences. Also snapshot the static DOM after startup (definitions, superscripts, footnotes) and the tooltip HTML for every `data-t`
+- [x] T-O03 Record goldens to `test/golden/*.json`; harness test asserts legacy page matches its own goldens
 
 ## G3 · Data (test-first)
 - [ ] T-D01 `src/data/sources.ts` + `definitions.ts`; tests: every cited key exists, footnote order preserved

@@ -1,0 +1,504 @@
+{
+ "state": {
+  "v": {
+   "ss": 0,
+   "mc": 0,
+   "nd": 0,
+   "md": 0,
+   "is": 0,
+   "va": 0,
+   "he": 0,
+   "tr": 0,
+   "ju": 0,
+   "ed": 0,
+   "fa": 0,
+   "sc": 0,
+   "ot": 0,
+   "fra": 0,
+   "fm": 0,
+   "col": 0,
+   "di": 0,
+   "ag": 0,
+   "pb": 25,
+   "ma": 0,
+   "op": 0,
+   "gm": 0,
+   "bd": 0,
+   "b1": 20,
+   "b2": 30,
+   "b3": 40,
+   "cg": 20,
+   "co": 40,
+   "sr": 24.4,
+   "cap": 1,
+   "hi": 14.9,
+   "vt": 25,
+   "cu": 40,
+   "gs": 98.4,
+   "cb": 100,
+   "ir": 3.4
+  },
+  "goal": 0
+ },
+ "headline": "$6.99 trillion surplus",
+ "meter": "100%",
+ "split": "Spending $0 · Revenue closes $8,979 billion",
+ "spendingTotal": "$7.40 trillion",
+ "revenueTotal": "$14.38 trillion",
+ "spendingBar": [
+  {
+   "t": "ir",
+   "x": "$1,052 billion",
+   "className": "k",
+   "label": "Interest, $1,052 billion",
+   "html": "Interest<br>1,052",
+   "width": "calc(7.31322% - 2px)"
+  },
+  {
+   "t": "ss",
+   "x": "$1,667 billion",
+   "className": "",
+   "label": "Social Security, $1,667 billion",
+   "html": "Social Security<br>1,667",
+   "width": "calc(11.5914% - 2px)"
+  },
+  {
+   "t": "mc",
+   "x": "$1,073 billion",
+   "className": "",
+   "label": "Medicare, $1,073 billion",
+   "html": "Medicare<br>1,073",
+   "width": "calc(7.45784% - 2px)"
+  },
+  {
+   "t": "nd",
+   "x": "$965 billion",
+   "className": "",
+   "label": "Defense, $965 billion",
+   "html": "Defense<br>965",
+   "width": "calc(6.71108% - 2px)"
+  },
+  {
+   "t": "md",
+   "x": "$723 billion",
+   "className": "",
+   "label": "Medicaid, $723 billion",
+   "html": "Medicaid<br>723",
+   "width": "calc(5.02706% - 2px)"
+  },
+  {
+   "t": "is",
+   "x": "$694 billion",
+   "className": "",
+   "label": "Income support, $694 billion",
+   "html": "Income support<br>694",
+   "width": "calc(4.82681% - 2px)"
+  },
+  {
+   "t": "va",
+   "x": "$416 billion",
+   "className": "",
+   "label": "Veterans, $416 billion",
+   "html": "Veterans<br>416",
+   "width": "calc(2.89386% - 2px)"
+  },
+  {
+   "t": "he",
+   "x": "$303 billion",
+   "className": "",
+   "label": "Other health, $303 billion",
+   "html": "Other health<br>303",
+   "width": "calc(2.10399% - 2px)"
+  },
+  {
+   "t": "all",
+   "x": "$503 billion",
+   "className": "",
+   "label": "All other programs, $503 billion",
+   "html": "All other programs<br>503",
+   "width": "calc(3.49878% - 2px)"
+  }
+ ],
+ "revenueBar": [
+  {
+   "t": "it",
+   "x": "$5,754 billion",
+   "className": "",
+   "label": "Income tax, $5,754 billion",
+   "html": "Income tax<br>5,754",
+   "width": "calc(40.0082% - 2px)"
+  },
+  {
+   "t": "ptx",
+   "x": "$4,510 billion",
+   "className": "",
+   "label": "Payroll taxes, $4,510 billion",
+   "html": "Payroll taxes<br>4,510",
+   "width": "calc(31.3614% - 2px)"
+  },
+  {
+   "t": "co",
+   "x": "$656 billion",
+   "className": "",
+   "label": "Corporate tax, $656 billion",
+   "html": "Corporate tax<br>656",
+   "width": "calc(4.55966% - 2px)"
+  },
+  {
+   "t": "cu",
+   "x": "$788 billion",
+   "className": "",
+   "label": "Tariffs, $788 billion",
+   "html": "Tariffs<br>788",
+   "width": "calc(5.48236% - 2px)"
+  },
+  {
+   "t": "oth",
+   "x": "$367 billion",
+   "className": "",
+   "label": "Other, $367 billion",
+   "html": "Other<br>367",
+   "width": "calc(2.55525% - 2px)"
+  },
+  {
+   "t": "nt",
+   "x": "$2,306 billion",
+   "className": "",
+   "label": "New taxes, $2,306 billion",
+   "html": "New taxes<br>2,306",
+   "width": "calc(16.0331% - 2px)"
+  }
+ ],
+ "levers": {
+  "fra": {
+   "value": "on",
+   "checked": false,
+   "shown": "Off",
+   "effect": "",
+   "note": "",
+   "valueText": null,
+   "fill": ""
+  },
+  "fm": {
+   "value": "0",
+   "checked": null,
+   "shown": "",
+   "effect": "",
+   "note": "",
+   "valueText": null,
+   "fill": ""
+  },
+  "col": {
+   "value": "on",
+   "checked": false,
+   "shown": "Off",
+   "effect": "",
+   "note": "",
+   "valueText": null,
+   "fill": ""
+  },
+  "di": {
+   "value": "on",
+   "checked": false,
+   "shown": "Off",
+   "effect": "",
+   "note": "",
+   "valueText": null,
+   "fill": ""
+  },
+  "ss": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%)"
+  },
+  "ag": {
+   "value": "on",
+   "checked": false,
+   "shown": "Off",
+   "effect": "",
+   "note": "",
+   "valueText": null,
+   "fill": ""
+  },
+  "pb": {
+   "value": "25",
+   "checked": null,
+   "shown": "25%",
+   "effect": "",
+   "note": "",
+   "valueText": "25%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 0%,var(--ink) 0% 0%,var(--track) 0%)"
+  },
+  "ma": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 0%,var(--ink) 0% 0%,var(--track) 0%)"
+  },
+  "op": {
+   "value": "on",
+   "checked": false,
+   "shown": "Off",
+   "effect": "",
+   "note": "",
+   "valueText": null,
+   "fill": ""
+  },
+  "gm": {
+   "value": "on",
+   "checked": false,
+   "shown": "Off",
+   "effect": "",
+   "note": "",
+   "valueText": null,
+   "fill": ""
+  },
+  "bd": {
+   "value": "on",
+   "checked": false,
+   "shown": "Off",
+   "effect": "",
+   "note": "",
+   "valueText": null,
+   "fill": ""
+  },
+  "mc": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%)"
+  },
+  "ir": {
+   "value": "3.4",
+   "checked": null,
+   "shown": "3.4%",
+   "effect": "",
+   "note": "Not a policy choice, but it matters. Now about 3.4%.",
+   "valueText": "3.4%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 27.999999999999996%,var(--ink) 27.999999999999996% 27.999999999999996%,var(--track) 27.999999999999996%)"
+  },
+  "nd": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%)"
+  },
+  "md": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%)"
+  },
+  "is": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%)"
+  },
+  "va": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%)"
+  },
+  "he": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%)"
+  },
+  "tr": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%)"
+  },
+  "ju": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%)"
+  },
+  "ed": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%)"
+  },
+  "fa": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%)"
+  },
+  "sc": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%)"
+  },
+  "ot": {
+   "value": "0",
+   "checked": null,
+   "shown": "0%",
+   "effect": "",
+   "note": "",
+   "valueText": "0%, saves $0 billion",
+   "fill": "linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%)"
+  },
+  "b1": {
+   "value": "20",
+   "checked": null,
+   "shown": "30, 32, 42%",
+   "effect": "Raises $1,762B",
+   "note": "Beyond the 2 points CBO tested, so this likely overstates the effect",
+   "valueText": "30, 32, 42%, saves $1,762 billion",
+   "fill": "linear-gradient(90deg,var(--track) 13.043478260869565%,var(--ink) 13.043478260869565% 100%,var(--track) 100%)"
+  },
+  "b2": {
+   "value": "30",
+   "checked": null,
+   "shown": "54, 62%",
+   "effect": "Raises $473B",
+   "note": "Beyond the 2 points CBO tested, so this likely overstates the effect",
+   "valueText": "54, 62%, saves $473 billion",
+   "fill": "linear-gradient(90deg,var(--track) 9.090909090909092%,var(--ink) 9.090909090909092% 100%,var(--track) 100%)"
+  },
+  "b3": {
+   "value": "40",
+   "checked": null,
+   "shown": "75, 77%",
+   "effect": "Raises $583B",
+   "note": "Beyond the 2 points CBO tested, so this likely overstates the effect",
+   "valueText": "75, 77%, saves $583 billion",
+   "fill": "linear-gradient(90deg,var(--track) 6.976744186046512%,var(--ink) 6.976744186046512% 100%,var(--track) 100%)"
+  },
+  "cg": {
+   "value": "20",
+   "checked": null,
+   "shown": "20, 35, 40%",
+   "effect": "Raises $90B",
+   "note": "Beyond the 2 points CBO tested, so this likely overstates the effect",
+   "valueText": "20, 35, 40%, saves $90 billion",
+   "fill": "linear-gradient(90deg,var(--track) 0%,var(--ink) 0% 100%,var(--track) 100%)"
+  },
+  "co": {
+   "value": "40",
+   "checked": null,
+   "shown": "40%",
+   "effect": "Raises $274B",
+   "note": "Beyond the 23% CBO tested, so this likely overstates the effect",
+   "valueText": "40%, saves $274 billion",
+   "fill": "linear-gradient(90deg,var(--track) 24%,var(--ink) 24% 100%,var(--track) 100%)"
+  },
+  "sr": {
+   "value": "24.4",
+   "checked": null,
+   "shown": "24.4%",
+   "effect": "Raises $1,083B",
+   "note": "$3,600 a year more from a $60,000 worker, and the same from the employer. Beyond the 14.4% CBO tested, so this likely overstates the effect",
+   "valueText": "24.4%, saves $1,083 billion",
+   "fill": "linear-gradient(90deg,var(--track) 33.33333333333333%,var(--ink) 33.33333333333333% 100%,var(--track) 100%)"
+  },
+  "cap": {
+   "value": "on",
+   "checked": true,
+   "shown": "On",
+   "effect": "Raises $331B",
+   "note": "",
+   "valueText": null,
+   "fill": ""
+  },
+  "hi": {
+   "value": "14.9",
+   "checked": null,
+   "shown": "14.9%",
+   "effect": "Raises $1,342B",
+   "note": "$3,600 a year more from a $60,000 worker, and the same from the employer. Beyond the 4.9% CBO tested, so this likely overstates the effect",
+   "valueText": "14.9%, saves $1,342 billion",
+   "fill": "linear-gradient(90deg,var(--track) 14.285714285714285%,var(--ink) 14.285714285714285% 100%,var(--track) 100%)"
+  },
+  "vt": {
+   "value": "25",
+   "checked": null,
+   "shown": "25%",
+   "effect": "Raises $1,993B",
+   "note": "A 25% tax built into the price of most goods and services. Beyond the 5% CBO tested, so this likely overstates the effect",
+   "valueText": "25%, saves $1,993 billion",
+   "fill": "linear-gradient(90deg,var(--track) 0%,var(--ink) 0% 100%,var(--track) 100%)"
+  },
+  "cu": {
+   "value": "40",
+   "checked": null,
+   "shown": "40%",
+   "effect": "Raises $615B",
+   "note": "Beyond the 2-point increase CBO tested, so this likely overstates the effect",
+   "valueText": "40%, saves $615 billion",
+   "fill": "linear-gradient(90deg,var(--track) 21.052631578947366%,var(--ink) 21.052631578947366% 100%,var(--track) 100%)"
+  },
+  "gs": {
+   "value": "98.4",
+   "checked": null,
+   "shown": "98.4¢",
+   "effect": "Raises $119B",
+   "note": "Beyond the 48.4¢ CBO tested, so this likely overstates the effect",
+   "valueText": "98.4¢, saves $119 billion",
+   "fill": "linear-gradient(90deg,var(--track) 18.367346938775512%,var(--ink) 18.367346938775512% 100%,var(--track) 100%)"
+  },
+  "cb": {
+   "value": "100",
+   "checked": null,
+   "shown": "$100 a ton",
+   "effect": "Raises $313B",
+   "note": "Beyond the $25 a ton CBO tested, so this likely overstates the effect",
+   "valueText": "$100 a ton, saves $313 billion",
+   "fill": "linear-gradient(90deg,var(--track) 0%,var(--ink) 0% 100%,var(--track) 100%)"
+  }
+ },
+ "goalsPressed": [
+  "Balanced budget"
+ ],
+ "presetsPressed": [],
+ "undoDisabled": false,
+ "copied": "My federal budget plan (fiscal 2026 dollars)\nIncome tax, bottom three brackets: 30, 32, 42% (closes $1,762 billion)\nIncome tax, middle two: 54, 62% (closes $473 billion)\nIncome tax, top two: 75, 77% (closes $583 billion)\nCapital gains: 20, 35, 40% (closes $90 billion)\nCorporate income tax: 40% (closes $274 billion)\nSocial Security payroll tax: 24.4% (closes $1,083 billion)\nRemove Social Security wage cap: On (closes $331 billion)\nMedicare payroll tax: 14.9% (closes $1,342 billion)\nValue-added tax: 25% (closes $1,993 billion)\nAverage tariff: 40% (closes $615 billion)\nGas tax: 98.4¢ (closes $119 billion)\nCarbon tax: $100 a ton (closes $313 billion)\nSurplus: $6.99 trillion"
+}
