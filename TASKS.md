@@ -28,11 +28,11 @@ group, and a fresh-context review before each merge to `main`.
 - [x] T-D03 `src/data/presets.ts`; tests: presets reference real levers within bounds
 
 ## G4 · Model (test-first, against goldens)
-- [ ] T-M01 ~~`format.ts`~~ moved to T-D00
-- [ ] T-M02 `model.ts` lever effects: ch/gain/mul incl. policy × across-the-board and cap × SS rate
-- [ ] T-M03 Totals, bar segments with fit scaling, headline, meter, split text
-- [ ] T-M04 Reference panels (Z, Y, A) and copy-plan text
-- [ ] T-M05 Plan load/validate (no legacy migration), undo stack
+- [x] T-M01 ~~`format.ts`~~ moved to T-D00
+- [x] T-M02 `model.ts` lever effects: ch/gain/mul incl. policy × across-the-board and cap × SS rate
+- [x] T-M03 Totals, bar segments with fit scaling, headline, meter, split text
+- [x] T-M04 Reference panels (Z, Y, A) and copy-plan text
+- [x] T-M05 Plan load/validate (no legacy migration, D-008 integer selects), undo stack + drag grouping as a pure reducer
 
 ## G5 · UI (test-first, against goldens)
 - [ ] T-U01 Port CSS verbatim; `index.html` shell
