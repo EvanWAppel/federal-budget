@@ -4,6 +4,10 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "federal-budget",
   "compatibility_date": "2026-12-17",
+  // The custom domain federal-budget.evanappel.me is attached in the dashboard. No other
+  // public address: workers.dev and per-version preview URLs are off (D-011).
+  "workers_dev": false,
+  "preview_urls": false,
   "assets": {
     "directory": "./dist"
   }

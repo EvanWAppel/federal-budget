@@ -94,7 +94,7 @@ Changes from the artifact, all chosen in the interview:
   every lever's value, effect and note text, the reference panels and the copied plan text.
   The model tests and the DOM tests must both match those recordings exactly.
 - **Hosting:** an assets-only Cloudflare Worker deployed by Workers Builds (D-010). `main` deploys
-  to production and pull requests get preview builds. No API token is stored anywhere. A `_headers` file sets the
+  to production. There are no PR previews: the custom domain is the only public address (D-011). No API token is stored anywhere. A `_headers` file sets the
   security headers, including a strict CSP that allows only self and the analytics beacon (D-006).
 - **CI:** a GitHub Actions workflow runs lint, typecheck, tests and build. It is a required check on `main`, so only green code reaches Cloudflare (D-007).
 
