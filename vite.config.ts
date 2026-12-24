@@ -4,6 +4,9 @@ export default defineConfig({
   build: {
     // Keep light-dark() and other modern CSS intact through minification (T-U06).
     cssTarget: ["chrome123", "firefox120", "safari17.5"],
+    // Lightning CSS's minifier reorders declarations and expands shorthands. The sheet is
+    // 7.5 KB, so ship it as written and keep exact parity with legacy (T-U06).
+    cssMinify: false,
   },
   test: {
     include: ["test/**/*.test.ts"],

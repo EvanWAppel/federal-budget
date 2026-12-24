@@ -95,6 +95,8 @@ export function installStubs(
 export interface BootOptions {
   saved?: string;
   clipboard?: ClipboardMode;
+  /** "blocked": every localStorage access throws, as in some private modes. */
+  storage?: "blocked";
 }
 
 export function bootLegacy(opts: BootOptions = {}): Page {
@@ -114,6 +116,13 @@ export function bootPage(html: string, opts: BootOptions = {}): Page {
     beforeParse(window) {
       const w = window as unknown as Window & typeof globalThis;
       installStubs(w, clipboard, opts.clipboard);
+      if (opts.storage === "blocked")
+        Object.defineProperty(w, "localStorage", {
+          configurable: true,
+          get() {
+            throw new w.DOMException("denied", "SecurityError");
+          },
+        });
       if (opts.saved !== undefined) w.localStorage.setItem("budget-plan", opts.saved);
     },
   });
