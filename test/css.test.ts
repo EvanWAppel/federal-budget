@@ -20,7 +20,9 @@ describe("CSS parity", () => {
       const built = readFileSync(join(assets, cssFile ?? ""), "utf8");
       const legacy = readFileSync(legacyPath, "utf8");
       const legacyCss = legacy.slice(legacy.indexOf("<style>") + 7, legacy.indexOf("</style>"));
-      expect(squash(built)).toBe(squash(legacyCss));
+      // The bundle also carries the self-hosted font's @font-face rules (G6); legacy's sheet
+      // must appear in it intact.
+      expect(squash(built)).toContain(squash(legacyCss));
       expect(built).toContain("light-dark(");
       expect(built).toContain("prefers-reduced-motion");
       expect(built).toContain("pointer:coarse");
