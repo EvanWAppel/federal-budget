@@ -7,7 +7,15 @@
   },
   "files": {
     "ignoreUnknown": false,
-    "includes": ["**", "!**/*.md", "!legacy", "!dist", "!test/golden"]
+    "includes": [
+      "**",
+      "!**/*.md",
+      "!legacy",
+      "!dist",
+      "!test/golden",
+      "!src/styles.css",
+      "!index.html"
+    ]
   },
   "formatter": {
     "enabled": true,

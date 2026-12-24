@@ -35,15 +35,15 @@ group, and a fresh-context review before each merge to `main`.
 - [x] T-M05 Plan load/validate (no legacy migration, D-008 integer selects), undo stack + drag grouping as a pure reducer
 
 ## G5 · UI (test-first, against goldens)
-- [ ] T-U01 Port CSS verbatim; `index.html` shell
-- [ ] T-U02 Render lever rows, bars, scoreboard, reference panels, footnotes
-- [ ] T-U03 Events: inputs, presets, goals, undo (per-drag grouping), reset, copy, localStorage
-- [ ] T-U04 Tooltip: hover/focus/tap/pin, Esc, scroll-hide, positioning. Must match `_tooltip-trace` golden; focus-visible show is unit-tested (jsdom never matches `:focus-visible`)
-- [ ] T-U05 DOM golden test: TS build bundled to an inline IIFE, booted via `bootPage()`, reproduces every scenario (harness boot contract)
-- [ ] T-U06 CSS parity test: built CSS keeps every legacy rule, including `light-dark()`, coarse-pointer and reduced-motion; pin `build.cssTarget`
+- [x] T-U01 Port CSS verbatim; `index.html` shell
+- [x] T-U02 Render lever rows, bars, scoreboard, reference panels, footnotes
+- [x] T-U03 Events: inputs, presets, goals, undo (per-drag grouping), reset, copy, localStorage
+- [x] T-U04 Tooltip: hover/focus/tap/pin, Esc, scroll-hide, positioning. Must match `_tooltip-trace` golden; focus-visible show is unit-tested (jsdom never matches `:focus-visible`)
+- [x] T-U05 DOM golden test: TS build bundled to an inline IIFE, booted via `bootPage()`, reproduces every scenario (harness boot contract)
+- [x] T-U06 CSS parity test: built CSS keeps every legacy rule, including `light-dark()`, coarse-pointer and reduced-motion; pin `build.cssTarget`
 
 ## G6 · Launch polish
-- [ ] T-P01 Self-host Manrope (@fontsource)
+- [ ] T-P01 Self-host Manrope (@fontsource) and remove the Google Fonts `<link>` from `index.html`, or the strict CSP blocks it (PR #6 review)
 - [ ] T-P02 OG/Twitter meta, `og:image`, favicon
 - [ ] T-P03 `public/_headers`: strict CSP (no `'unsafe-inline'`, D-006; `script-src` adds `https://static.cloudflareinsights.com`; the auto-injected beacon reports to same-origin `/cdn-cgi/rum`, so `connect-src 'self'`), HSTS, nosniff, referrer, frame-ancestors
 

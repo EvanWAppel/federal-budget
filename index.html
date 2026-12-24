@@ -1,11 +1,45 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
+<html lang="en"><head><meta charset="utf-8">
 <title>Balance the federal budget</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-</head>
-<body>
-<script type="module" src="/src/main.ts"></script>
-</body>
-</html>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap">
+</head><body>
+<header>
+<h1>To balance the budget, find $1.99 trillion a year</h1>
+<p>In <span data-d="fy">fiscal 2026</span> the federal government spent $7.40 trillion and collected $5.40 trillion, leaving a gap worth 6.2% of <span data-d="gdp">GDP</span>. Move the levers to close the gap. Hover or tap any dotted term for a definition.</p>
+<div class="bars">
+<div><div class="cap"><span data-d="out">Spending</span><b id="sT"></b></div><div class="bar" id="sB"></div></div>
+<div><div class="cap"><span data-d="rec">Revenue</span><b id="rT"></b></div><div class="bar" id="rB"></div></div>
+</div>
+</header>
+<div class="score"><div class="in"><output class="big" id="big"></output><div class="meter"><i id="m"></i></div><div id="split"></div><div class="acts"><button id="undo">Undo</button><button id="reset">Reset</button></div></div></div>
+<main>
+<div class="tools">
+<div class="row" id="goals"><b>Goal</b><button data-g="0">Balanced budget</button><button data-g="963">Deficit of 3% of GDP</button></div>
+<div class="row" id="pre"><b>Try a plan</b></div>
+<div class="row"><button id="copy">Copy my plan</button></div>
+</div>
+<div class="cols">
+<div><h2>Social Security and Medicare</h2><p class="soft">Policies CBO has scored.<span data-c="opt"></span> Savings are for the tenth year, 2036, scaled to 2026, because most phase in slowly.</p><div id="E"></div>
+<p class="locked"><b>$1,052 billion in net interest is locked.</b> It is owed on debt already issued, so no budget vote can cut it directly. It alone is more than half the deficit.</p><div id="I"></div></div>
+<div><h2>Other programs</h2><p class="soft">Change each program's 2026 <span data-d="out">outlays</span> by a percentage.</p><div id="S"></div></div>
+<div><h2>Tax rates</h2><p class="soft">Set the rate. Yields are official estimates scaled to 2026.</p><div id="R"></div></div>
+<div class="ref">
+<div><h2>No single program is big enough</h2><p class="soft">Share of the <span data-d="def">deficit</span> closed by eliminating a program completely. The yellow line is a balanced budget.</p><div id="Z"></div></div>
+<div><h2>Benefit reforms start small</h2><p class="soft">Share of the deficit each policy closes at its CBO-tested setting, on the same scale.</p><div id="Y"></div></div>
+<div><h2>No single tax gets there easily</h2><p class="soft">The rate each tax would need alone, if every step raised as much as the first. People and companies respond, so true figures would be higher.</p><dl id="A"></dl></div>
+</div></div>
+</main>
+<footer><h2>How the numbers work</h2>
+<div class="notes">
+<p><b>Starting point.</b> Actual fiscal 2026 totals by function, October 2025 to September 2026.<span data-c="mts"></span> Customs duties were lowered by refunds of tariffs the Supreme Court struck down, about $126 billion.<span data-c="rev"></span></p>
+<p><b>Social Security and Medicare policies use CBO scores.</b> Most apply only to new retirees, so savings start near zero and keep growing for decades. The page takes the tenth-year figure, 2036, and scales it by GDP<span data-c="outl"></span> (2026 ÷ 2036 = 0.683). The Medicare age estimate dates from 2018 and covers its sixth year. Policies that overlap are simply added, which overstates the total.</p>
+<p><b>Other spending levers are arithmetic.</b> A 10% cut saves 10% of outlays. Real cuts need changes in law and usually phase in over years.</p>
+<p><b>Tax levers use published estimates.</b> They come from CBO's December 2026 options report,<span data-c="opt"></span> with tax figures largely from the Joint Committee on Taxation. Most take the 2029 yield, when the change is fully running, and scales it by projected GDP<span data-c="outl"></span> (2026 ÷ 2029 = 0.886). Moving further than CBO tested extends a straight line, and the lever says so. CBO scores income tax rates in groups of brackets, so the sliders move those groups. Payroll rate yields come from its December 2020 estimates for 2026,<span data-c="osr,ohi"></span> scaled by GDP as projected then<span data-c="b20"></span> and now. The tariff lever starts from CBO's 10% average rate, while 2026 collections were held down by refunds.</p>
+<p><b>What is left out.</b> The effect of your plan on growth, jobs and interest rates, overlap between levers, and the interest saved by borrowing less. Changes near $2 trillion, about 6% of GDP, would move the economy a great deal. Treat results as a sense of scale, not a forecast. The 3% goal uses 2026 GDP of about $32.1 trillion.</p>
+<p><b>One year only.</b> CBO projects larger deficits later, reaching $3.1 trillion in 2036 in its February 2026 outlook.<span data-c="outl"></span> A plan that balances 2026 would not stay balanced on its own.</p>
+<p><b>Small print.</b> The "all other programs" bar is net of $155 billion in <span data-d="off">offsetting receipts</span>, which have no lever. Interest-rate changes apply to the $32.4 trillion of debt held by the public<span data-c="gao"></span> as if all of it repriced at once.</p>
+</div>
+<h2>Footnotes</h2><ol id="fn"></ol></footer>
+<div id="tip" role="tooltip" hidden></div>
+<script type="module" src="/src/main.ts"></script></body></html>
