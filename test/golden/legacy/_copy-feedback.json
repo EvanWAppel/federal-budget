@@ -1,0 +1,10 @@
+{
+ "accepted": {
+  "during": "Copied",
+  "after": "Copy my plan"
+ },
+ "blocked": {
+  "during": "Copy was blocked",
+  "after": "Copy my plan"
+ }
+}

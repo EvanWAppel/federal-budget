@@ -47,6 +47,7 @@
  "revenueTotal": "$5.40 trillion",
  "spendingBar": [
   {
+   "tip": "<b>Net interest and rates · $897 billion</b>Net interest is what the government pays on its debt minus the interest it receives. It depends mostly on interest rates and on how much debt the public holds, $32.4 trillion at the end of fiscal 2026.<small>Sources: <a href=\"https://www.cbo.gov/system/files/2020-12/56780-Net-Interest-Primer.pdf\">Congressional Budget Office</a> [27], <a href=\"https://www.gao.gov/products/gao-27-108795\">Government Accountability Office</a> [28]</small>",
    "t": "ir",
    "x": "$897 billion",
    "className": "k",
@@ -57,6 +58,7 @@
  ],
  "revenueBar": [
   {
+   "tip": "<b>Income tax · $2,846 billion</b>Tax on income is charged in layers called brackets. In 2026 a single filer pays 10% on the first $12,400 of taxable income, 12% on the next layer, and so on up to 37%. A higher rate applies only to income inside its bracket.<small>Sources: <a href=\"https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill\">Internal Revenue Service</a> [12], <a href=\"https://www.cbo.gov/budget-options/62984\">Congressional Budget Office</a> [14]</small>",
    "t": "it",
    "x": "$2,846 billion",
    "className": "",
@@ -65,6 +67,7 @@
    "width": "calc(38.4745% - 2px)"
   },
   {
+   "tip": "<b>Payroll taxes · $1,754 billion</b>Taxes on wages that fund Social Security and part of Medicare. Workers and employers each pay 6.2% for Social Security, up to a wage cap, and 1.45% for Medicare.<small>Sources: <a href=\"https://www.taxpolicycenter.org/briefing-book/what-are-major-federal-payroll-taxes-and-how-much-money-do-they-raise\">Tax Policy Center</a> [15], <a href=\"https://www.ssa.gov/OACT/COLA/cbb.html\">Social Security Administration</a> [16]</small>",
    "t": "ptx",
    "x": "$1,754 billion",
    "className": "",
@@ -73,6 +76,7 @@
    "width": "calc(23.7202% - 2px)"
   },
   {
+   "tip": "<b>Corporate income tax · $381 billion</b>A 21% federal tax on corporate profits, meaning receipts minus costs such as wages, materials and interest. Many businesses, such as partnerships, don’t pay it. Their owners pay individual income tax instead.<small>Sources: <a href=\"https://taxpolicycenter.org/briefing-book/how-does-corporate-income-tax-work\">Tax Policy Center</a> [18], <a href=\"https://www.cbo.gov/budget-options/62998\">Congressional Budget Office</a> [19]</small>",
    "t": "co",
    "x": "$381 billion",
    "className": "",
@@ -81,6 +85,7 @@
    "width": "calc(5.15698% - 2px)"
   },
   {
+   "tip": "<b>Tariffs · $173 billion</b>Taxes on imported goods, also called customs duties. The importing company pays at the border, but the cost often reaches consumers through higher prices. CBO puts the average rate at about 10%, up from about 2% in 2024. Higher rates also shrink imports.<small>Sources: <a href=\"https://www.everycrsreport.com/reports/IF11030.html\">Congressional Research Service</a> [25], <a href=\"https://usafacts.org/articles/what-are-tariffs-and-how-do-they-work/\">USAFacts</a> [26], <a href=\"https://www.cbo.gov/publication/62704\">Congressional Budget Office</a> [13], <a href=\"https://www.cbo.gov/budget-options/63010\">Congressional Budget Office</a> [46]</small>",
    "t": "cu",
    "x": "$173 billion",
    "className": "",
@@ -89,6 +94,7 @@
    "width": "calc(2.34187% - 2px)"
   },
   {
+   "tip": "<b>Other revenue · $249 billion</b>Excise taxes such as the gas tax, unemployment insurance taxes, estate and gift taxes, other retirement contributions and miscellaneous receipts.<small>Sources: <a href=\"https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf\">U.S. Treasury</a> [1]</small>",
    "t": "oth",
    "x": "$249 billion",
    "className": "",

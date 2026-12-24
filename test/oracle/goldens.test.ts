@@ -1,6 +1,6 @@
 // @vitest-environment node
 // Structural checks on the recorded goldens: each scenario reached the state it meant to.
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import { root } from "../helpers/paths";
@@ -21,6 +21,19 @@ const bound = (id: string, attr: "min" | "max" | "step") =>
 const zero = load("zero").state.v;
 
 describe("recorded goldens", () => {
+  it("has no orphans left by removed scenarios", () => {
+    const expected = new Set([
+      ...scenarios.map((s) => `${s.name}.json`),
+      "_boot.json",
+      "_tooltip-trace.json",
+      "_copy-feedback.json",
+    ]);
+    const orphans = readdirSync(resolve(root, "test/golden/legacy")).filter(
+      (f) => !expected.has(f),
+    );
+    expect(orphans).toEqual([]);
+  });
+
   it("exist for every scenario", () => {
     for (const s of scenarios) expect(() => load(s.name), s.name).not.toThrow();
   });
@@ -53,6 +66,7 @@ describe("recorded goldens", () => {
     expect(load("saved-out-of-range").state).toEqual({ goal: 0, v: zero });
     expect(load("saved-corrupt").state).toEqual({ goal: 0, v: zero });
     expect(load("saved-no-plan").state).toEqual({ goal: 963, v: zero });
+    expect(load("saved-off-step").state.v).toMatchObject({ sr: 12.5, nd: -7 });
   });
 
   it("undo stops after 100 steps", () => {

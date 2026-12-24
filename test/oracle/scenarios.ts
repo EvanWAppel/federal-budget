@@ -128,4 +128,12 @@ export const scenarios: Scenario[] = [
   { name: "saved-corrupt", saved: "not json{", actions: [] },
   { name: "saved-no-plan", saved: JSON.stringify({ goal: 963 }), actions: [] },
   { name: "saved-null", saved: "null", actions: [] },
+  // Accepted by legacy validation though a browser slider can't reach it.
+  {
+    name: "saved-off-step",
+    saved: JSON.stringify({ v: { sr: 12.5, nd: -7 }, goal: 0 }),
+    actions: [],
+  },
+  // Not recorded: a saved non-integer option index (fm: 1.5) passes legacy validation and then
+  // crashes draw(). The port rejects it instead; see DECISIONS D-008.
 ];

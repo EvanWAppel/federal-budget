@@ -1,6 +1,15 @@
 // @vitest-environment node
 import { describe, expect, it } from "vitest";
-import { act, bootLegacy, bootSnapshot, copyText, snapshot } from "./harness";
+import {
+  act,
+  bootLegacy,
+  bootPage,
+  bootSnapshot,
+  copyFeedback,
+  copyText,
+  snapshot,
+  tooltipTrace,
+} from "./harness";
 
 describe("oracle harness on the legacy page", () => {
   it("boots without script errors and shows the starting gap", () => {
@@ -64,4 +73,47 @@ describe("oracle harness on the legacy page", () => {
     expect(b.tooltips.length).toBeGreaterThan(40);
     for (const tip of b.tooltips) expect(tip.html).toContain("Sources:");
   });
+
+  it("boots any HTML page and captures its uncaught errors", () => {
+    const page = bootPage("<!DOCTYPE html><body><script>throw new Error('boom')</script></body>");
+    expect(page.errors.join()).toContain("boom");
+  });
+
+  it("refuses off-step slider values a browser could not reach", () => {
+    expect(() => act(bootLegacy(), { kind: "set", id: "sr", to: 12.5 })).toThrow(/step/);
+  });
+
+  it("records the warning markup in a lever's note", () => {
+    const page = bootLegacy();
+    act(page, { kind: "set", id: "co", to: "max" });
+    expect(snapshot(page).levers.co?.note).toContain('<span class="warn">');
+  });
+
+  it("records the tooltip each bar segment opens, including new taxes", () => {
+    const page = bootLegacy();
+    act(page, { kind: "set", id: "vt", to: 5 });
+    const nt = snapshot(page).revenueBar.find((seg) => seg.t === "nt");
+    expect(nt?.tip).toContain("New taxes");
+  });
+
+  it("records the copy button's feedback and its reset", async () => {
+    expect(await copyFeedback(bootLegacy())).toEqual({ during: "Copied", after: "Copy my plan" });
+    const blocked = bootLegacy({ clipboard: "reject" });
+    expect((await copyFeedback(blocked)).during).toBe("Copy was blocked");
+  }, 10_000);
+
+  it("traces tooltip hover, pin, keyboard and scroll behavior", async () => {
+    const trace = await tooltipTrace(bootLegacy());
+    const byStep = Object.fromEntries(trace.map((s) => [s.step, s.hidden]));
+    expect(byStep).toMatchObject({
+      "hover term": false,
+      "hover away, after delay": true,
+      "touch hover term": true,
+      "click term, hover away, after delay": false,
+      Escape: true,
+      "Enter on term": false,
+      scroll: true,
+      "hover term then tip, after delay": false,
+    });
+  }, 10_000);
 });

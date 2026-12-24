@@ -47,6 +47,7 @@
  "revenueTotal": "$6.43 trillion",
  "spendingBar": [
   {
+   "tip": "<b>Net interest and rates · $1,052 billion</b>Net interest is what the government pays on its debt minus the interest it receives. It depends mostly on interest rates and on how much debt the public holds, $32.4 trillion at the end of fiscal 2026.<small>Sources: <a href=\"https://www.cbo.gov/system/files/2020-12/56780-Net-Interest-Primer.pdf\">Congressional Budget Office</a> [27], <a href=\"https://www.gao.gov/products/gao-27-108795\">Government Accountability Office</a> [28]</small>",
    "t": "ir",
    "x": "$1,052 billion",
    "className": "k",
@@ -55,6 +56,7 @@
    "width": "calc(14.2214% - 2px)"
   },
   {
+   "tip": "<b>Social Security · $1,417 billion</b>Monthly benefits for retired workers, survivors and people with disabilities, funded mainly by payroll taxes. It pays 71.8 million people an average of $1,947 a month. CBO expects its retirement trust fund to run out in 2032.<small>Sources: <a href=\"https://democrats-budget.house.gov/budgets/budget-functions\">House Budget Committee Democrats</a> [5], <a href=\"https://www.ssa.gov/policy/docs/quickfacts/stat_snapshot/\">Social Security Administration</a> [7], <a href=\"https://www.cbo.gov/budget-options/62966\">Congressional Budget Office</a> [31]</small>",
    "t": "ss",
    "x": "$1,417 billion",
    "className": "",
@@ -63,6 +65,7 @@
    "width": "calc(19.1597% - 2px)"
   },
   {
+   "tip": "<b>Medicare · $912 billion</b>Federal health insurance for people 65 or older and some younger people with disabilities. It covers about 70 million people. This figure is net of premiums.<small>Sources: <a href=\"https://www.hhs.gov/answers/medicare-and-medicaid/what-is-the-difference-between-medicare-medicaid\">Department of Health and Human Services</a> [8], <a href=\"https://www.kff.org/medicare/medicare-advantage-in-2026-enrollment-update-and-key-trends/\">KFF</a> [9], <a href=\"https://www.cbo.gov/publication/61986\">Congressional Budget Office</a> [3]</small>",
    "t": "mc",
    "x": "$912 billion",
    "className": "",
@@ -71,6 +74,7 @@
    "width": "calc(12.3272% - 2px)"
   },
   {
+   "tip": "<b>Defense · $820 billion</b>The military activities of the Defense Department, nuclear weapons work at the Energy Department, and related security activities.<small>Sources: <a href=\"https://democrats-budget.house.gov/budgets/budget-functions\">House Budget Committee Democrats</a> [5]</small>",
    "t": "nd",
    "x": "$820 billion",
    "className": "",
@@ -79,6 +83,7 @@
    "width": "calc(11.0929% - 2px)"
   },
   {
+   "tip": "<b>Medicaid · $615 billion</b>Health coverage for people with limited income, run by states and paid for jointly by states and the federal government. It often covers nursing home care, which Medicare generally doesn’t. This is the federal share only.<small>Sources: <a href=\"https://www.hhs.gov/answers/medicare-and-medicaid/what-is-the-difference-between-medicare-medicaid\">Department of Health and Human Services</a> [8], <a href=\"https://www.medicaid.gov/resources-for-states/downloads/eligib-oper-and-enrol-snap-aug2026.pdf\">Medicaid.gov</a> [10]</small>",
    "t": "md",
    "x": "$615 billion",
    "className": "",
@@ -87,6 +92,7 @@
    "width": "calc(8.30932% - 2px)"
   },
   {
+   "tip": "<b>Income support · $590 billion</b>Aid for people with low incomes, such as food, housing and disability assistance, plus unemployment benefits and federal employees’ pensions. The budget calls this category “income security”.<small>Sources: <a href=\"https://democrats-budget.house.gov/budgets/budget-functions\">House Budget Committee Democrats</a> [5], <a href=\"https://www.everycrsreport.com/reports/98-280.html\">Congressional Research Service</a> [6]</small>",
    "t": "is",
    "x": "$590 billion",
    "className": "",
@@ -95,6 +101,7 @@
    "width": "calc(7.97832% - 2px)"
   },
   {
+   "tip": "<b>Veterans · $354 billion</b>Health care, disability compensation, pensions, education and housing programs for veterans.<small>Sources: <a href=\"https://democrats-budget.house.gov/budgets/budget-functions\">House Budget Committee Democrats</a> [5]</small>",
    "t": "va",
    "x": "$354 billion",
    "className": "",
@@ -103,6 +110,7 @@
    "width": "calc(4.78332% - 2px)"
   },
   {
+   "tip": "<b>Other health · $257 billion</b>Health spending outside Medicare and Medicaid, including children’s health insurance, marketplace insurance subsidies, medical research and disease prevention.<small>Sources: <a href=\"https://democrats-budget.house.gov/budgets/budget-functions\">House Budget Committee Democrats</a> [5], <a href=\"https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf\">U.S. Treasury</a> [1]</small>",
    "t": "he",
    "x": "$257 billion",
    "className": "",
@@ -111,6 +119,7 @@
    "width": "calc(3.47773% - 2px)"
   },
   {
+   "tip": "<b>All other programs · $404 billion</b>Transportation, justice, education, foreign affairs, science and everything else, less $155 billion in offsetting receipts.<small>Sources: <a href=\"https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf\">U.S. Treasury</a> [1], <a href=\"https://www.everycrsreport.com/reports/98-280.html\">Congressional Research Service</a> [6]</small>",
    "t": "all",
    "x": "$404 billion",
    "className": "",
@@ -121,6 +130,7 @@
  ],
  "revenueBar": [
   {
+   "tip": "<b>Income tax · $3,201 billion</b>Tax on income is charged in layers called brackets. In 2026 a single filer pays 10% on the first $12,400 of taxable income, 12% on the next layer, and so on up to 37%. A higher rate applies only to income inside its bracket.<small>Sources: <a href=\"https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill\">Internal Revenue Service</a> [12], <a href=\"https://www.cbo.gov/budget-options/62984\">Congressional Budget Office</a> [14]</small>",
    "t": "it",
    "x": "$3,201 billion",
    "className": "",
@@ -129,6 +139,7 @@
    "width": "calc(43.2792% - 2px)"
   },
   {
+   "tip": "<b>Payroll taxes · $1,923 billion</b>Taxes on wages that fund Social Security and part of Medicare. Workers and employers each pay 6.2% for Social Security, up to a wage cap, and 1.45% for Medicare.<small>Sources: <a href=\"https://www.taxpolicycenter.org/briefing-book/what-are-major-federal-payroll-taxes-and-how-much-money-do-they-raise\">Tax Policy Center</a> [15], <a href=\"https://www.ssa.gov/OACT/COLA/cbb.html\">Social Security Administration</a> [16]</small>",
    "t": "ptx",
    "x": "$1,923 billion",
    "className": "",
@@ -137,6 +148,7 @@
    "width": "calc(25.9974% - 2px)"
   },
   {
+   "tip": "<b>Corporate income tax · $482 billion</b>A 21% federal tax on corporate profits, meaning receipts minus costs such as wages, materials and interest. Many businesses, such as partnerships, don’t pay it. Their owners pay individual income tax instead.<small>Sources: <a href=\"https://taxpolicycenter.org/briefing-book/how-does-corporate-income-tax-work\">Tax Policy Center</a> [18], <a href=\"https://www.cbo.gov/budget-options/62998\">Congressional Budget Office</a> [19]</small>",
    "t": "co",
    "x": "$482 billion",
    "className": "",
@@ -145,6 +157,7 @@
    "width": "calc(6.52375% - 2px)"
   },
   {
+   "tip": "<b>Tariffs · $173 billion</b>Taxes on imported goods, also called customs duties. The importing company pays at the border, but the cost often reaches consumers through higher prices. CBO puts the average rate at about 10%, up from about 2% in 2024. Higher rates also shrink imports.<small>Sources: <a href=\"https://www.everycrsreport.com/reports/IF11030.html\">Congressional Research Service</a> [25], <a href=\"https://usafacts.org/articles/what-are-tariffs-and-how-do-they-work/\">USAFacts</a> [26], <a href=\"https://www.cbo.gov/publication/62704\">Congressional Budget Office</a> [13], <a href=\"https://www.cbo.gov/budget-options/63010\">Congressional Budget Office</a> [46]</small>",
    "t": "cu",
    "x": "$173 billion",
    "className": "",
@@ -153,6 +166,7 @@
    "width": "calc(2.34187% - 2px)"
   },
   {
+   "tip": "<b>Other revenue · $249 billion</b>Excise taxes such as the gas tax, unemployment insurance taxes, estate and gift taxes, other retirement contributions and miscellaneous receipts.<small>Sources: <a href=\"https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf\">U.S. Treasury</a> [1]</small>",
    "t": "oth",
    "x": "$249 billion",
    "className": "",
@@ -161,6 +175,7 @@
    "width": "calc(3.36542% - 2px)"
   },
   {
+   "tip": "<b>New taxes · $399 billion</b>The value-added tax and carbon tax you have switched on. Neither exists at the federal level today.<small>Sources: <a href=\"https://www.cbo.gov/budget-options/63007\">Congressional Budget Office</a> [22], <a href=\"https://www.cbo.gov/budget-options/63008\">Congressional Budget Office</a> [24]</small>",
    "t": "nt",
    "x": "$399 billion",
    "className": "",
@@ -391,7 +406,7 @@
    "checked": null,
    "shown": "13, 15, 25%",
    "effect": "Raises $264B",
-   "note": "Beyond the 2 points CBO tested, so this likely overstates the effect",
+   "note": "<span class=\"warn\">Beyond the 2 points CBO tested, so this likely overstates the effect</span>",
    "valueText": "13, 15, 25%, saves $264 billion",
    "fill": "linear-gradient(90deg,var(--track) 13.043478260869565%,var(--ink) 13.043478260869565% 26.08695652173913%,var(--track) 26.08695652173913%)"
   },
@@ -400,7 +415,7 @@
    "checked": null,
    "shown": "27, 35%",
    "effect": "Raises $47B",
-   "note": "Beyond the 2 points CBO tested, so this likely overstates the effect",
+   "note": "<span class=\"warn\">Beyond the 2 points CBO tested, so this likely overstates the effect</span>",
    "valueText": "27, 35%, saves $47 billion",
    "fill": "linear-gradient(90deg,var(--track) 9.090909090909092%,var(--ink) 9.090909090909092% 18.181818181818183%,var(--track) 18.181818181818183%)"
   },
@@ -409,7 +424,7 @@
    "checked": null,
    "shown": "38, 40%",
    "effect": "Raises $44B",
-   "note": "Beyond the 2 points CBO tested, so this likely overstates the effect",
+   "note": "<span class=\"warn\">Beyond the 2 points CBO tested, so this likely overstates the effect</span>",
    "valueText": "38, 40%, saves $44 billion",
    "fill": "linear-gradient(90deg,var(--track) 6.976744186046512%,var(--ink) 6.976744186046512% 13.953488372093023%,var(--track) 13.953488372093023%)"
   },
@@ -427,7 +442,7 @@
    "checked": null,
    "shown": "28%",
    "effect": "Raises $101B",
-   "note": "Beyond the 23% CBO tested, so this likely overstates the effect",
+   "note": "<span class=\"warn\">Beyond the 23% CBO tested, so this likely overstates the effect</span>",
    "valueText": "28%, saves $101 billion",
    "fill": "linear-gradient(90deg,var(--track) 24%,var(--ink) 24% 52%,var(--track) 52%)"
   },

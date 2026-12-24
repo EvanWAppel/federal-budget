@@ -2,7 +2,15 @@
 // Records the legacy page's outputs. CI never writes goldens; record locally with
 //   pnpm golden:record
 import { describe, expect, it } from "vitest";
-import { act, bootLegacy, bootSnapshot, copyText, snapshot } from "./harness";
+import {
+  act,
+  bootLegacy,
+  bootSnapshot,
+  copyFeedback,
+  copyText,
+  snapshot,
+  tooltipTrace,
+} from "./harness";
 import { scenarios } from "./scenarios";
 
 const golden = (name: string) => `../golden/legacy/${name}.json`;
@@ -19,6 +27,20 @@ describe("legacy golden master", () => {
     await expect(json(bootSnapshot(page))).toMatchFileSnapshot(golden("_boot"));
     expect(page.errors).toEqual([]);
   });
+
+  it("tooltip behavior trace", async () => {
+    const page = bootLegacy();
+    await expect(json(await tooltipTrace(page))).toMatchFileSnapshot(golden("_tooltip-trace"));
+    expect(page.errors).toEqual([]);
+  }, 10_000);
+
+  it("copy button feedback", async () => {
+    const feedback = {
+      accepted: await copyFeedback(bootLegacy()),
+      blocked: await copyFeedback(bootLegacy({ clipboard: "reject" })),
+    };
+    await expect(json(feedback)).toMatchFileSnapshot(golden("_copy-feedback"));
+  }, 10_000);
 
   it.each(scenarios.map((s) => [s.name, s] as const))(
     "%s",

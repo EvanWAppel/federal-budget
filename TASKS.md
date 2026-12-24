@@ -37,8 +37,8 @@ group, and a fresh-context review before each merge to `main`.
 - [ ] T-U01 Port CSS verbatim; `index.html` shell
 - [ ] T-U02 Render lever rows, bars, scoreboard, reference panels, footnotes
 - [ ] T-U03 Events: inputs, presets, goals, undo (per-drag grouping), reset, copy, localStorage
-- [ ] T-U04 Tooltip: hover/focus/tap/pin, Esc, scroll-hide, positioning
-- [ ] T-U05 DOM golden test: TS build in jsdom reproduces every scenario
+- [ ] T-U04 Tooltip: hover/focus/tap/pin, Esc, scroll-hide, positioning. Must match `_tooltip-trace` golden; focus-visible show is unit-tested (jsdom never matches `:focus-visible`)
+- [ ] T-U05 DOM golden test: TS build bundled to an inline IIFE, booted via `bootPage()`, reproduces every scenario (harness boot contract)
 - [ ] T-U06 CSS parity test: built CSS keeps every legacy rule, including `light-dark()`, coarse-pointer and reduced-motion; pin `build.cssTarget`
 
 ## G6 · Launch polish
