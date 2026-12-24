@@ -41,3 +41,8 @@ The durable *why*. One entry per decision with a **real trade-off** — what was
 **Chose:** when loading a saved plan, the port treats a non-integer value for the benefit-formula select (`fm`) as invalid and falls back to current law, as it already does for out-of-range values.
 **Rejected:** copying legacy exactly. Legacy accepts `fm: 1.5` because it only checks the range, then crashes `draw()` on `opts[1.5]` and leaves a half-rendered page.
 **Why:** review of PR #3 found it. Only a hand-edited or corrupted `localStorage` can produce it, but a crash is never the faithful behavior worth keeping. This is the only deliberate divergence from the oracle so far, so it is excluded from the goldens and gets its own unit test in G4. Confirmed by Evan.
+
+## D-009 · 2026-12-24 · A saved plan whose `v` isn't an object falls back to current law *(drafted — awaiting Evan's confirmation)*
+**Chose:** the port treats a saved plan like `{"v": 5}` or `{"v": "abc"}` as having no levers set. It keeps the saved goal and starts at current law.
+**Rejected:** copying legacy, which crashes at boot. Its migration check `'it' in d.v` throws a TypeError on a primitive, and the page never draws.
+**Why:** review of PR #5 found it. Like D-008, only hand-edited or corrupted `localStorage` reaches it, and a blank page is no behavior worth keeping. It is a consequence of dropping the migration (D-005). It amends D-008's note that the `fm: 1.5` case was the only deliberate divergence; there are now two, both unit-tested in `test/model.test.ts`, neither in the goldens.
