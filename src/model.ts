@@ -131,7 +131,9 @@ const pushed = (s: State): readonly Plan[] => [...s.past, s.v].slice(-UNDO_LIMIT
 export function reduce(s: State, a: Action): State {
   switch (a.type) {
     case "input": {
-      lever(a.id);
+      // The DOM has already clamped and parsed the value; anything else is a caller bug.
+      const l = lever(a.id);
+      if (!inRange(l, a.value)) throw new Error(`${a.id}: no control can produce ${a.value}`);
       const past = s.held === a.id ? s.past : pushed(s);
       return { ...s, past, held: a.id, v: { ...s.v, [a.id]: a.value } };
     }
@@ -175,6 +177,10 @@ export interface LeverView {
   valueText: string | null;
   /** Sliders only: track gradient for --fill. */
   fill: string | null;
+  /** The control's DOM value: the setting for sliders and selects, "on" for checkboxes. */
+  value: string;
+  /** Checkboxes only. */
+  checked: boolean | null;
 }
 
 export interface View {
@@ -186,6 +192,8 @@ export interface View {
   spendingBar: Segment[];
   revenueBar: Segment[];
   levers: Record<string, LeverView>;
+  /** Pressed goal button: 0 (balanced) or GOAL_3PCT. */
+  goal: number;
   presetsPressed: number[];
   undoDisabled: boolean;
 }
@@ -212,7 +220,10 @@ function leverView(l: Lever, v: Plan): LeverView {
   const p = (q: number) => ((q - l.min) / (l.max - l.min)) * 100;
   const a = p(Math.min(x, l.z));
   const b = p(Math.max(x, l.z));
+  const check = l.control === "check";
   return {
+    value: check ? "on" : String(x),
+    checked: check ? !!x : null,
     shown: l.fmt(x),
     effect: x === l.z ? "" : `${g < 0 ? "Adds " : l.spend ? "Saves " : "Raises "}$${f(g)}B`,
     note: x !== l.z && l.say ? l.say(x) : (l.tag ?? ""),
@@ -293,6 +304,7 @@ export function view(s: State): View {
     spendingBar,
     revenueBar,
     levers: Object.fromEntries(levers.map((l) => [l.id, leverView(l, v)])),
+    goal,
     presetsPressed,
     undoDisabled: s.past.length === 0,
   };

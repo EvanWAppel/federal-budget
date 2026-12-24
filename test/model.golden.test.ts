@@ -16,7 +16,14 @@ function translate(s: State, a: PageAction): Action[] {
       if (typeof a.to === "number") value = a.to;
       else if (l.control === "select")
         value = a.to === "min" ? 0 : a.to === "max" ? l.opts.length - 1 : 1;
-      else value = a.to === "min" ? l.min : a.to === "max" ? l.max : (s.v[a.id] ?? l.z) + l.step;
+      // jsdom (like a browser) clamps a range value to its max, so a nudge can't overshoot.
+      else
+        value =
+          a.to === "min"
+            ? l.min
+            : a.to === "max"
+              ? l.max
+              : Math.min(l.max, (s.v[a.id] ?? l.z) + l.step);
       return [
         { type: "input", id: a.id, value },
         { type: "release", id: a.id },
@@ -74,7 +81,8 @@ describe("model reproduces every legacy scenario", () => {
           note: noteHtml(lv.note, lv.warn),
           valueText: lv.valueText,
           fill: lv.fill === null ? "" : cssVar("--fill", lv.fill),
-          checked: lever(id).control === "check" ? !!s.v[id] : null,
+          checked: lv.checked,
+          value: lv.value,
         },
         id,
       ).toEqual({
@@ -84,10 +92,11 @@ describe("model reproduces every legacy scenario", () => {
         valueText: gl.valueText,
         fill: gl.fill,
         checked: gl.checked,
+        value: gl.value,
       });
     }
 
-    expect([GOAL_LABEL[s.goal]]).toEqual(g.goalsPressed);
+    expect([GOAL_LABEL[out.goal]]).toEqual(g.goalsPressed);
     expect(out.presetsPressed.map((i) => presets[i]?.name)).toEqual(g.presetsPressed);
     expect(out.undoDisabled).toBe(g.undoDisabled);
     expect(copyText(s.v)).toBe(g.copied);
