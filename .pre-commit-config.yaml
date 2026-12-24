@@ -12,7 +12,7 @@ repos:
         entry: pnpm typecheck
         language: system
         pass_filenames: false
-        types_or: [ts]
+        types_or: [ts, json]
       - id: vitest
         name: vitest
         entry: pnpm test
