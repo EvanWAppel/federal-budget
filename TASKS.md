@@ -10,7 +10,7 @@ group, and a fresh-context review before each merge to `main`.
 - [x] T-R02 Switch `CLAUDE.md`/`AGENTS.md` toolchain rules from Python to TypeScript
 
 ## G1 · Scaffold
-- [ ] T-S01 Create public repo `EvanWAppel/federal-budget`, push, apply branch protection
+- [x] T-S01 Create public repo `EvanWAppel/federal-budget`, push, apply branch protection
 - [ ] T-S02 pnpm + Vite + strict TS + Vitest (jsdom) + Biome; scripts `dev build test lint typecheck`
 - [ ] T-S03 prek hooks: Biome, tsc, Vitest
 - [ ] T-S04 Move `site/index.html` → `legacy/index.html` (frozen oracle); drop Python ignores
