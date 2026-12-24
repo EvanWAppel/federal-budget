@@ -6,8 +6,8 @@ All groups run **linear** (decided in the interview). There is one branch per gr
 group, and a fresh-context review before each merge to `main`.
 
 ## G0 · Requirements
-- [~] T-R01 PRD, TASKS and DECISIONS drafted from the interview; Evan confirms
-- [~] T-R02 Switch `CLAUDE.md`/`AGENTS.md` toolchain rules from Python to TypeScript
+- [x] T-R01 PRD, TASKS and DECISIONS drafted from the interview; Evan confirmed 2026-12-23
+- [x] T-R02 Switch `CLAUDE.md`/`AGENTS.md` toolchain rules from Python to TypeScript
 
 ## G1 · Scaffold
 - [ ] T-S01 Create public repo `EvanWAppel/federal-budget`, push, apply branch protection
