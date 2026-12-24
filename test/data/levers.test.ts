@@ -22,7 +22,7 @@ function same(port: Lever, old: LegacyLever) {
     max: port.max,
     step: port.step,
     z: port.z,
-    per: port.per,
+    per: port.control === "select" ? undefined : port.per,
     now: port.now,
     lim: port.lim,
     lt: port.lt,
@@ -31,7 +31,7 @@ function same(port: Lever, old: LegacyLever) {
     amt: port.amt,
     flat: port.flat,
     group: port.group,
-    opts: port.opts,
+    opts: port.control === "select" ? port.opts : undefined,
   }).toEqual({
     name: old.name,
     control,
@@ -39,7 +39,7 @@ function same(port: Lever, old: LegacyLever) {
     max: old.max,
     step: old.step,
     z: old.z,
-    per: old.per ?? 0,
+    per: old.per,
     now: old.now ?? "",
     lim: old.lim,
     lt: old.lt,
@@ -69,10 +69,23 @@ describe("levers match legacy exactly", () => {
     });
   });
 
-  it("kinds and spend flags follow legacy", () => {
-    for (const l of levers) {
-      expect(l.spend, l.id).toBe(l.kind !== "tax");
-    }
+  it("kinds and spend flags follow legacy's spend, pol and int", () => {
+    const old = [...L.prog, ...L.pol, ...L.tax, ...L.rate];
+    levers.forEach((l, i) => {
+      const o = old[i] as LegacyLever;
+      expect([l.id, l.spend, l.kind === "policy", l.kind === "rate"]).toEqual([
+        o.id,
+        !!o.spend,
+        !!o.pol,
+        !!o.int,
+      ]);
+    });
+  });
+
+  it("are frozen, so no caller can corrupt the shared tables", () => {
+    for (const l of levers) expect(Object.isFrozen(l), l.id).toBe(true);
+    expect(Object.isFrozen(levers)).toBe(true);
+    for (const p of presets) expect(Object.isFrozen(p.values), p.name).toBe(true);
   });
 
   it("short labels for the benefit-reform panel match legacy", () => {

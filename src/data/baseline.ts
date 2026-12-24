@@ -22,15 +22,15 @@ export const INTEREST = 1051.8;
 /** Offsetting receipts netted out of "all other programs". No lever. */
 export const OFFSETTING = 155;
 
-export const REVENUE_PARTS = {
+export const REVENUE_PARTS = Object.freeze({
   incomeTax: 2845.5,
   payroll: 1754.3,
   corporate: 381.4,
   tariffs: 173.2,
   other: 248.9,
-} as const;
+});
 
 /** Programs drawn as their own bar segments. */
-export const BIG = ["ss", "mc", "nd", "md", "is", "va", "he"] as const;
+export const BIG: readonly string[] = Object.freeze(["ss", "mc", "nd", "md", "is", "va", "he"]);
 /** Programs folded into "All other programs". */
-export const SMALL = ["tr", "ju", "ed", "fa", "sc", "ot"] as const;
+export const SMALL: readonly string[] = Object.freeze(["tr", "ju", "ed", "fa", "sc", "ot"]);

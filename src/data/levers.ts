@@ -7,40 +7,93 @@ import { GDP, K, K10, K20 } from "./baseline";
 export type Kind = "program" | "policy" | "tax" | "rate";
 export type Control = "range" | "check" | "select";
 
-export interface Lever {
-  id: string;
-  name: string;
-  kind: Kind;
-  control: Control;
+interface LeverBase {
+  readonly id: string;
+  readonly name: string;
+  readonly kind: Kind;
   /** Spending lever (a positive change adds outlays) rather than revenue. */
-  spend: boolean;
-  min: number;
-  max: number;
-  step: number;
+  readonly spend: boolean;
+  readonly min: number;
+  readonly max: number;
+  readonly step: number;
   /** Current-law setting. */
-  z: number;
-  per: number;
+  readonly z: number;
   /** "now …" label after the name; "" for none. */
-  now: string;
-  fmt: (v: number) => string;
-  say?: (v: number) => string;
+  readonly now: string;
+  readonly fmt: (v: number) => string;
+  readonly say?: (v: number) => string;
   /** Furthest CBO tested, in lever units above z, and how to say it. */
-  lim?: number;
-  lt?: string;
+  readonly lim?: number;
+  readonly lt?: string;
   /** Policies: setting CBO tested, for the benefit-reform panel. */
-  tested?: number;
+  readonly tested?: number;
   /** Fixed note shown under the lever. */
-  tag?: string;
+  readonly tag?: string;
   /** Programs: 2026 outlays. */
-  amt?: number;
+  readonly amt?: number;
   /** ss and mc: label of the across-the-board row. */
-  flat?: string;
+  readonly flat?: string;
   /** Policies: which program they belong to. */
-  group?: "ss" | "mc";
+  readonly group?: "ss" | "mc";
   /** Policies: short label for the benefit-reform panel. */
-  short?: string;
-  /** Select levers: [label, change in outlays]. */
+  readonly short?: string;
+}
+
+/** Sliders and checkboxes: the change is (v − z) × per. */
+export interface SliderLever extends LeverBase {
+  readonly control: "range" | "check";
+  readonly per: number;
+}
+
+/** Selects: each option carries its own change; there is no per. */
+export interface SelectLever extends LeverBase {
+  readonly control: "select";
+  /** [label, change in outlays]. */
+  readonly opts: readonly (readonly [string, number])[];
+}
+
+export type Lever = SliderLever | SelectLever;
+
+/** Loose shape the tables below are written in; toLever() checks it. */
+type Spec = {
+  -readonly [K in keyof LeverBase]?: LeverBase[K];
+} & {
+  control?: Control;
+  per?: number;
   opts?: readonly (readonly [string, number])[];
+};
+
+function deepFreeze<T>(x: T): T {
+  if (x && typeof x === "object" && !Object.isFrozen(x)) {
+    Object.freeze(x);
+    for (const v of Object.values(x)) deepFreeze(v);
+  }
+  return x;
+}
+
+function toLever(s: Spec): Lever {
+  const { control, per, opts, id, name, kind, spend, min, max, step, z, now, fmt, ...rest } = s;
+  if (
+    id === undefined ||
+    name === undefined ||
+    kind === undefined ||
+    spend === undefined ||
+    min === undefined ||
+    max === undefined ||
+    step === undefined ||
+    z === undefined ||
+    now === undefined ||
+    fmt === undefined ||
+    control === undefined
+  )
+    throw new Error(`lever ${id ?? "?"} is missing a required field`);
+  const base = { id, name, kind, spend, min, max, step, z, now, fmt, ...rest };
+  if (control === "select") {
+    if (!opts || per !== undefined) throw new Error(`select lever ${id} needs opts and no per`);
+    return deepFreeze({ ...base, control, opts });
+  }
+  if (per === undefined || opts) throw new Error(`lever ${id} needs per and no opts`);
+  return deepFreeze({ ...base, control, per });
 }
 
 const onOff = (v: number) => (v ? "On" : "Off");
@@ -90,25 +143,27 @@ const flat: Record<string, string> = {
   mc: "Change all Medicare spending at once",
 };
 
-export const programs: readonly Lever[] = programSpecs.map(([id, name, amt, say]) => ({
-  id,
-  name,
-  kind: "program",
-  control: "range",
-  spend: true,
-  amt,
-  min: -100,
-  max: 50,
-  step: 1,
-  z: 0,
-  per: amt / 100,
-  now: "",
-  fmt: (v) => (v ? `${sg(v)}${Math.abs(v)}%` : "0%"),
-  ...(say ? { say } : {}),
-  ...(flat[id] ? { flat: flat[id] } : {}),
-}));
+export const programs: readonly Lever[] = programSpecs.map(([id, name, amt, say]) =>
+  toLever({
+    id,
+    name,
+    kind: "program",
+    control: "range",
+    spend: true,
+    amt,
+    min: -100,
+    max: 50,
+    step: 1,
+    z: 0,
+    per: amt / 100,
+    now: "",
+    fmt: (v) => (v ? `${sg(v)}${Math.abs(v)}%` : "0%"),
+    ...(say ? { say } : {}),
+    ...(flat[id] ? { flat: flat[id] } : {}),
+  }),
+);
 
-type PolicySpec = Partial<Lever> & Pick<Lever, "id" | "name" | "short"> & { group: "ss" | "mc" };
+type PolicySpec = Spec & Required<Pick<Spec, "id" | "name" | "short" | "group">>;
 const policySpecs: PolicySpec[] = [
   {
     id: "fra",
@@ -210,26 +265,30 @@ const policySpecs: PolicySpec[] = [
   },
 ];
 
-export const policies: readonly Lever[] = policySpecs.map((l) => ({
-  kind: "policy",
-  control: "range",
-  spend: true,
-  now: "",
-  z: 0,
-  min: 0,
-  max: l.opts ? l.opts.length - 1 : 1,
-  step: 1,
-  per: 0,
-  fmt: l.opts ? () => "" : onOff,
-  ...l,
-}));
+export const policies: readonly Lever[] = policySpecs.map((l) =>
+  toLever({
+    kind: "policy",
+    control: "range",
+    spend: true,
+    now: "",
+    z: 0,
+    min: 0,
+    max: l.opts ? l.opts.length - 1 : 1,
+    step: 1,
+    fmt: l.opts ? () => "" : onOff,
+    ...l,
+  }),
+);
 
 const span = (a: number[], v: number) => `${a.map((x) => +(x + v).toFixed(1)).join(", ")}%`;
 const split = (z: number) => (v: number) =>
   `${cash((60000 * (v - z)) / 200)} a year ${ml(v - z, "less", "more")} from a $60,000 worker, and the same from the employer`;
 
-type TaxSpec = Partial<Lever> &
-  Pick<Lever, "id" | "name" | "min" | "max" | "step" | "z" | "per" | "fmt">;
+/** payroll: say how a rate change splits between worker and employer, measured from z. */
+type TaxSpec = Spec &
+  Required<Pick<Spec, "id" | "name" | "min" | "max" | "step" | "z" | "per" | "fmt">> & {
+    payroll?: true;
+  };
 const taxSpecs: TaxSpec[] = [
   {
     id: "b1",
@@ -304,7 +363,7 @@ const taxSpecs: TaxSpec[] = [
     lim: 2,
     lt: "14.4%",
     fmt: pc,
-    say: split(12.4),
+    payroll: true,
   },
   {
     id: "cap",
@@ -329,7 +388,7 @@ const taxSpecs: TaxSpec[] = [
     lim: 2,
     lt: "4.9%",
     fmt: pc,
-    say: split(2.9),
+    payroll: true,
   },
   {
     id: "vt",
@@ -386,15 +445,18 @@ const taxSpecs: TaxSpec[] = [
   },
 ];
 
-export const taxes: readonly Lever[] = taxSpecs.map((l) => ({
-  kind: "tax",
-  control: "range",
-  spend: false,
-  now: "",
-  ...l,
-}));
+export const taxes: readonly Lever[] = taxSpecs.map(({ payroll, ...l }) =>
+  toLever({
+    kind: "tax",
+    control: "range",
+    spend: false,
+    now: "",
+    ...l,
+    ...(payroll ? { say: split(l.z) } : {}),
+  }),
+);
 
-export const rate: Lever = {
+export const rate: Lever = toLever({
   id: "ir",
   name: "Interest rate on the debt",
   kind: "rate",
@@ -408,10 +470,10 @@ export const rate: Lever = {
   z: 3.4,
   per: 324,
   fmt: pc,
-};
+});
 
 /** All levers in legacy order: programs, policies, taxes, rate. */
-export const levers: readonly Lever[] = [...programs, ...policies, ...taxes, rate];
+export const levers: readonly Lever[] = Object.freeze([...programs, ...policies, ...taxes, rate]);
 
 export const byId: ReadonlyMap<string, Lever> = new Map(levers.map((l) => [l.id, l]));
 
