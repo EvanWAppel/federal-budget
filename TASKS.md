@@ -22,12 +22,13 @@ group, and a fresh-context review before each merge to `main`.
 - [x] T-O03 Record goldens to `test/golden/*.json`; harness test asserts legacy page matches its own goldens
 
 ## G3 · Data (test-first)
-- [ ] T-D01 `src/data/sources.ts` + `definitions.ts`; tests: every cited key exists, footnote order preserved
-- [ ] T-D02 `src/data/levers.ts` (programs, policies, taxes, rate) + `baseline.ts`; tests: revenue parts sum to 5,403.3, bounds sane
-- [ ] T-D03 `src/data/presets.ts`; tests: presets reference real levers within bounds
+- [x] T-D00 Move T-M01 here: `src/format.ts` first, since lever data carries format closures. Legacy internals exposed for exact cross-checks
+- [x] T-D01 `src/data/sources.ts` + `definitions.ts`; tests: every cited key exists, footnote order preserved
+- [x] T-D02 `src/data/levers.ts` (programs, policies, taxes, rate) + `baseline.ts`; tests: revenue parts sum to 5,403.3, bounds sane
+- [x] T-D03 `src/data/presets.ts`; tests: presets reference real levers within bounds
 
 ## G4 · Model (test-first, against goldens)
-- [ ] T-M01 `format.ts` (f, bn, tr, cash, sg, pc)
+- [ ] T-M01 ~~`format.ts`~~ moved to T-D00
 - [ ] T-M02 `model.ts` lever effects: ch/gain/mul incl. policy × across-the-board and cap × SS rate
 - [ ] T-M03 Totals, bar segments with fit scaling, headline, meter, split text
 - [ ] T-M04 Reference panels (Z, Y, A) and copy-plan text
