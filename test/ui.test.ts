@@ -23,6 +23,12 @@ describe("TypeScript page", () => {
     expect(tip.hidden).toBe(true);
   });
 
+  it("boots when localStorage is blocked from the start", async () => {
+    const page = await bootTs({ storage: "blocked" });
+    expect(page.errors).toEqual([]);
+    expect(page.document.getElementById("big")?.textContent).not.toBe("");
+  });
+
   it("still works when localStorage throws", async () => {
     const page = await bootTs();
     Object.defineProperty(page.window, "localStorage", {

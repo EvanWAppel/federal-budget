@@ -43,7 +43,7 @@ group, and a fresh-context review before each merge to `main`.
 - [x] T-U06 CSS parity test: built CSS keeps every legacy rule, including `light-dark()`, coarse-pointer and reduced-motion; pin `build.cssTarget`
 
 ## G6 · Launch polish
-- [ ] T-P01 Self-host Manrope (@fontsource)
+- [ ] T-P01 Self-host Manrope (@fontsource) and remove the Google Fonts `<link>` from `index.html`, or the strict CSP blocks it (PR #6 review)
 - [ ] T-P02 OG/Twitter meta, `og:image`, favicon
 - [ ] T-P03 `public/_headers`: strict CSP (no `'unsafe-inline'`, D-006; `script-src` adds `https://static.cloudflareinsights.com`, `connect-src` adds `https://cloudflareinsights.com`), HSTS, nosniff, referrer, frame-ancestors
 

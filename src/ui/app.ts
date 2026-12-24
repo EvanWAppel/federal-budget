@@ -113,9 +113,11 @@ export function mount(doc: Document): void {
   undo.addEventListener("click", () => dispatch({ type: "undo" }));
   need(doc, "reset").addEventListener("click", () => dispatch({ type: "reset" }));
   copy.addEventListener("click", async () => {
+    // Build the text first: a bug here must surface, not read as a blocked clipboard.
+    const text = copyText(s.v);
     let m = "Copied";
     try {
-      await win.navigator.clipboard.writeText(copyText(s.v));
+      await win.navigator.clipboard.writeText(text);
     } catch (err) {
       console.debug("federal-budget: clipboard write refused", err);
       m = "Copy was blocked";

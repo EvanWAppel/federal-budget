@@ -27,7 +27,8 @@ export function installTooltip(doc: Document): void {
       .map((k) => {
         const n = footnote(k);
         const s = sources[n - 1];
-        return `<a href="${s?.url}">${s?.publisher}</a> [${n}]`;
+        if (!s) throw new Error(`no source for footnote ${n}`);
+        return `<a href="${s.url}">${s.publisher}</a> [${n}]`;
       })
       .join(", ");
     tip.innerHTML = `<b>${d.title}${e.dataset.x ? ` · ${e.dataset.x}` : ""}</b>${d.text}<small>Sources: ${cites}</small>`;
