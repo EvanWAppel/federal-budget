@@ -30,7 +30,10 @@
   --key-depth: light-dark(#c3cbd2, #000000);
   --groove: light-dark(#d3d9de, #262e36);
   --knob: light-dark(#ffffff, #0b0e11);
-  --knob-off: light-dark(#8a949d, #808b95);
+  --knob-off: light-dark(#5a6570, #808b95);
+  /* Thin marks (goal lines, widening fill) and the switch outline need 3:1, not just a hue. */
+  --amber-mark: light-dark(#b07800, #ffc94a);
+  --switch-edge: light-dark(#7a858f, #6b7782);
   --focus: light-dark(#0a5cff, #7fb0ff);
   --shadow: light-dark(#11161b33, #000000aa);
   --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
@@ -51,6 +54,12 @@
 }
 html {
   scroll-padding-top: 110px;
+}
+/* Below 900px the scoreboard wraps to three or four rows. */
+@media (max-width: 899px) {
+  html {
+    scroll-padding-top: 220px;
+  }
 }
 body {
   margin: 0;
@@ -233,11 +242,12 @@ h2 {
   background: var(--amber);
   color: var(--on-amber);
   border-top-color: #c98a00;
-  font-weight: 800;
+  font-weight: 700;
   font-size: 20px;
   box-shadow: 0 0 24px #ffc94a40;
 }
-.bar .tiny {
+.bar .tiny,
+.bar .tiny::first-line {
   padding: 0;
   font-size: 0;
 }
@@ -319,7 +329,7 @@ h2 {
   bottom: 0;
   right: -6px;
   width: 3px;
-  background: var(--amber);
+  background: var(--amber-mark);
   border-radius: 1px;
 }
 #split {
@@ -659,7 +669,7 @@ input[type="range"] {
   cursor: pointer;
 }
 .lev:has(.eff[data-widen]) input[type="range"] {
-  --ink: var(--amber);
+  --ink: var(--amber-mark);
 }
 input[type="range"]::-webkit-slider-runnable-track {
   height: 12px;
@@ -710,7 +720,7 @@ input[type="checkbox"] {
   vertical-align: -4px;
   cursor: pointer;
   border-radius: 9px;
-  border: 1px solid var(--rule);
+  border: 1px solid var(--switch-edge);
   background:
     radial-gradient(circle at 8px 50%, var(--knob-off) 5.5px, transparent 6px), var(--cell);
   transition: background 0.15s;
@@ -742,11 +752,9 @@ select option {
 }
 
 .locked {
+  position: relative;
   margin: 12px 18px;
-  padding: 14px 16px;
-  display: flex;
-  gap: 12px;
-  align-items: flex-start;
+  padding: 14px 16px 14px 44px;
   font-size: 14px;
   line-height: 1.45;
   color: var(--soft);
@@ -759,9 +767,11 @@ select option {
 }
 .locked::before {
   --icon: url(/icons/lock.svg);
+  position: absolute;
+  left: 16px;
+  top: 16px;
   width: 16px;
   height: 16px;
-  margin-top: 2px;
   color: var(--amber-ink);
 }
 
@@ -798,7 +808,7 @@ select option {
   display: flex;
   align-items: center;
   min-height: 20px;
-  border-right: 2px solid var(--amber);
+  border-right: 2px solid var(--amber-mark);
   background: repeating-linear-gradient(90deg, var(--line) 0 1px, transparent 1px 25%);
 }
 .hb i {
@@ -1006,5 +1016,14 @@ footer > h2:last-of-type {
     transition: none !important;
     /* biome-ignore lint/complexity/noImportantStyles: see above */
     animation: none !important;
+  }
+}
+
+/* Windows High Contrast drops background images, which draw the switch knob and fader fill. */
+@media (forced-colors: active) {
+  input[type="checkbox"],
+  input[type="range"] {
+    appearance: auto;
+    -webkit-appearance: auto;
   }
 }

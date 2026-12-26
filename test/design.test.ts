@@ -104,6 +104,48 @@ describe("theme tokens", () => {
   });
 });
 
+describe("marks and controls (WCAG 1.4.11, 3:1)", () => {
+  const grounds = ["--bg", "--panel", "--moved"];
+  it.each(["--amber-mark", "--switch-edge"])("%s stands out from every ground", (name) => {
+    const [ml, md] = pair(name);
+    for (const ground of grounds) {
+      const [gl, gd] = pair(ground);
+      expect(contrast(ml, gl), `${name} on ${ground}, light`).toBeGreaterThanOrEqual(3);
+      expect(contrast(md, gd), `${name} on ${ground}, dark`).toBeGreaterThanOrEqual(3);
+    }
+  });
+
+  it("an off switch's knob stands out from its track", () => {
+    const [kl, kd] = pair("--knob-off");
+    const [cl, cd] = pair("--cell");
+    expect(contrast(kl, cl)).toBeGreaterThanOrEqual(3);
+    expect(contrast(kd, cd)).toBeGreaterThanOrEqual(3);
+  });
+
+  it("uses the mark token, not the raw fill, for goal lines and widening faders", () => {
+    expect(css).toMatch(/\.track\s*{[^}]*border-right:\s*2px solid var\(--amber-mark\)/);
+    expect(css).toMatch(/\.meter::after\s*{[^}]*background:\s*var\(--amber-mark\)/);
+    expect(css).toMatch(
+      /data-widen\]\)\s*input\[type="?range"?\]\s*{[^}]*--ink:\s*var\(--amber-mark\)/,
+    );
+    expect(css).toMatch(
+      /input\[type="?checkbox"?\]\s*{[^}]*border:\s*1px solid var\(--switch-edge\)/,
+    );
+  });
+
+  it("draws the select arrow light enough to see on the dark inset", () => {
+    const svg = readFileSync(join(root, "public/icons/chevron.svg"), "utf8");
+    const stroke = svg.match(/stroke="(#[0-9a-f]{6})"/i)?.[1] ?? "";
+    expect(contrast(stroke, pair("--inset")[0])).toBeGreaterThanOrEqual(3);
+  });
+
+  it("falls back to native controls in forced-colors mode", () => {
+    const fc = css.match(/@media\s*\(forced-colors:\s*active\)\s*{([\s\S]*?})\s*}/)?.[1] ?? "";
+    expect(fc).toMatch(/input\[type="?checkbox"?\][^{]*{[^}]*appearance:\s*auto/);
+    expect(fc).toMatch(/input\[type="?range"?\][^{]*{[^}]*appearance:\s*auto/);
+  });
+});
+
 describe("accessibility rules carried over from legacy", () => {
   it("turns off transitions and animations under reduced motion", () => {
     const rm = css.match(/@media\s*\(prefers-reduced-motion:\s*reduce\)\s*{([\s\S]*?})\s*}/)?.[1];
@@ -121,6 +163,16 @@ describe("accessibility rules carried over from legacy", () => {
     expect(css).toMatch(/:focus-visible\s*{[^}]*outline:\s*\d+px solid/);
   });
 
+  it("hides a narrow segment's whole label, first line included", () => {
+    expect(css).toMatch(/\.bar \.tiny::first-line\s*{[^}]*font-size:\s*0/);
+  });
+
+  it("keeps jump targets clear of the taller sticky scoreboard on small screens", () => {
+    const small = css.match(/@media\s*\(max-width:\s*899px\)\s*{([\s\S]*?})\s*}/)?.[1] ?? "";
+    const px = Number(small.match(/scroll-padding-top:\s*(\d+)px/)?.[1]);
+    expect(px).toBeGreaterThanOrEqual(210);
+  });
+
   it("keeps modern CSS through the build", () => {
     expect(css).toContain("light-dark(");
   });
@@ -132,6 +184,14 @@ describe("decoration (D-012)", () => {
     const deco = [...page.document.querySelectorAll("[data-deco]")];
     expect(deco.length).toBeGreaterThan(0);
     for (const el of deco) expect(el.getAttribute("aria-hidden"), el.outerHTML).toBe("true");
+  });
+
+  it("marks only decoration as decoration, so no real text drops out of the golden", async () => {
+    const page = await bootTs();
+    const texts = [...page.document.querySelectorAll("[data-deco]")].map((el) =>
+      (el.textContent ?? "").replace(/\s+/g, ""),
+    );
+    expect(texts).toEqual(["Fiscal2026·Federalbudget", "0$1T$2T$3T$4T$5T$6T$7T", "01", "02", "03"]);
   });
 
   it("draws the spending scale from $1T to $7T", async () => {

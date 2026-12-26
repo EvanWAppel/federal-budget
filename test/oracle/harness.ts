@@ -295,9 +295,47 @@ function readingText(page: Page): string {
   return (body.textContent ?? "").replace(/\s+/g, "");
 }
 
+export interface Hook {
+  key: string;
+  role: string | null;
+  tabindex: string | null;
+  label: string | null;
+  describedby: string | null;
+  term: boolean;
+}
+
+/** Attributes assistive tech and the app rely on, which the reading text can't show. */
+function hooks(page: Page): Hook[] {
+  const doc = page.document;
+  const hook = (key: string, el: Element): Hook => ({
+    key,
+    role: el.getAttribute("role"),
+    tabindex: el.getAttribute("tabindex"),
+    label: el.getAttribute("aria-label"),
+    describedby: el.getAttribute("aria-describedby"),
+    term: el.classList.contains("term"),
+  });
+  return [
+    ...[...doc.querySelectorAll("[data-t]")].map((el) =>
+      hook(
+        `${el.classList.contains("term") ? "term" : "segment"}:${(el as HTMLElement).dataset.t}`,
+        el,
+      ),
+    ),
+    ...[...doc.querySelectorAll(".lev input, .lev select")].map((el) =>
+      hook(`control:${el.id}`, el),
+    ),
+    ...[...doc.querySelectorAll("a[href]")].map((el) =>
+      hook(`link:${el.getAttribute("href")}`, el),
+    ),
+    ...[...doc.querySelectorAll("#fn [id]")].map((el) => hook(`target:${el.id}`, el)),
+  ];
+}
+
 export interface BootSnapshot {
   text: string;
   links: { href: string; text: string }[];
+  hooks: Hook[];
   tooltips: { t: string; x: string; html: string }[];
 }
 
@@ -313,7 +351,7 @@ export function bootSnapshot(page: Page): BootSnapshot {
     x: el.dataset.x ?? "",
     html: tipFor(page, el),
   }));
-  return { text, links, tooltips };
+  return { text, links, hooks: hooks(page), tooltips };
 }
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));

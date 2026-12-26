@@ -76,6 +76,22 @@ describe("oracle harness on the legacy page", () => {
     for (const tip of b.tooltips) expect(tip.html).toContain("Sources:");
   });
 
+  it("records the accessibility hooks on terms, segments and controls (D-012)", () => {
+    const b = bootSnapshot(bootLegacy());
+    expect(b.hooks).toContainEqual({
+      key: "term:fy",
+      role: "button",
+      tabindex: "0",
+      label: null,
+      describedby: "tip",
+      term: true,
+    });
+    expect(b.hooks).toContainEqual(
+      expect.objectContaining({ key: "control:sr", label: "Social Security payroll tax" }),
+    );
+    expect(b.hooks).toContainEqual(expect.objectContaining({ key: "target:fn-1" }));
+  });
+
   it("leaves scripts, the tooltip and decoration out of the booted text", () => {
     const b = bootSnapshot(
       bootPage(

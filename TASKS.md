@@ -55,12 +55,13 @@ group, and a fresh-context review before each merge to `main`.
 
 ## G8 · v2 redesign (linear; one branch `g8/redesign`, one PR)
 - [x] T-V00 Mockup on the design canvas; Evan approved the direction 2026-12-25
-- [~] T-V01 PRD v2 section, G8 tasks, D-012–D-014 drafted (Evan confirms)
-- [~] T-V02 Light theme tokens on the canvas (Evan reviews)
+- [x] T-V01 PRD v2 section, G8 tasks, D-012–D-014; Evan confirmed 2026-12-26
+- [x] T-V02 Light theme tokens on the canvas; Evan approved 2026-12-26
 - [x] T-V03 Tests first: boot golden compares text (minus `[data-deco]`), links and tooltips; retire CSS parity; add design checks (`light-dark()` tokens, reduced motion, coarse pointer, fonts self-hosted, no Manrope)
 - [x] T-V04 Fonts: Archivo (variable), IBM Plex Sans, IBM Plex Mono via @fontsource; remove Manrope
 - [x] T-V05 Markup: decorative eyebrow, scale and panel numbers (`data-deco`), goal switch wrapper; switches, faders and icons are pure CSS; `view()` gains `scale`, `met` and per-lever `widens`; all golden ids and hooks kept
 - [x] T-V06 Stylesheet rewritten to the mockup, both themes, phone width, coarse pointer, reduced motion
 - [x] T-V07 Regenerate `og.png` in the new look
 - [~] T-V08 Full Check (lint, typecheck, tests, build), fresh-context review, PR
+- [x] T-V09 Review fixes folded in: locked note layout, narrow-segment labels, visible select arrow, accessibility hooks and footnote targets in the boot golden, scroll padding under the wrapped scoreboard, light-mode 3:1 marks and switch outline, forced-colors fallback, tighter tick and decoration tests
 

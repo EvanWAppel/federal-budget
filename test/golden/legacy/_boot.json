@@ -522,6 +522,2192 @@
    "text": "Option: Increase Tariff Rates"
   }
  ],
+ "hooks": [
+  {
+   "key": "term:fy",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:gdp",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:out",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "segment:ir",
+   "role": null,
+   "tabindex": "0",
+   "label": "Interest, $1,052 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "segment:ss",
+   "role": null,
+   "tabindex": "0",
+   "label": "Social Security, $1,667 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "segment:mc",
+   "role": null,
+   "tabindex": "0",
+   "label": "Medicare, $1,073 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "segment:nd",
+   "role": null,
+   "tabindex": "0",
+   "label": "Defense, $965 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "segment:md",
+   "role": null,
+   "tabindex": "0",
+   "label": "Medicaid, $723 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "segment:is",
+   "role": null,
+   "tabindex": "0",
+   "label": "Income support, $694 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "segment:va",
+   "role": null,
+   "tabindex": "0",
+   "label": "Veterans, $416 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "segment:he",
+   "role": null,
+   "tabindex": "0",
+   "label": "Other health, $303 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "segment:all",
+   "role": null,
+   "tabindex": "0",
+   "label": "All other programs, $503 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "term:rec",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "segment:it",
+   "role": null,
+   "tabindex": "0",
+   "label": "Income tax, $2,846 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "segment:ptx",
+   "role": null,
+   "tabindex": "0",
+   "label": "Payroll taxes, $1,754 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "segment:co",
+   "role": null,
+   "tabindex": "0",
+   "label": "Corporate tax, $381 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "segment:cu",
+   "role": null,
+   "tabindex": "0",
+   "label": "Tariffs, $173 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "segment:oth",
+   "role": null,
+   "tabindex": "0",
+   "label": "Other, $249 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "segment:def",
+   "role": null,
+   "tabindex": "0",
+   "label": "Deficit, $1,993 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "term:ss",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:fra",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:fm",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:col",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:di",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:mc",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:ag",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:pb",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:ma",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:op",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:gm",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:bd",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:ir",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:out",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:nd",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:md",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:is",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:va",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:he",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:tr",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:ju",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:ed",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:fa",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:sc",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:ot",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:b1",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:b2",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:b3",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:cg",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:co",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:sr",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:cap",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:hi",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:vt",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:cu",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:gs",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:cb",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:def",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:off",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "control:fra",
+   "role": null,
+   "tabindex": null,
+   "label": "Raise full retirement age to 70",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:fm",
+   "role": null,
+   "tabindex": null,
+   "label": "Benefit formula for new retirees",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:col",
+   "role": null,
+   "tabindex": null,
+   "label": "Slower cost-of-living increases",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:di",
+   "role": null,
+   "tabindex": null,
+   "label": "Stricter disability work rule",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:ss",
+   "role": null,
+   "tabindex": null,
+   "label": "Change all benefits at once",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:ag",
+   "role": null,
+   "tabindex": null,
+   "label": "Raise Medicare age to 67",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:pb",
+   "role": null,
+   "tabindex": null,
+   "label": "Part B premium share",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:ma",
+   "role": null,
+   "tabindex": null,
+   "label": "Cut Medicare Advantage rates",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:op",
+   "role": null,
+   "tabindex": null,
+   "label": "Equal pay for outpatient care",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:gm",
+   "role": null,
+   "tabindex": null,
+   "label": "Cap teaching hospital payments",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:bd",
+   "role": null,
+   "tabindex": null,
+   "label": "Stop covering bad debt",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:mc",
+   "role": null,
+   "tabindex": null,
+   "label": "Change all Medicare spending at once",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:ir",
+   "role": null,
+   "tabindex": null,
+   "label": "Interest rate on the debt",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:nd",
+   "role": null,
+   "tabindex": null,
+   "label": "Defense",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:md",
+   "role": null,
+   "tabindex": null,
+   "label": "Medicaid",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:is",
+   "role": null,
+   "tabindex": null,
+   "label": "Income support",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:va",
+   "role": null,
+   "tabindex": null,
+   "label": "Veterans",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:he",
+   "role": null,
+   "tabindex": null,
+   "label": "Other health",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:tr",
+   "role": null,
+   "tabindex": null,
+   "label": "Transportation",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:ju",
+   "role": null,
+   "tabindex": null,
+   "label": "Justice and border",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:ed",
+   "role": null,
+   "tabindex": null,
+   "label": "Education and training",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:fa",
+   "role": null,
+   "tabindex": null,
+   "label": "Foreign affairs",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:sc",
+   "role": null,
+   "tabindex": null,
+   "label": "Science and space",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:ot",
+   "role": null,
+   "tabindex": null,
+   "label": "Everything else",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:b1",
+   "role": null,
+   "tabindex": null,
+   "label": "Income tax, bottom three brackets",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:b2",
+   "role": null,
+   "tabindex": null,
+   "label": "Income tax, middle two",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:b3",
+   "role": null,
+   "tabindex": null,
+   "label": "Income tax, top two",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:cg",
+   "role": null,
+   "tabindex": null,
+   "label": "Capital gains",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:co",
+   "role": null,
+   "tabindex": null,
+   "label": "Corporate income tax",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:sr",
+   "role": null,
+   "tabindex": null,
+   "label": "Social Security payroll tax",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:cap",
+   "role": null,
+   "tabindex": null,
+   "label": "Remove Social Security wage cap",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:hi",
+   "role": null,
+   "tabindex": null,
+   "label": "Medicare payroll tax",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:vt",
+   "role": null,
+   "tabindex": null,
+   "label": "Value-added tax",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:cu",
+   "role": null,
+   "tabindex": null,
+   "label": "Average tariff",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:gs",
+   "role": null,
+   "tabindex": null,
+   "label": "Gas tax",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:cb",
+   "role": null,
+   "tabindex": null,
+   "label": "Carbon tax",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-1",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 1",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-4",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 4",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-11",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 11",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-5",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 5",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-7",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 7",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-31",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 31",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-31",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 31",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-32",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 32",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-33",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 33",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-34",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 34",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-35",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 35",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-3",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 3",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-8",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 8",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-9",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 9",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-41",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 41",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-36",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 36",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-9",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 9",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-37",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 37",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-38",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 38",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-39",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 39",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-40",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 40",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-27",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 27",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-28",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 28",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-1",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 1",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-5",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 5",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-8",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 8",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-10",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 10",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-5",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 5",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-6",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 6",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-5",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 5",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-1",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 1",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-5",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 5",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-5",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 5",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-5",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 5",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-6",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 6",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-5",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 5",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-6",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 6",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-5",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 5",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-6",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 6",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-5",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 5",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-5",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 5",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-6",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 6",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-12",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 12",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-14",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 14",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-12",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 12",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-14",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 14",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-12",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 12",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-14",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 14",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-42",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 42",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-18",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 18",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-19",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 19",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-15",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 15",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-16",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 16",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-43",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 43",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-16",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 16",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-17",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 17",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-15",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 15",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-16",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 16",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-44",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 44",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-20",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 20",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-21",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 21",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-22",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 22",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-13",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 13",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-25",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 25",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-26",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 26",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-46",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 46",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-45",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 45",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-23",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 23",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-24",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 24",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-2",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 2",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-3",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 3",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-1",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 1",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-3",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 3",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-29",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 29",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-11",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 11",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-29",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 29",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-43",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 43",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-44",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 44",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-30",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 30",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-29",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 29",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-1",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 1",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-2",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 2",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-6",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 6",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-28",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 28",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-05-734SP/html/GAOREPORTS-GAO-05-734SP.htm",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/publication/61986",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://bea.gov/help/glossary/gross-domestic-product-gdp",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://democrats-budget.house.gov/budgets/budget-functions",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.everycrsreport.com/reports/98-280.html",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.ssa.gov/policy/docs/quickfacts/stat_snapshot/",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.hhs.gov/answers/medicare-and-medicaid/what-is-the-difference-between-medicare-medicaid",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.kff.org/medicare/medicare-advantage-in-2026-enrollment-update-and-key-trends/",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.medicaid.gov/resources-for-states/downloads/eligib-oper-and-enrol-snap-aug2026.pdf",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/publication/62259",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/publication/62704",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62984",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.taxpolicycenter.org/briefing-book/what-are-major-federal-payroll-taxes-and-how-much-money-do-they-raise",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.ssa.gov/OACT/COLA/cbb.html",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62996",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://taxpolicycenter.org/briefing-book/how-does-corporate-income-tax-work",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62998",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://taxpolicycenter.org/briefing-book/what-vat",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://taxpolicycenter.org/briefing-book/how-would-vat-be-collected",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/63007",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.taxpolicycenter.org/briefing-book/what-carbon-tax",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/63008",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.everycrsreport.com/reports/IF11030.html",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://usafacts.org/articles/what-are-tariffs-and-how-do-they-work/",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/system/files/2020-12/56780-Net-Interest-Primer.pdf",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.gao.gov/products/gao-27-108795",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/publication/62105",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/publication/56542",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62966",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62964",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62965",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62969",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62967",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62957",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62962",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62961",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62956",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62955",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/54733",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62992",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/56861",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/56860",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/63006",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/63010",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-05-734SP/html/GAOREPORTS-GAO-05-734SP.htm",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.everycrsreport.com/reports/98-280.html",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-1",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-2",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-3",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-4",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-5",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-6",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-7",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-8",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-9",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-10",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-11",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-12",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-13",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-14",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-15",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-16",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-17",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-18",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-19",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-20",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-21",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-22",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-23",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-24",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-25",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-26",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-27",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-28",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-29",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-30",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-31",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-32",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-33",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-34",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-35",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-36",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-37",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-38",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-39",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-40",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-41",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-42",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-43",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-44",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-45",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-46",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  }
+ ],
  "tooltips": [
   {
    "t": "fy",
