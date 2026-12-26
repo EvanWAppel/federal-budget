@@ -41,11 +41,23 @@ export function mount(doc: Document): void {
   const big = need(doc, "big");
   const ticks = [...doc.querySelectorAll<HTMLElement>(".scale span")];
 
-  // Hide a label that does not fit its segment; its tooltip still names it.
+  // Hide a label that does not fit its segment; its tooltip still names it. Names may
+  // truncate with an ellipsis (v2), but a figure never does: "3…" would misstate 303.
+  const figureFits = (d: HTMLElement) => {
+    const figure = d.lastChild;
+    if (!figure) return true;
+    const r = doc.createRange();
+    r.selectNodeContents(figure);
+    const cs = win.getComputedStyle(d);
+    const pad =
+      (Number.parseFloat(cs.paddingLeft) || 0) + (Number.parseFloat(cs.paddingRight) || 0);
+    return r.getBoundingClientRect().width <= d.clientWidth - pad;
+  };
   const trim = () => {
     for (const d of doc.querySelectorAll<HTMLElement>(".bar div")) {
-      d.classList.toggle("tiny", d.clientWidth < 34);
-      if (d.scrollWidth > d.clientWidth || d.scrollHeight > d.clientHeight) d.classList.add("tiny");
+      d.classList.remove("tiny");
+      if (d.clientWidth < 34 || d.scrollHeight > d.clientHeight || !figureFits(d))
+        d.classList.add("tiny");
     }
   };
   new win.ResizeObserver(trim).observe(sB);
