@@ -66,12 +66,23 @@ describe("oracle harness on the legacy page", () => {
     expect(text.split("\n")[0]).toBe("My federal budget plan (fiscal 2026 dollars)");
   });
 
-  it("captures the booted DOM and a tooltip for every term", () => {
+  it("captures the booted text, links and a tooltip for every term (D-012)", () => {
     const b = bootSnapshot(bootLegacy());
-    expect(b.body).not.toContain("<script");
-    expect(b.body).not.toContain("tiny");
+    expect(b.text).toContain("Tobalancethebudget,find$1.99trillionayear");
+    expect(b.text).not.toMatch(/\s/);
+    expect(b.links.length).toBeGreaterThan(40);
+    expect(b.links).toContainEqual({ href: "#fn-1", text: "1" });
     expect(b.tooltips.length).toBeGreaterThan(40);
     for (const tip of b.tooltips) expect(tip.html).toContain("Sources:");
+  });
+
+  it("leaves scripts, the tooltip and decoration out of the booted text", () => {
+    const b = bootSnapshot(
+      bootPage(
+        '<body><p>Real <span data-deco>01</span>words</p><div id="tip">Tip</div><script>1</script></body>',
+      ),
+    );
+    expect(b.text).toBe("Realwords");
   });
 
   it("boots any HTML page and captures its uncaught errors", () => {

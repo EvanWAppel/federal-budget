@@ -16,9 +16,11 @@
 <meta name="twitter:card" content="summary_large_image">
 </head><body>
 <header>
-<h1>To balance the budget, find $1.99 trillion a year</h1>
+<div class="eyebrow" data-deco aria-hidden="true">Fiscal 2026 · Federal budget</div>
+<h1>To balance the budget, find <em>$1.99 trillion</em> a year</h1>
 <p>In <span data-d="fy">fiscal 2026</span> the federal government spent $7.40 trillion and collected $5.40 trillion, leaving a gap worth 6.2% of <span data-d="gdp">GDP</span>. Move the levers to close the gap. Hover or tap any dotted term for a definition.</p>
 <div class="bars">
+<div class="ruler" data-deco aria-hidden="true"><div></div><div class="scale"><span>0</span><span>$1T</span><span>$2T</span><span>$3T</span><span>$4T</span><span>$5T</span><span>$6T</span><span>$7T</span></div></div>
 <div><div class="cap"><span data-d="out">Spending</span><b id="sT"></b></div><div class="bar" id="sB"></div></div>
 <div><div class="cap"><span data-d="rec">Revenue</span><b id="rT"></b></div><div class="bar" id="rB"></div></div>
 </div>
@@ -26,15 +28,15 @@
 <div class="score"><div class="in"><output class="big" id="big"></output><div class="meter"><i id="m"></i></div><div id="split"></div><div class="acts"><button id="undo">Undo</button><button id="reset">Reset</button></div></div></div>
 <main>
 <div class="tools">
-<div class="row" id="goals"><b>Goal</b><button data-g="0">Balanced budget</button><button data-g="963">Deficit of 3% of GDP</button></div>
+<div class="row" id="goals"><b>Goal</b><span class="seg"><button data-g="0">Balanced budget</button><button data-g="963">Deficit of 3% of GDP</button></span></div>
 <div class="row" id="pre"><b>Try a plan</b></div>
 <div class="row"><button id="copy">Copy my plan</button></div>
 </div>
 <div class="cols">
-<div><h2>Social Security and Medicare</h2><p class="soft">Policies CBO has scored.<span data-c="opt"></span> Savings are for the tenth year, 2036, scaled to 2026, because most phase in slowly.</p><div id="E"></div>
+<div><h2><span class="idx" data-deco aria-hidden="true">01</span>Social Security and Medicare</h2><p class="soft">Policies CBO has scored.<span data-c="opt"></span> Savings are for the tenth year, 2036, scaled to 2026, because most phase in slowly.</p><div id="E"></div>
 <p class="locked"><b>$1,052 billion in net interest is locked.</b> It is owed on debt already issued, so no budget vote can cut it directly. It alone is more than half the deficit.</p><div id="I"></div></div>
-<div><h2>Other programs</h2><p class="soft">Change each program's 2026 <span data-d="out">outlays</span> by a percentage.</p><div id="S"></div></div>
-<div><h2>Tax rates</h2><p class="soft">Set the rate. Yields are official estimates scaled to 2026.</p><div id="R"></div></div>
+<div><h2><span class="idx" data-deco aria-hidden="true">02</span>Other programs</h2><p class="soft">Change each program's 2026 <span data-d="out">outlays</span> by a percentage.</p><div id="S"></div></div>
+<div><h2><span class="idx" data-deco aria-hidden="true">03</span>Tax rates</h2><p class="soft">Set the rate. Yields are official estimates scaled to 2026.</p><div id="R"></div></div>
 <div class="ref">
 <div><h2>No single program is big enough</h2><p class="soft">Share of the <span data-d="def">deficit</span> closed by eliminating a program completely. The yellow line is a balanced budget.</p><div id="Z"></div></div>
 <div><h2>Benefit reforms start small</h2><p class="soft">Share of the deficit each policy closes at its CBO-tested setting, on the same scale.</p><div id="Y"></div></div>

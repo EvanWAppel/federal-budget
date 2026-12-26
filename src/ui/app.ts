@@ -38,6 +38,8 @@ export function mount(doc: Document): void {
   const rB = need(doc, "rB");
   const undo = need<HTMLButtonElement>(doc, "undo");
   const copy = need<HTMLButtonElement>(doc, "copy");
+  const big = need(doc, "big");
+  const ticks = [...doc.querySelectorAll<HTMLElement>(".scale span")];
 
   // Hide a label that does not fit its segment; its tooltip still names it.
   const trim = () => {
@@ -71,14 +73,21 @@ export function mount(doc: Document): void {
         if (d.textContent) d.append(". ");
         d.append(w);
       }
-      need(doc, `${l.id}-e`).textContent = lv.effect;
+      const eff = need(doc, `${l.id}-e`);
+      eff.textContent = lv.effect;
+      eff.toggleAttribute("data-widen", lv.widens);
     }
     need(doc, "sT").textContent = out.spendingTotal;
     need(doc, "rT").textContent = out.revenueTotal;
     renderBar(sB, out.spendingBar);
     renderBar(rB, out.revenueBar);
     trim();
-    need(doc, "big").textContent = out.headline;
+    // Tick i marks $i trillion on the same scale as the bars.
+    ticks.forEach((t, i) => {
+      t.style.left = `${(i * 1000 * 100) / out.scale}%`;
+    });
+    big.textContent = out.headline;
+    big.toggleAttribute("data-met", out.met);
     need(doc, "m").style.width = out.meter;
     need(doc, "split").textContent = out.split;
     for (const b of doc.querySelectorAll<HTMLElement>("[data-g]"))

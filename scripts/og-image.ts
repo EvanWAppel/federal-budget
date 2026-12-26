@@ -13,27 +13,38 @@ const H = 630;
 const pad = 72;
 const barW = W - 2 * pad;
 const rev = (RV / SP) * barW;
-const ink = "#101418";
-const seg = "#52606d";
-const y = "#ffd84a";
-const font = "Helvetica Neue, Helvetica, Arial, sans-serif";
+// The v2 console palette (D-012, D-013), dark variant.
+const bg = "#0b0e11";
+const panel = "#11161b";
+const line = "#1f262d";
+const ink = "#e8ecef";
+const dim = "#808b95";
+const seg = "#2b343d";
+const segTop = "#46525d";
+const amber = "#ffc94a";
+const display = "Helvetica Neue Condensed Bold, Helvetica Neue, Arial Narrow, sans-serif";
+const mono = "Menlo, SF Mono, Courier New, monospace";
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
-  <rect width="${W}" height="${H}" fill="#fff"/>
-  <text x="${pad}" y="140" font-family="${font}" font-weight="800" font-size="68" fill="${ink}" letter-spacing="-1.4">To balance the budget,</text>
-  <text x="${pad}" y="222" font-family="${font}" font-weight="800" font-size="68" fill="${ink}" letter-spacing="-1.4">find ${tr(SP - RV)} a year</text>
-  <text x="${pad}" y="318" font-family="${font}" font-weight="600" font-size="26" fill="${ink}">Spending · ${tr(SP)}</text>
-  <rect x="${pad}" y="334" width="${barW}" height="64" fill="${seg}"/>
-  <text x="${pad}" y="446" font-family="${font}" font-weight="600" font-size="26" fill="${ink}">Revenue · ${tr(RV)}</text>
-  <rect x="${pad}" y="462" width="${rev - 4}" height="64" fill="${seg}"/>
-  <rect x="${pad + rev}" y="462" width="${barW - rev}" height="64" fill="${y}"/>
-  <text x="${pad + rev + 16}" y="504" font-family="${font}" font-weight="800" font-size="28" fill="${ink}">Deficit</text>
-  <rect x="0" y="${H - 10}" width="${W}" height="10" fill="${ink}"/>
+  <rect width="${W}" height="${H}" fill="${bg}"/>
+  <circle cx="${pad + 5}" cy="92" r="6" fill="${amber}"/>
+  <text x="${pad + 22}" y="98" font-family="${mono}" font-size="18" letter-spacing="3" fill="${dim}">FISCAL 2026 · FEDERAL BUDGET</text>
+  <text x="${pad}" y="186" font-family="${display}" font-weight="700" font-stretch="condensed" font-size="80" fill="${ink}">TO BALANCE THE BUDGET,</text>
+  <text x="${pad}" y="266" font-family="${display}" font-weight="700" font-stretch="condensed" font-size="80" fill="${ink}">FIND <tspan fill="${amber}">${tr(SP - RV).toUpperCase()}</tspan> A YEAR</text>
+  <rect x="${pad - 20}" y="318" width="${barW + 40}" height="236" rx="6" fill="${panel}" stroke="${line}"/>
+  <text x="${pad}" y="358" font-family="${mono}" font-size="18" letter-spacing="2" fill="${dim}">SPENDING  <tspan fill="${ink}" font-weight="700">${tr(SP)}</tspan></text>
+  <rect x="${pad}" y="372" width="${barW}" height="56" fill="${seg}"/>
+  <rect x="${pad}" y="372" width="${barW}" height="2" fill="${segTop}"/>
+  <text x="${pad}" y="466" font-family="${mono}" font-size="18" letter-spacing="2" fill="${dim}">REVENUE  <tspan fill="${ink}" font-weight="700">${tr(RV)}</tspan></text>
+  <rect x="${pad}" y="480" width="${rev - 2}" height="56" fill="${seg}"/>
+  <rect x="${pad}" y="480" width="${rev - 2}" height="2" fill="${segTop}"/>
+  <rect x="${pad + rev}" y="480" width="${barW - rev}" height="56" fill="${amber}"/>
+  <text x="${pad + rev + 14}" y="516" font-family="${mono}" font-weight="700" font-size="22" letter-spacing="1" fill="#1b1400">DEFICIT</text>
 </svg>`;
 
 const png = new Resvg(svg, {
   fitTo: { mode: "width", value: W },
-  font: { loadSystemFonts: true, defaultFontFamily: "Helvetica" },
+  font: { loadSystemFonts: true, defaultFontFamily: "Helvetica Neue" },
 })
   .render()
   .asPng();

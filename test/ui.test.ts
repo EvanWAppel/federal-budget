@@ -53,4 +53,25 @@ describe("TypeScript page", () => {
     expect(files.length).toBeGreaterThan(0);
     for (const f of files) expect(readFileSync(join(dir, f), "utf8"), f).not.toMatch(/style=/);
   });
+
+  it("places the scale ticks from the model's scale (v2)", async () => {
+    const page = await bootTs();
+    const ticks = [...page.document.querySelectorAll<HTMLElement>(".scale span")];
+    expect(ticks.map((t) => t.style.left)).toEqual(
+      // Rounded the way jsdom's CSSOM stores percentages (4 decimals).
+      [0, 1, 2, 3, 4, 5, 6, 7].map((i) => `${+((i * 1000 * 100) / 7395.8).toFixed(4)}%`),
+    );
+    act(page, { kind: "preset", index: 3 });
+    expect(ticks[1]?.style.left).not.toBe("13.5212%");
+  });
+
+  it("marks the readout when the goal is met (v2)", async () => {
+    const page = await bootTs();
+    const big = page.document.getElementById("big") as HTMLElement;
+    expect(big.hasAttribute("data-met")).toBe(false);
+    act(page, { kind: "preset", index: 0 });
+    expect(big.hasAttribute("data-met")).toBe(true);
+    act(page, { kind: "undo" });
+    expect(big.hasAttribute("data-met")).toBe(false);
+  });
 });

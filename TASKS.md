@@ -52,3 +52,15 @@ group, and a fresh-context review before each merge to `main`.
 - [x] T-L02 Custom domain `federal-budget.evanappel.me` on the Worker (proxied, so Web Analytics automatic setup works)
 - [x] T-L03 curl smoke test of live domain: every `_headers` header on `/`, `/assets/*`, the 404 and the `/index.html` 307; grep live HTML for Cloudflare-injected `<script>` (Bot Fight Mode / JS Detections would be CSP-blocked, PR #8 review); record `*.workers.dev` status. Done 2026-12-24 on federal-budget.evanappel.me: 200, all headers on / and 404 and 307, valid cert, HTTP→HTTPS 301, assets 200, no Bot Fight script, Web Analytics beacon injected for browsers. workers.dev confirmed closed (404, error 1042) after PR #9
 - [x] T-L04 Update `project.toml`, README; refresh domain atlas
+
+## G8 · v2 redesign (linear; one branch `g8/redesign`, one PR)
+- [x] T-V00 Mockup on the design canvas; Evan approved the direction 2026-12-25
+- [~] T-V01 PRD v2 section, G8 tasks, D-012–D-014 drafted (Evan confirms)
+- [~] T-V02 Light theme tokens on the canvas (Evan reviews)
+- [x] T-V03 Tests first: boot golden compares text (minus `[data-deco]`), links and tooltips; retire CSS parity; add design checks (`light-dark()` tokens, reduced motion, coarse pointer, fonts self-hosted, no Manrope)
+- [x] T-V04 Fonts: Archivo (variable), IBM Plex Sans, IBM Plex Mono via @fontsource; remove Manrope
+- [x] T-V05 Markup: decorative eyebrow, scale and panel numbers (`data-deco`), goal switch wrapper; switches, faders and icons are pure CSS; `view()` gains `scale`, `met` and per-lever `widens`; all golden ids and hooks kept
+- [x] T-V06 Stylesheet rewritten to the mockup, both themes, phone width, coarse pointer, reduced motion
+- [x] T-V07 Regenerate `og.png` in the new look
+- [~] T-V08 Full Check (lint, typecheck, tests, build), fresh-context review, PR
+
