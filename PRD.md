@@ -32,6 +32,8 @@ project rebuilds it as a proper TypeScript codebase without changing what a read
 
 ## Non-goals (v1)
 
+*(v2 lifts the redesign non-goal; see the v2 section below and D-012.)*
+
 - New levers, new presets, new copy or a redesign. Fixes are limited to bugs the port uncovers,
   and each one is logged in `DECISIONS.md`.
 - Re-verifying the figures against primary sources. The figures are ported verbatim; Evan
@@ -120,3 +122,24 @@ spot-checks the figures against the primary sources. The agent does not re-resea
 
 - `project.toml`'s `deploy.host` enum (`railway | vercel | render | self | none`) has no
   Cloudflare value. Decide with `_system` before launch (see `BLOCKED.md`).
+
+## v2 — instrument-panel redesign (2026-12-25)
+
+**Goal:** a page that would impress a graphic designer. It gets a new visual design and layout, while every number, string, lever and behavior stays as it is. The approved mockup is a private design canvas: https://claude.ai/artifact/XzKgsHwwoSQXUYPoZHr7n8 (desktop, phone, spec sheet, light theme).
+
+**Look:** a console theme, drawn dark-first, with a light theme derived from it (D-013). Headings use narrowed Archivo in capitals, reading text uses IBM Plex Sans and every number uses IBM Plex Mono (D-014). Color has one meaning each: amber is money still missing (the deficit block, the readout while short, a lever that widens the gap, warnings), cyan is a lever doing work, and hatching means locked (net interest).
+
+**Components:**
+- Headline readout: a dark inset box with an amber lamp and glow, cyan once the goal is met.
+- Meter: 50 cells ending at an amber goal mark.
+- Sliders: faders with a cyan fill from where the lever starts.
+- On/off policies: switches.
+- Undo/Reset: console keys.
+- Goal: a segmented switch. Presets: chips with a lamp.
+- Bars: a $1T–$7T scale above, a hatched interest segment and an amber deficit block.
+- Panels: numbered 01–03.
+
+**Unchanged:** copy, figures, lever set, presets, persistence, undo, the copy-plan text, the tooltip behavior and the CSP. The only new text is decorative and marked `data-deco` (D-012).
+
+**Checks:** every scenario golden, plus the boot golden's text, links and tooltips (D-012). Targeted CSS checks replace the rule-for-rule parity test.
+

@@ -1,5 +1,5 @@
 // @vitest-environment node
-// Launch polish (G6): self-hosted font, social meta, favicon, strict headers.
+// Launch polish (G6): self-hosted fonts, social meta, favicon, strict headers.
 import { mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
@@ -31,15 +31,20 @@ describe("built page", () => {
     expect(css).not.toContain("fonts.gstatic");
   });
 
-  it("self-hosts Manrope in every weight the page uses", () => {
+  it("self-hosts Archivo, IBM Plex Sans and IBM Plex Mono, and nothing else (D-014)", () => {
     const faces = css.match(/@font-face\s*{[^}]*}/g) ?? [];
-    const manrope = faces.filter((f) => /font-family:\s*['"]?Manrope/.test(f));
-    for (const w of [400, 600, 700, 800])
-      expect(
-        manrope.some((f) => new RegExp(`font-weight:\\s*${w}`).test(f)),
-        `weight ${w}`,
-      ).toBe(true);
-    for (const f of manrope) expect(f).toMatch(/url\(\/assets\/[^)]+\.woff2\)/);
+    const of = (family: string) =>
+      faces.filter((f) => new RegExp(`font-family:\\s*['"]?${family}['"]?;`).test(f));
+    // Archivo is variable in weight and width, so the narrowed headings need no extra files.
+    expect(of("Archivo Variable").some((f) => /font-stretch:\s*62% 125%/.test(f))).toBe(true);
+    for (const family of ["IBM Plex Sans", "IBM Plex Mono"])
+      for (const w of [400, 500, 600, 700])
+        expect(
+          of(family).some((f) => new RegExp(`font-weight:\\s*${w}`).test(f)),
+          `${family} ${w}`,
+        ).toBe(true);
+    expect(css).not.toContain("Manrope");
+    for (const f of faces) expect(f).toMatch(/url\(\/assets\/[^)]+\.woff2\)/);
     // data: URIs would break font-src 'self'.
     expect(css).not.toContain("data:");
   });

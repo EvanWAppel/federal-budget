@@ -285,33 +285,73 @@ export async function copyText(page: Page): Promise<string> {
   return out;
 }
 
-/** Body markup with scripts removed, "tiny" stripped and style attributes normalized via CSSOM. */
-function normalizedBody(page: Page): string {
+/**
+ * The page's reading text with every whitespace run removed, so layout markup can change
+ * freely (D-012). Scripts, the tooltip host and [data-deco] decoration are left out.
+ */
+function readingText(page: Page): string {
   const body = page.document.body.cloneNode(true) as HTMLElement;
-  for (const s of body.querySelectorAll("script")) s.remove();
-  for (const el of body.querySelectorAll<HTMLElement>("[class]")) {
-    el.classList.remove("tiny");
-    if (!el.classList.length) el.removeAttribute("class");
-  }
-  for (const el of body.querySelectorAll<HTMLElement>("[style]"))
-    el.setAttribute("style", el.style.cssText);
-  return body.innerHTML;
+  for (const el of body.querySelectorAll("script, #tip, [data-deco]")) el.remove();
+  return (body.textContent ?? "").replace(/\s+/g, "");
+}
+
+export interface Hook {
+  key: string;
+  role: string | null;
+  tabindex: string | null;
+  label: string | null;
+  describedby: string | null;
+  term: boolean;
+}
+
+/** Attributes assistive tech and the app rely on, which the reading text can't show. */
+function hooks(page: Page): Hook[] {
+  const doc = page.document;
+  const hook = (key: string, el: Element): Hook => ({
+    key,
+    role: el.getAttribute("role"),
+    tabindex: el.getAttribute("tabindex"),
+    label: el.getAttribute("aria-label"),
+    describedby: el.getAttribute("aria-describedby"),
+    term: el.classList.contains("term"),
+  });
+  return [
+    ...[...doc.querySelectorAll("[data-t]")].map((el) =>
+      hook(
+        `${el.classList.contains("term") ? "term" : "segment"}:${(el as HTMLElement).dataset.t}`,
+        el,
+      ),
+    ),
+    ...[...doc.querySelectorAll(".lev input, .lev select")].map((el) =>
+      hook(`control:${el.id}`, el),
+    ),
+    ...[...doc.querySelectorAll("a[href]")].map((el) =>
+      hook(`link:${el.getAttribute("href")}`, el),
+    ),
+    ...[...doc.querySelectorAll("#fn [id]")].map((el) => hook(`target:${el.id}`, el)),
+  ];
 }
 
 export interface BootSnapshot {
-  body: string;
+  text: string;
+  links: { href: string; text: string }[];
+  hooks: Hook[];
   tooltips: { t: string; x: string; html: string }[];
 }
 
-/** The page as first rendered, plus the tooltip each [data-t] element opens. */
+/** The page as first rendered: its text, every link, and the tooltip each [data-t] opens. */
 export function bootSnapshot(page: Page): BootSnapshot {
-  const body = normalizedBody(page);
+  const text = readingText(page);
+  const links = [...page.document.querySelectorAll<HTMLAnchorElement>("a[href]")].map((a) => ({
+    href: a.getAttribute("href") ?? "",
+    text: (a.textContent ?? "").trim(),
+  }));
   const tooltips = [...page.document.querySelectorAll<HTMLElement>("[data-t]")].map((el) => ({
     t: el.dataset.t ?? "",
     x: el.dataset.x ?? "",
     html: tipFor(page, el),
   }));
-  return { body, tooltips };
+  return { text, links, hooks: hooks(page), tooltips };
 }
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
