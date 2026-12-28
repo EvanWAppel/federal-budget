@@ -169,6 +169,8 @@ export interface Segment {
 export interface LeverView {
   shown: string;
   effect: string;
+  /** The effect reads "Adds": this setting widens the gap. */
+  widens: boolean;
   /** Note text: the consequence, or the lever's fixed tag. */
   note: string;
   /** "Beyond the … CBO tested" warning, appended to the note when set. */
@@ -191,6 +193,10 @@ export interface View {
   revenueTotal: string;
   spendingBar: Segment[];
   revenueBar: Segment[];
+  /** Billions that span the full bar width: baseline outlays, or a larger total. */
+  scale: number;
+  /** The goal is reached: the headline is "Balanced", "Goal met" or a surplus. */
+  met: boolean;
   levers: Record<string, LeverView>;
   /** Pressed goal button: 0 (balanced) or GOAL_3PCT. */
   goal: number;
@@ -226,6 +232,7 @@ function leverView(l: Lever, v: Plan): LeverView {
     checked: check ? !!x : null,
     shown: l.fmt(x),
     effect: x === l.z ? "" : `${g < 0 ? "Adds " : l.spend ? "Saves " : "Raises "}$${f(g)}B`,
+    widens: x !== l.z && g < 0,
     note: x !== l.z && l.say ? l.say(x) : (l.tag ?? ""),
     warn:
       l.lim !== undefined && l.lim !== 0 && x - l.z > l.lim + 1e-9
@@ -297,6 +304,8 @@ export function view(s: State): View {
 
   return {
     headline,
+    met: left <= 0.5,
+    scale: max,
     meter: `${Math.max(0, Math.min(100, ((cut + rev) / need) * 100))}%`,
     split,
     spendingTotal: tr(S),

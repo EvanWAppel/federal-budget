@@ -2,7 +2,7 @@
 // so model output can be compared with what the legacy page rendered.
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
-import type { Snapshot } from "../oracle/harness";
+import { bootLegacy, type Snapshot } from "../oracle/harness";
 import { root } from "./paths";
 
 export type Golden = Snapshot & { copied: string };
@@ -11,9 +11,9 @@ export function golden(name: string): Golden {
   return JSON.parse(readFileSync(resolve(root, `test/golden/legacy/${name}.json`), "utf8"));
 }
 
+/** The legacy page as first rendered. The boot golden no longer keeps its markup (D-012). */
 export function bootBody(): Document {
-  const boot = JSON.parse(readFileSync(resolve(root, "test/golden/legacy/_boot.json"), "utf8"));
-  return new DOMParser().parseFromString(`<body>${boot.body}</body>`, "text/html");
+  return bootLegacy().document;
 }
 
 const probe = () => document.createElement("div");

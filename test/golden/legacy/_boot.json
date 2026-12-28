@@ -1,5 +1,2713 @@
 {
- "body": "\n<header>\n<h1>To balance the budget, find $1.99 trillion a year</h1>\n<p>In <span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"fy\" aria-describedby=\"tip\">fiscal 2026</span><sup><a href=\"#fn-1\" aria-label=\"Footnote 1\">1</a></sup> the federal government spent $7.40 trillion and collected $5.40 trillion, leaving a gap worth 6.2% of <span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"gdp\" aria-describedby=\"tip\">GDP</span><sup><a href=\"#fn-4\" aria-label=\"Footnote 4\">4</a></sup>. Move the levers to close the gap. Hover or tap any dotted term for a definition.</p>\n<div class=\"bars\">\n<div><div class=\"cap\"><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"out\" aria-describedby=\"tip\">Spending</span><b id=\"sT\">$7.40 trillion</b></div><div class=\"bar\" id=\"sB\"><div class=\"k\" data-t=\"ir\" data-x=\"$1,052 billion\" tabindex=\"0\" aria-label=\"Interest, $1,052 billion\" style=\"width: calc(14.2214% - 2px);\">Interest<br>1,052</div><div data-t=\"ss\" data-x=\"$1,667 billion\" tabindex=\"0\" aria-label=\"Social Security, $1,667 billion\" style=\"width: calc(22.5409% - 2px);\">Social Security<br>1,667</div><div data-t=\"mc\" data-x=\"$1,073 billion\" tabindex=\"0\" aria-label=\"Medicare, $1,073 billion\" style=\"width: calc(14.5026% - 2px);\">Medicare<br>1,073</div><div data-t=\"nd\" data-x=\"$965 billion\" tabindex=\"0\" aria-label=\"Defense, $965 billion\" style=\"width: calc(13.0505% - 2px);\">Defense<br>965</div><div data-t=\"md\" data-x=\"$723 billion\" tabindex=\"0\" aria-label=\"Medicaid, $723 billion\" style=\"width: calc(9.77569% - 2px);\">Medicaid<br>723</div><div data-t=\"is\" data-x=\"$694 billion\" tabindex=\"0\" aria-label=\"Income support, $694 billion\" style=\"width: calc(9.38628% - 2px);\">Income support<br>694</div><div data-t=\"va\" data-x=\"$416 billion\" tabindex=\"0\" aria-label=\"Veterans, $416 billion\" style=\"width: calc(5.62744% - 2px);\">Veterans<br>416</div><div data-t=\"he\" data-x=\"$303 billion\" tabindex=\"0\" aria-label=\"Other health, $303 billion\" style=\"width: calc(4.09146% - 2px);\">Other health<br>303</div><div data-t=\"all\" data-x=\"$503 billion\" tabindex=\"0\" aria-label=\"All other programs, $503 billion\" style=\"width: calc(6.80377% - 2px);\">All other programs<br>503</div></div></div>\n<div><div class=\"cap\"><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"rec\" aria-describedby=\"tip\">Revenue</span><b id=\"rT\">$5.40 trillion</b></div><div class=\"bar\" id=\"rB\"><div data-t=\"it\" data-x=\"$2,846 billion\" tabindex=\"0\" aria-label=\"Income tax, $2,846 billion\" style=\"width: calc(38.4745% - 2px);\">Income tax<br>2,846</div><div data-t=\"ptx\" data-x=\"$1,754 billion\" tabindex=\"0\" aria-label=\"Payroll taxes, $1,754 billion\" style=\"width: calc(23.7202% - 2px);\">Payroll taxes<br>1,754</div><div data-t=\"co\" data-x=\"$381 billion\" tabindex=\"0\" aria-label=\"Corporate tax, $381 billion\" style=\"width: calc(5.15698% - 2px);\">Corporate tax<br>381</div><div data-t=\"cu\" data-x=\"$173 billion\" tabindex=\"0\" aria-label=\"Tariffs, $173 billion\" style=\"width: calc(2.34187% - 2px);\">Tariffs<br>173</div><div data-t=\"oth\" data-x=\"$249 billion\" tabindex=\"0\" aria-label=\"Other, $249 billion\" style=\"width: calc(3.36542% - 2px);\">Other<br>249</div><div class=\"gap\" data-t=\"def\" data-x=\"$1,993 billion\" tabindex=\"0\" aria-label=\"Deficit, $1,993 billion\" style=\"width: calc(26.941% - 2px);\">Deficit<br>1,993</div></div></div>\n</div>\n</header>\n<div class=\"score\"><div class=\"in\"><output class=\"big\" id=\"big\">$1.99 trillion short</output><div class=\"meter\"><i id=\"m\" style=\"width: 0%;\"></i></div><div id=\"split\">Spending $0 · Revenue $0</div><div class=\"acts\"><button id=\"undo\" disabled=\"\">Undo</button><button id=\"reset\">Reset</button></div></div></div>\n<main>\n<div class=\"tools\">\n<div class=\"row\" id=\"goals\"><b>Goal</b><button data-g=\"0\" aria-pressed=\"true\">Balanced budget</button><button data-g=\"963\" aria-pressed=\"false\">Deficit of 3% of GDP</button></div>\n<div class=\"row\" id=\"pre\"><b>Try a plan</b><button data-p=\"0\" aria-pressed=\"false\">Cut every program 31%</button><button data-p=\"1\" aria-pressed=\"false\">Spare seniors, veterans, defense</button><button data-p=\"2\" aria-pressed=\"false\">Eliminate smaller programs</button><button data-p=\"3\" aria-pressed=\"false\">Taxes only</button><button data-p=\"4\" aria-pressed=\"false\">Every benefit reform</button><button data-p=\"5\" aria-pressed=\"false\">Half cuts, half taxes</button></div>\n<div class=\"row\"><button id=\"copy\">Copy my plan</button></div>\n</div>\n<div class=\"cols\">\n<div><h2>Social Security and Medicare</h2><p class=\"soft\">Policies CBO has scored.<sup><a href=\"#fn-11\" aria-label=\"Footnote 11\">11</a></sup> Savings are for the tenth year, 2036, scaled to 2026, because most phase in slowly.</p><div id=\"E\"><div class=\"grp\"><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"ss\" aria-describedby=\"tip\">Social Security</span><sup><a href=\"#fn-5\" aria-label=\"Footnote 5\">5</a> <a href=\"#fn-7\" aria-label=\"Footnote 7\">7</a> <a href=\"#fn-31\" aria-label=\"Footnote 31\">31</a></sup> <span class=\"now\">$1,667B</span></div><div class=\"lev pol\"><div class=\"t\"><span><input type=\"checkbox\" id=\"fra\" aria-label=\"Raise full retirement age to 70\"><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"fra\" aria-describedby=\"tip\">Raise full retirement age to 70</span><sup><a href=\"#fn-31\" aria-label=\"Footnote 31\">31</a></sup></span><span class=\"val\" id=\"fra-v\">Off</span><span class=\"eff\" id=\"fra-e\"></span></div><div class=\"say\" id=\"fra-d\"></div></div><div class=\"lev pol\"><div class=\"t\"><span><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"fm\" aria-describedby=\"tip\">Benefit formula for new retirees</span><sup><a href=\"#fn-32\" aria-label=\"Footnote 32\">32</a> <a href=\"#fn-33\" aria-label=\"Footnote 33\">33</a></sup></span><span class=\"val\" id=\"fm-v\"></span><span class=\"eff\" id=\"fm-e\"></span></div><select id=\"fm\" aria-label=\"Benefit formula for new retirees\"><option value=\"0\">Current law</option><option value=\"1\">Trim top 30% of earners, over 9 years</option><option value=\"2\">Trim top half of earners, over 9 years</option><option value=\"3\">Trim top half of earners, over 5 years</option><option value=\"4\">Flat benefit, 150% of poverty line</option><option value=\"5\">Flat benefit, 125% of poverty line</option></select><div class=\"say\" id=\"fm-d\"></div></div><div class=\"lev pol\"><div class=\"t\"><span><input type=\"checkbox\" id=\"col\" aria-label=\"Slower cost-of-living increases\"><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"col\" aria-describedby=\"tip\">Slower cost-of-living increases</span><sup><a href=\"#fn-34\" aria-label=\"Footnote 34\">34</a></sup></span><span class=\"val\" id=\"col-v\">Off</span><span class=\"eff\" id=\"col-e\"></span></div><div class=\"say\" id=\"col-d\"></div></div><div class=\"lev pol\"><div class=\"t\"><span><input type=\"checkbox\" id=\"di\" aria-label=\"Stricter disability work rule\"><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"di\" aria-describedby=\"tip\">Stricter disability work rule</span><sup><a href=\"#fn-35\" aria-label=\"Footnote 35\">35</a></sup></span><span class=\"val\" id=\"di-v\">Off</span><span class=\"eff\" id=\"di-e\"></span></div><div class=\"say\" id=\"di-d\"></div></div><div class=\"lev pol\"><div class=\"t\"><span><span>Change all benefits at once</span></span><span class=\"val\" id=\"ss-v\">0%</span><span class=\"eff\" id=\"ss-e\"></span></div><input type=\"range\" id=\"ss\" aria-label=\"Change all benefits at once\" min=\"-100\" max=\"50\" step=\"1\" style=\"--fill: linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%);\" aria-valuetext=\"0%, saves $0 billion\"><div class=\"say\" id=\"ss-d\"></div></div><div class=\"grp\"><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"mc\" aria-describedby=\"tip\">Medicare</span><sup><a href=\"#fn-3\" aria-label=\"Footnote 3\">3</a> <a href=\"#fn-8\" aria-label=\"Footnote 8\">8</a> <a href=\"#fn-9\" aria-label=\"Footnote 9\">9</a></sup> <span class=\"now\">$1,073B</span></div><div class=\"lev pol\"><div class=\"t\"><span><input type=\"checkbox\" id=\"ag\" aria-label=\"Raise Medicare age to 67\"><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"ag\" aria-describedby=\"tip\">Raise Medicare age to 67</span><sup><a href=\"#fn-41\" aria-label=\"Footnote 41\">41</a></sup></span><span class=\"val\" id=\"ag-v\">Off</span><span class=\"eff\" id=\"ag-e\"></span></div><div class=\"say\" id=\"ag-d\"></div></div><div class=\"lev pol\"><div class=\"t\"><span><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"pb\" aria-describedby=\"tip\">Part B premium share</span><sup><a href=\"#fn-36\" aria-label=\"Footnote 36\">36</a></sup> <span class=\"now\">now 25% of cost</span></span><span class=\"val\" id=\"pb-v\">25%</span><span class=\"eff\" id=\"pb-e\"></span></div><input type=\"range\" id=\"pb\" aria-label=\"Part B premium share\" min=\"25\" max=\"50\" step=\"1\" style=\"--fill: linear-gradient(90deg,var(--track) 0%,var(--ink) 0% 0%,var(--track) 0%);\" aria-valuetext=\"25%, saves $0 billion\"><div class=\"say\" id=\"pb-d\"></div></div><div class=\"lev pol\"><div class=\"t\"><span><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"ma\" aria-describedby=\"tip\">Cut Medicare Advantage rates</span><sup><a href=\"#fn-9\" aria-label=\"Footnote 9\">9</a> <a href=\"#fn-37\" aria-label=\"Footnote 37\">37</a></sup></span><span class=\"val\" id=\"ma-v\">0%</span><span class=\"eff\" id=\"ma-e\"></span></div><input type=\"range\" id=\"ma\" aria-label=\"Cut Medicare Advantage rates\" min=\"0\" max=\"30\" step=\"1\" style=\"--fill: linear-gradient(90deg,var(--track) 0%,var(--ink) 0% 0%,var(--track) 0%);\" aria-valuetext=\"0%, saves $0 billion\"><div class=\"say\" id=\"ma-d\"></div></div><div class=\"lev pol\"><div class=\"t\"><span><input type=\"checkbox\" id=\"op\" aria-label=\"Equal pay for outpatient care\"><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"op\" aria-describedby=\"tip\">Equal pay for outpatient care</span><sup><a href=\"#fn-38\" aria-label=\"Footnote 38\">38</a></sup></span><span class=\"val\" id=\"op-v\">Off</span><span class=\"eff\" id=\"op-e\"></span></div><div class=\"say\" id=\"op-d\"></div></div><div class=\"lev pol\"><div class=\"t\"><span><input type=\"checkbox\" id=\"gm\" aria-label=\"Cap teaching hospital payments\"><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"gm\" aria-describedby=\"tip\">Cap teaching hospital payments</span><sup><a href=\"#fn-39\" aria-label=\"Footnote 39\">39</a></sup></span><span class=\"val\" id=\"gm-v\">Off</span><span class=\"eff\" id=\"gm-e\"></span></div><div class=\"say\" id=\"gm-d\"></div></div><div class=\"lev pol\"><div class=\"t\"><span><input type=\"checkbox\" id=\"bd\" aria-label=\"Stop covering bad debt\"><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"bd\" aria-describedby=\"tip\">Stop covering bad debt</span><sup><a href=\"#fn-40\" aria-label=\"Footnote 40\">40</a></sup></span><span class=\"val\" id=\"bd-v\">Off</span><span class=\"eff\" id=\"bd-e\"></span></div><div class=\"say\" id=\"bd-d\"></div></div><div class=\"lev pol\"><div class=\"t\"><span><span>Change all Medicare spending at once</span></span><span class=\"val\" id=\"mc-v\">0%</span><span class=\"eff\" id=\"mc-e\"></span></div><input type=\"range\" id=\"mc\" aria-label=\"Change all Medicare spending at once\" min=\"-100\" max=\"50\" step=\"1\" style=\"--fill: linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%);\" aria-valuetext=\"0%, saves $0 billion\"><div class=\"say\" id=\"mc-d\"></div></div></div>\n<p class=\"locked\"><b>$1,052 billion in net interest is locked.</b> It is owed on debt already issued, so no budget vote can cut it directly. It alone is more than half the deficit.</p><div id=\"I\"><div class=\"lev\"><div class=\"t\"><span><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"ir\" aria-describedby=\"tip\">Interest rate on the debt</span><sup><a href=\"#fn-27\" aria-label=\"Footnote 27\">27</a> <a href=\"#fn-28\" aria-label=\"Footnote 28\">28</a></sup></span><span class=\"val\" id=\"ir-v\">3.4%</span><span class=\"eff\" id=\"ir-e\"></span></div><input type=\"range\" id=\"ir\" aria-label=\"Interest rate on the debt\" min=\"2\" max=\"7\" step=\"0.1\" style=\"--fill: linear-gradient(90deg,var(--track) 27.999999999999996%,var(--ink) 27.999999999999996% 27.999999999999996%,var(--track) 27.999999999999996%);\" aria-valuetext=\"3.4%, saves $0 billion\"><div class=\"say\" id=\"ir-d\">Not a policy choice, but it matters. Now about 3.4%.</div></div></div></div>\n<div><h2>Other programs</h2><p class=\"soft\">Change each program's 2026 <span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"out\" aria-describedby=\"tip\">outlays</span><sup><a href=\"#fn-1\" aria-label=\"Footnote 1\">1</a></sup> by a percentage.</p><div id=\"S\"><div class=\"lev\"><div class=\"t\"><span><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"nd\" aria-describedby=\"tip\">Defense</span><sup><a href=\"#fn-5\" aria-label=\"Footnote 5\">5</a></sup> <span class=\"now\">$965B</span></span><span class=\"val\" id=\"nd-v\">0%</span><span class=\"eff\" id=\"nd-e\"></span></div><input type=\"range\" id=\"nd\" aria-label=\"Defense\" min=\"-100\" max=\"50\" step=\"1\" style=\"--fill: linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%);\" aria-valuetext=\"0%, saves $0 billion\"><div class=\"say\" id=\"nd-d\"></div></div><div class=\"lev\"><div class=\"t\"><span><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"md\" aria-describedby=\"tip\">Medicaid</span><sup><a href=\"#fn-8\" aria-label=\"Footnote 8\">8</a> <a href=\"#fn-10\" aria-label=\"Footnote 10\">10</a></sup> <span class=\"now\">$723B</span></span><span class=\"val\" id=\"md-v\">0%</span><span class=\"eff\" id=\"md-e\"></span></div><input type=\"range\" id=\"md\" aria-label=\"Medicaid\" min=\"-100\" max=\"50\" step=\"1\" style=\"--fill: linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%);\" aria-valuetext=\"0%, saves $0 billion\"><div class=\"say\" id=\"md-d\"></div></div><div class=\"lev\"><div class=\"t\"><span><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"is\" aria-describedby=\"tip\">Income support</span><sup><a href=\"#fn-5\" aria-label=\"Footnote 5\">5</a> <a href=\"#fn-6\" aria-label=\"Footnote 6\">6</a></sup> <span class=\"now\">$694B</span></span><span class=\"val\" id=\"is-v\">0%</span><span class=\"eff\" id=\"is-e\"></span></div><input type=\"range\" id=\"is\" aria-label=\"Income support\" min=\"-100\" max=\"50\" step=\"1\" style=\"--fill: linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%);\" aria-valuetext=\"0%, saves $0 billion\"><div class=\"say\" id=\"is-d\"></div></div><div class=\"lev\"><div class=\"t\"><span><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"va\" aria-describedby=\"tip\">Veterans</span><sup><a href=\"#fn-5\" aria-label=\"Footnote 5\">5</a></sup> <span class=\"now\">$416B</span></span><span class=\"val\" id=\"va-v\">0%</span><span class=\"eff\" id=\"va-e\"></span></div><input type=\"range\" id=\"va\" aria-label=\"Veterans\" min=\"-100\" max=\"50\" step=\"1\" style=\"--fill: linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%);\" aria-valuetext=\"0%, saves $0 billion\"><div class=\"say\" id=\"va-d\"></div></div><div class=\"lev\"><div class=\"t\"><span><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"he\" aria-describedby=\"tip\">Other health</span><sup><a href=\"#fn-1\" aria-label=\"Footnote 1\">1</a> <a href=\"#fn-5\" aria-label=\"Footnote 5\">5</a></sup> <span class=\"now\">$303B</span></span><span class=\"val\" id=\"he-v\">0%</span><span class=\"eff\" id=\"he-e\"></span></div><input type=\"range\" id=\"he\" aria-label=\"Other health\" min=\"-100\" max=\"50\" step=\"1\" style=\"--fill: linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%);\" aria-valuetext=\"0%, saves $0 billion\"><div class=\"say\" id=\"he-d\"></div></div><div class=\"lev\"><div class=\"t\"><span><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"tr\" aria-describedby=\"tip\">Transportation</span><sup><a href=\"#fn-5\" aria-label=\"Footnote 5\">5</a></sup> <span class=\"now\">$143B</span></span><span class=\"val\" id=\"tr-v\">0%</span><span class=\"eff\" id=\"tr-e\"></span></div><input type=\"range\" id=\"tr\" aria-label=\"Transportation\" min=\"-100\" max=\"50\" step=\"1\" style=\"--fill: linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%);\" aria-valuetext=\"0%, saves $0 billion\"><div class=\"say\" id=\"tr-d\"></div></div><div class=\"lev\"><div class=\"t\"><span><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"ju\" aria-describedby=\"tip\">Justice and border</span><sup><a href=\"#fn-5\" aria-label=\"Footnote 5\">5</a> <a href=\"#fn-6\" aria-label=\"Footnote 6\">6</a></sup> <span class=\"now\">$110B</span></span><span class=\"val\" id=\"ju-v\">0%</span><span class=\"eff\" id=\"ju-e\"></span></div><input type=\"range\" id=\"ju\" aria-label=\"Justice and border\" min=\"-100\" max=\"50\" step=\"1\" style=\"--fill: linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%);\" aria-valuetext=\"0%, saves $0 billion\"><div class=\"say\" id=\"ju-d\"></div></div><div class=\"lev\"><div class=\"t\"><span><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"ed\" aria-describedby=\"tip\">Education and training</span><sup><a href=\"#fn-5\" aria-label=\"Footnote 5\">5</a> <a href=\"#fn-6\" aria-label=\"Footnote 6\">6</a></sup> <span class=\"now\">$108B</span></span><span class=\"val\" id=\"ed-v\">0%</span><span class=\"eff\" id=\"ed-e\"></span></div><input type=\"range\" id=\"ed\" aria-label=\"Education and training\" min=\"-100\" max=\"50\" step=\"1\" style=\"--fill: linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%);\" aria-valuetext=\"0%, saves $0 billion\"><div class=\"say\" id=\"ed-d\"></div></div><div class=\"lev\"><div class=\"t\"><span><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"fa\" aria-describedby=\"tip\">Foreign affairs</span><sup><a href=\"#fn-5\" aria-label=\"Footnote 5\">5</a> <a href=\"#fn-6\" aria-label=\"Footnote 6\">6</a></sup> <span class=\"now\">$48B</span></span><span class=\"val\" id=\"fa-v\">0%</span><span class=\"eff\" id=\"fa-e\"></span></div><input type=\"range\" id=\"fa\" aria-label=\"Foreign affairs\" min=\"-100\" max=\"50\" step=\"1\" style=\"--fill: linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%);\" aria-valuetext=\"0%, saves $0 billion\"><div class=\"say\" id=\"fa-d\"></div></div><div class=\"lev\"><div class=\"t\"><span><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"sc\" aria-describedby=\"tip\">Science and space</span><sup><a href=\"#fn-5\" aria-label=\"Footnote 5\">5</a></sup> <span class=\"now\">$40B</span></span><span class=\"val\" id=\"sc-v\">0%</span><span class=\"eff\" id=\"sc-e\"></span></div><input type=\"range\" id=\"sc\" aria-label=\"Science and space\" min=\"-100\" max=\"50\" step=\"1\" style=\"--fill: linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%);\" aria-valuetext=\"0%, saves $0 billion\"><div class=\"say\" id=\"sc-d\"></div></div><div class=\"lev\"><div class=\"t\"><span><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"ot\" aria-describedby=\"tip\">Everything else</span><sup><a href=\"#fn-5\" aria-label=\"Footnote 5\">5</a> <a href=\"#fn-6\" aria-label=\"Footnote 6\">6</a></sup> <span class=\"now\">$210B</span></span><span class=\"val\" id=\"ot-v\">0%</span><span class=\"eff\" id=\"ot-e\"></span></div><input type=\"range\" id=\"ot\" aria-label=\"Everything else\" min=\"-100\" max=\"50\" step=\"1\" style=\"--fill: linear-gradient(90deg,var(--track) 66.66666666666666%,var(--ink) 66.66666666666666% 66.66666666666666%,var(--track) 66.66666666666666%);\" aria-valuetext=\"0%, saves $0 billion\"><div class=\"say\" id=\"ot-d\"></div></div></div></div>\n<div><h2>Tax rates</h2><p class=\"soft\">Set the rate. Yields are official estimates scaled to 2026.</p><div id=\"R\"><div class=\"lev\"><div class=\"t\"><span><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"b1\" aria-describedby=\"tip\">Income tax, bottom three brackets</span><sup><a href=\"#fn-12\" aria-label=\"Footnote 12\">12</a> <a href=\"#fn-14\" aria-label=\"Footnote 14\">14</a></sup></span><span class=\"val\" id=\"b1-v\">10, 12, 22%</span><span class=\"eff\" id=\"b1-e\"></span></div><input type=\"range\" id=\"b1\" aria-label=\"Income tax, bottom three brackets\" min=\"-3\" max=\"20\" step=\"0.5\" style=\"--fill: linear-gradient(90deg,var(--track) 13.043478260869565%,var(--ink) 13.043478260869565% 13.043478260869565%,var(--track) 13.043478260869565%);\" aria-valuetext=\"10, 12, 22%, saves $0 billion\"><div class=\"say\" id=\"b1-d\"></div></div><div class=\"lev\"><div class=\"t\"><span><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"b2\" aria-describedby=\"tip\">Income tax, middle two</span><sup><a href=\"#fn-12\" aria-label=\"Footnote 12\">12</a> <a href=\"#fn-14\" aria-label=\"Footnote 14\">14</a></sup></span><span class=\"val\" id=\"b2-v\">24, 32%</span><span class=\"eff\" id=\"b2-e\"></span></div><input type=\"range\" id=\"b2\" aria-label=\"Income tax, middle two\" min=\"-3\" max=\"30\" step=\"0.5\" style=\"--fill: linear-gradient(90deg,var(--track) 9.090909090909092%,var(--ink) 9.090909090909092% 9.090909090909092%,var(--track) 9.090909090909092%);\" aria-valuetext=\"24, 32%, saves $0 billion\"><div class=\"say\" id=\"b2-d\"></div></div><div class=\"lev\"><div class=\"t\"><span><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"b3\" aria-describedby=\"tip\">Income tax, top two</span><sup><a href=\"#fn-12\" aria-label=\"Footnote 12\">12</a> <a href=\"#fn-14\" aria-label=\"Footnote 14\">14</a></sup></span><span class=\"val\" id=\"b3-v\">35, 37%</span><span class=\"eff\" id=\"b3-e\"></span></div><input type=\"range\" id=\"b3\" aria-label=\"Income tax, top two\" min=\"-3\" max=\"40\" step=\"0.5\" style=\"--fill: linear-gradient(90deg,var(--track) 6.976744186046512%,var(--ink) 6.976744186046512% 6.976744186046512%,var(--track) 6.976744186046512%);\" aria-valuetext=\"35, 37%, saves $0 billion\"><div class=\"say\" id=\"b3-d\"></div></div><div class=\"lev\"><div class=\"t\"><span><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"cg\" aria-describedby=\"tip\">Capital gains</span><sup><a href=\"#fn-42\" aria-label=\"Footnote 42\">42</a></sup></span><span class=\"val\" id=\"cg-v\">0, 15, 20%</span><span class=\"eff\" id=\"cg-e\"></span></div><input type=\"range\" id=\"cg\" aria-label=\"Capital gains\" min=\"0\" max=\"20\" step=\"0.5\" style=\"--fill: linear-gradient(90deg,var(--track) 0%,var(--ink) 0% 0%,var(--track) 0%);\" aria-valuetext=\"0, 15, 20%, saves $0 billion\"><div class=\"say\" id=\"cg-d\"></div></div><div class=\"lev\"><div class=\"t\"><span><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"co\" aria-describedby=\"tip\">Corporate income tax</span><sup><a href=\"#fn-18\" aria-label=\"Footnote 18\">18</a> <a href=\"#fn-19\" aria-label=\"Footnote 19\">19</a></sup> <span class=\"now\">now 21%</span></span><span class=\"val\" id=\"co-v\">21%</span><span class=\"eff\" id=\"co-e\"></span></div><input type=\"range\" id=\"co\" aria-label=\"Corporate income tax\" min=\"15\" max=\"40\" step=\"1\" style=\"--fill: linear-gradient(90deg,var(--track) 24%,var(--ink) 24% 24%,var(--track) 24%);\" aria-valuetext=\"21%, saves $0 billion\"><div class=\"say\" id=\"co-d\"></div></div><div class=\"lev\"><div class=\"t\"><span><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"sr\" aria-describedby=\"tip\">Social Security payroll tax</span><sup><a href=\"#fn-15\" aria-label=\"Footnote 15\">15</a> <a href=\"#fn-16\" aria-label=\"Footnote 16\">16</a> <a href=\"#fn-43\" aria-label=\"Footnote 43\">43</a></sup> <span class=\"now\">now 12.4%</span></span><span class=\"val\" id=\"sr-v\">12.4%</span><span class=\"eff\" id=\"sr-e\"></span></div><input type=\"range\" id=\"sr\" aria-label=\"Social Security payroll tax\" min=\"6.4\" max=\"24.4\" step=\"0.2\" style=\"--fill: linear-gradient(90deg,var(--track) 33.33333333333333%,var(--ink) 33.33333333333333% 33.33333333333333%,var(--track) 33.33333333333333%);\" aria-valuetext=\"12.4%, saves $0 billion\"><div class=\"say\" id=\"sr-d\"></div></div><div class=\"lev\"><div class=\"t\"><span><input type=\"checkbox\" id=\"cap\" aria-label=\"Remove Social Security wage cap\"><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"cap\" aria-describedby=\"tip\">Remove Social Security wage cap</span><sup><a href=\"#fn-16\" aria-label=\"Footnote 16\">16</a> <a href=\"#fn-17\" aria-label=\"Footnote 17\">17</a></sup></span><span class=\"val\" id=\"cap-v\">Off</span><span class=\"eff\" id=\"cap-e\"></span></div><div class=\"say\" id=\"cap-d\"></div></div><div class=\"lev\"><div class=\"t\"><span><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"hi\" aria-describedby=\"tip\">Medicare payroll tax</span><sup><a href=\"#fn-15\" aria-label=\"Footnote 15\">15</a> <a href=\"#fn-16\" aria-label=\"Footnote 16\">16</a> <a href=\"#fn-44\" aria-label=\"Footnote 44\">44</a></sup> <span class=\"now\">now 2.9%</span></span><span class=\"val\" id=\"hi-v\">2.9%</span><span class=\"eff\" id=\"hi-e\"></span></div><input type=\"range\" id=\"hi\" aria-label=\"Medicare payroll tax\" min=\"0.9\" max=\"14.9\" step=\"0.2\" style=\"--fill: linear-gradient(90deg,var(--track) 14.285714285714285%,var(--ink) 14.285714285714285% 14.285714285714285%,var(--track) 14.285714285714285%);\" aria-valuetext=\"2.9%, saves $0 billion\"><div class=\"say\" id=\"hi-d\"></div></div><div class=\"lev\"><div class=\"t\"><span><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"vt\" aria-describedby=\"tip\">Value-added tax</span><sup><a href=\"#fn-20\" aria-label=\"Footnote 20\">20</a> <a href=\"#fn-21\" aria-label=\"Footnote 21\">21</a> <a href=\"#fn-22\" aria-label=\"Footnote 22\">22</a></sup> <span class=\"now\">none today</span></span><span class=\"val\" id=\"vt-v\">0%</span><span class=\"eff\" id=\"vt-e\"></span></div><input type=\"range\" id=\"vt\" aria-label=\"Value-added tax\" min=\"0\" max=\"25\" step=\"1\" style=\"--fill: linear-gradient(90deg,var(--track) 0%,var(--ink) 0% 0%,var(--track) 0%);\" aria-valuetext=\"0%, saves $0 billion\"><div class=\"say\" id=\"vt-d\"></div></div><div class=\"lev\"><div class=\"t\"><span><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"cu\" aria-describedby=\"tip\">Average tariff</span><sup><a href=\"#fn-13\" aria-label=\"Footnote 13\">13</a> <a href=\"#fn-25\" aria-label=\"Footnote 25\">25</a> <a href=\"#fn-26\" aria-label=\"Footnote 26\">26</a> <a href=\"#fn-46\" aria-label=\"Footnote 46\">46</a></sup> <span class=\"now\">now about 10%</span></span><span class=\"val\" id=\"cu-v\">10%</span><span class=\"eff\" id=\"cu-e\"></span></div><input type=\"range\" id=\"cu\" aria-label=\"Average tariff\" min=\"2\" max=\"40\" step=\"0.5\" style=\"--fill: linear-gradient(90deg,var(--track) 21.052631578947366%,var(--ink) 21.052631578947366% 21.052631578947366%,var(--track) 21.052631578947366%);\" aria-valuetext=\"10%, saves $0 billion\"><div class=\"say\" id=\"cu-d\"></div></div><div class=\"lev\"><div class=\"t\"><span><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"gs\" aria-describedby=\"tip\">Gas tax</span><sup><a href=\"#fn-45\" aria-label=\"Footnote 45\">45</a></sup> <span class=\"now\">now 18.4¢ a gallon</span></span><span class=\"val\" id=\"gs-v\">18.4¢</span><span class=\"eff\" id=\"gs-e\"></span></div><input type=\"range\" id=\"gs\" aria-label=\"Gas tax\" min=\"0.4\" max=\"98.4\" step=\"1\" style=\"--fill: linear-gradient(90deg,var(--track) 18.367346938775512%,var(--ink) 18.367346938775512% 18.367346938775512%,var(--track) 18.367346938775512%);\" aria-valuetext=\"18.4¢, saves $0 billion\"><div class=\"say\" id=\"gs-d\"></div></div><div class=\"lev\"><div class=\"t\"><span><span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"cb\" aria-describedby=\"tip\">Carbon tax</span><sup><a href=\"#fn-23\" aria-label=\"Footnote 23\">23</a> <a href=\"#fn-24\" aria-label=\"Footnote 24\">24</a></sup> <span class=\"now\">none today</span></span><span class=\"val\" id=\"cb-v\">$0 a ton</span><span class=\"eff\" id=\"cb-e\"></span></div><input type=\"range\" id=\"cb\" aria-label=\"Carbon tax\" min=\"0\" max=\"100\" step=\"5\" style=\"--fill: linear-gradient(90deg,var(--track) 0%,var(--ink) 0% 0%,var(--track) 0%);\" aria-valuetext=\"$0 a ton, saves $0 billion\"><div class=\"say\" id=\"cb-d\"></div></div></div></div>\n<div class=\"ref\">\n<div><h2>No single program is big enough</h2><p class=\"soft\">Share of the <span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"def\" aria-describedby=\"tip\">deficit</span><sup><a href=\"#fn-2\" aria-label=\"Footnote 2\">2</a> <a href=\"#fn-3\" aria-label=\"Footnote 3\">3</a></sup> closed by eliminating a program completely. The yellow line is a balanced budget.</p><div id=\"Z\"><div class=\"hb\"><span>Social Security</span><span class=\"track\"><i style=\"width: 83.6688%;\"></i></span><span>84%</span></div><div class=\"hb\"><span>Medicare</span><span class=\"track\"><i style=\"width: 53.8319%;\"></i></span><span>54%</span></div><div class=\"hb\"><span>Defense</span><span class=\"track\"><i style=\"width: 48.4417%;\"></i></span><span>48%</span></div><div class=\"hb\"><span>Medicaid</span><span class=\"track\"><i style=\"width: 36.2861%;\"></i></span><span>36%</span></div><div class=\"hb\"><span>Income support</span><span class=\"track\"><i style=\"width: 34.8407%;\"></i></span><span>35%</span></div><div class=\"hb\"><span>Veterans</span><span class=\"track\"><i style=\"width: 20.8883%;\"></i></span><span>21%</span></div><div class=\"hb\"><span>Other health</span><span class=\"track\"><i style=\"width: 15.187%;\"></i></span><span>15%</span></div><div class=\"hb\"><span>Everything else</span><span class=\"track\"><i style=\"width: 10.5345%;\"></i></span><span>11%</span></div><div class=\"hb\"><span>Transportation</span><span class=\"track\"><i style=\"width: 7.17189%;\"></i></span><span>7%</span></div><div class=\"hb\"><span>Justice and border</span><span class=\"track\"><i style=\"width: 5.51568%;\"></i></span><span>6%</span></div><div class=\"hb\"><span>Education and training</span><span class=\"track\"><i style=\"width: 5.40025%;\"></i></span><span>5%</span></div><div class=\"hb\"><span>Foreign affairs</span><span class=\"track\"><i style=\"width: 2.40903%;\"></i></span><span>2%</span></div><div class=\"hb\"><span>Science and space</span><span class=\"track\"><i style=\"width: 2.00251%;\"></i></span><span>2%</span></div></div></div>\n<div><h2>Benefit reforms start small</h2><p class=\"soft\">Share of the deficit each policy closes at its CBO-tested setting, on the same scale.</p><div id=\"Y\"><div class=\"hb\"><span>Flat benefit (125%)</span><span class=\"track\"><i style=\"width: 6.61528%;\"></i></span><span>6.6%</span></div><div class=\"hb\"><span>Part B premium 35%</span><span class=\"track\"><i style=\"width: 3.46188%;\"></i></span><span>3.5%</span></div><div class=\"hb\"><span>Advantage rates −10%</span><span class=\"track\"><i style=\"width: 3.05057%;\"></i></span><span>3.1%</span></div><div class=\"hb\"><span>Slower cost-of-living</span><span class=\"track\"><i style=\"width: 2.21766%;\"></i></span><span>2.2%</span></div><div class=\"hb\"><span>Retirement age 70</span><span class=\"track\"><i style=\"width: 1.7138%;\"></i></span><span>1.7%</span></div><div class=\"hb\"><span>Outpatient prices</span><span class=\"track\"><i style=\"width: 1.02828%;\"></i></span><span>1.0%</span></div><div class=\"hb\"><span>Teaching hospitals</span><span class=\"track\"><i style=\"width: 0.891178%;\"></i></span><span>0.9%</span></div><div class=\"hb\"><span>Disability work rule</span><span class=\"track\"><i style=\"width: 0.421596%;\"></i></span><span>0.4%</span></div><div class=\"hb\"><span>Medicare age 67</span><span class=\"track\"><i style=\"width: 0.381433%;\"></i></span><span>0.4%</span></div><div class=\"hb\"><span>Bad debt</span><span class=\"track\"><i style=\"width: 0.233077%;\"></i></span><span>0.2%</span></div><div class=\"hb\"><span><b>All ten together</b></span><span class=\"track\"><i style=\"width: 20.0148%;\"></i></span><span>20%</span></div></div></div>\n<div><h2>No single tax gets there easily</h2><p class=\"soft\">The rate each tax would need alone, if every step raised as much as the first. People and companies respond, so true figures would be higher.</p><dl id=\"A\"><div><dt>Income tax, every bracket</dt><dd>27% to 54%</dd></div><div><dt>Value-added tax</dt><dd>25%</dd></div><div><dt>Social Security payroll tax</dt><dd>34%</dd></div><div><dt>Medicare payroll tax</dt><dd>21%</dd></div><div><dt>Average tariff</dt><dd>107%</dd></div><div><dt>Gas tax</dt><dd>About $14 a gallon</dd></div><div><dt>Carbon tax</dt><dd>About $640 a ton</dd></div><div><dt>Income tax, top two brackets</dt><dd>Impossible (over 100%)</dd></div><div><dt>Corporate income tax</dt><dd>Impossible (over 100%)</dd></div><div><dt>Capital gains</dt><dd>Impossible (over 100%)</dd></div><div><dt>Remove Social Security wage cap</dt><dd>Closes 8% at most</dd></div></dl></div>\n</div></div>\n</main>\n<footer><h2>How the numbers work</h2>\n<div class=\"notes\">\n<p><b>Starting point.</b> Actual fiscal 2026 totals by function, October 2025 to September 2026.<sup><a href=\"#fn-1\" aria-label=\"Footnote 1\">1</a></sup> Customs duties were lowered by refunds of tariffs the Supreme Court struck down, about $126 billion.<sup><a href=\"#fn-3\" aria-label=\"Footnote 3\">3</a></sup></p>\n<p><b>Social Security and Medicare policies use CBO scores.</b> Most apply only to new retirees, so savings start near zero and keep growing for decades. The page takes the tenth-year figure, 2036, and scales it by GDP<sup><a href=\"#fn-29\" aria-label=\"Footnote 29\">29</a></sup> (2026 ÷ 2036 = 0.683). The Medicare age estimate dates from 2018 and covers its sixth year. Policies that overlap are simply added, which overstates the total.</p>\n<p><b>Other spending levers are arithmetic.</b> A 10% cut saves 10% of outlays. Real cuts need changes in law and usually phase in over years.</p>\n<p><b>Tax levers use published estimates.</b> They come from CBO's December 2026 options report,<sup><a href=\"#fn-11\" aria-label=\"Footnote 11\">11</a></sup> with tax figures largely from the Joint Committee on Taxation. Most take the 2029 yield, when the change is fully running, and scales it by projected GDP<sup><a href=\"#fn-29\" aria-label=\"Footnote 29\">29</a></sup> (2026 ÷ 2029 = 0.886). Moving further than CBO tested extends a straight line, and the lever says so. CBO scores income tax rates in groups of brackets, so the sliders move those groups. Payroll rate yields come from its December 2020 estimates for 2026,<sup><a href=\"#fn-43\" aria-label=\"Footnote 43\">43</a> <a href=\"#fn-44\" aria-label=\"Footnote 44\">44</a></sup> scaled by GDP as projected then<sup><a href=\"#fn-30\" aria-label=\"Footnote 30\">30</a></sup> and now. The tariff lever starts from CBO's 10% average rate, while 2026 collections were held down by refunds.</p>\n<p><b>What is left out.</b> The effect of your plan on growth, jobs and interest rates, overlap between levers, and the interest saved by borrowing less. Changes near $2 trillion, about 6% of GDP, would move the economy a great deal. Treat results as a sense of scale, not a forecast. The 3% goal uses 2026 GDP of about $32.1 trillion.</p>\n<p><b>One year only.</b> CBO projects larger deficits later, reaching $3.1 trillion in 2036 in its February 2026 outlook.<sup><a href=\"#fn-29\" aria-label=\"Footnote 29\">29</a></sup> A plan that balances 2026 would not stay balanced on its own.</p>\n<p><b>Small print.</b> The \"all other programs\" bar is net of $155 billion in <span role=\"button\" tabindex=\"0\" class=\"term\" data-t=\"off\" aria-describedby=\"tip\">offsetting receipts</span><sup><a href=\"#fn-1\" aria-label=\"Footnote 1\">1</a> <a href=\"#fn-2\" aria-label=\"Footnote 2\">2</a> <a href=\"#fn-6\" aria-label=\"Footnote 6\">6</a></sup>, which have no lever. Interest-rate changes apply to the $32.4 trillion of debt held by the public<sup><a href=\"#fn-28\" aria-label=\"Footnote 28\">28</a></sup> as if all of it repriced at once.</p>\n</div>\n<h2>Footnotes</h2><ol id=\"fn\"><li id=\"fn-1\">U.S. Treasury, <a href=\"https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf\">Monthly Treasury Statement, September 2026</a></li><li id=\"fn-2\">Government Accountability Office, <a href=\"https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-05-734SP/html/GAOREPORTS-GAO-05-734SP.htm\">A Glossary of Terms Used in the Federal Budget Process</a></li><li id=\"fn-3\">Congressional Budget Office, <a href=\"https://www.cbo.gov/publication/61986\">Monthly Budget Review: Summary for Fiscal Year 2026</a></li><li id=\"fn-4\">Bureau of Economic Analysis, <a href=\"https://bea.gov/help/glossary/gross-domestic-product-gdp\">Glossary: Gross domestic product</a></li><li id=\"fn-5\">House Budget Committee Democrats, <a href=\"https://democrats-budget.house.gov/budgets/budget-functions\">Budget Functions</a></li><li id=\"fn-6\">Congressional Research Service, <a href=\"https://www.everycrsreport.com/reports/98-280.html\">Functional Categories of the Federal Budget</a></li><li id=\"fn-7\">Social Security Administration, <a href=\"https://www.ssa.gov/policy/docs/quickfacts/stat_snapshot/\">Monthly Statistical Snapshot, November 2026</a></li><li id=\"fn-8\">Department of Health and Human Services, <a href=\"https://www.hhs.gov/answers/medicare-and-medicaid/what-is-the-difference-between-medicare-medicaid\">What is the difference between Medicare and Medicaid?</a></li><li id=\"fn-9\">KFF, <a href=\"https://www.kff.org/medicare/medicare-advantage-in-2026-enrollment-update-and-key-trends/\">Medicare Advantage in 2026: Enrollment Update and Key Trends</a></li><li id=\"fn-10\">Medicaid.gov, <a href=\"https://www.medicaid.gov/resources-for-states/downloads/eligib-oper-and-enrol-snap-aug2026.pdf\">Medicaid and CHIP Enrollment Snapshot, August 2026</a></li><li id=\"fn-11\">Congressional Budget Office, <a href=\"https://www.cbo.gov/publication/62259\">Options for Reducing the Deficit: 2027 to 2036</a></li><li id=\"fn-12\">Internal Revenue Service, <a href=\"https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill\">Tax inflation adjustments for tax year 2026</a></li><li id=\"fn-13\">Congressional Budget Office, <a href=\"https://www.cbo.gov/publication/62704\">Updated Budgetary Projections of Tariffs as of July 31, 2026</a></li><li id=\"fn-14\">Congressional Budget Office, <a href=\"https://www.cbo.gov/budget-options/62984\">Option: Increase Individual Income Tax Rates on Ordinary Income</a></li><li id=\"fn-15\">Tax Policy Center, <a href=\"https://www.taxpolicycenter.org/briefing-book/what-are-major-federal-payroll-taxes-and-how-much-money-do-they-raise\">What are the major federal payroll taxes, and how much money do they raise?</a></li><li id=\"fn-16\">Social Security Administration, <a href=\"https://www.ssa.gov/OACT/COLA/cbb.html\">Contribution and Benefit Base</a></li><li id=\"fn-17\">Congressional Budget Office, <a href=\"https://www.cbo.gov/budget-options/62996\">Option: Subject All Earnings to the Social Security Payroll Tax</a></li><li id=\"fn-18\">Tax Policy Center, <a href=\"https://taxpolicycenter.org/briefing-book/how-does-corporate-income-tax-work\">How does the corporate income tax work?</a></li><li id=\"fn-19\">Congressional Budget Office, <a href=\"https://www.cbo.gov/budget-options/62998\">Option: Increase the Corporate Income Tax Rate</a></li><li id=\"fn-20\">Tax Policy Center, <a href=\"https://taxpolicycenter.org/briefing-book/what-vat\">What is a VAT?</a></li><li id=\"fn-21\">Tax Policy Center, <a href=\"https://taxpolicycenter.org/briefing-book/how-would-vat-be-collected\">How would a VAT be collected?</a></li><li id=\"fn-22\">Congressional Budget Office, <a href=\"https://www.cbo.gov/budget-options/63007\">Option: Impose a Value-Added Tax</a></li><li id=\"fn-23\">Tax Policy Center, <a href=\"https://www.taxpolicycenter.org/briefing-book/what-carbon-tax\">What is a carbon tax?</a></li><li id=\"fn-24\">Congressional Budget Office, <a href=\"https://www.cbo.gov/budget-options/63008\">Option: Impose a Tax on Emissions of Greenhouse Gases</a></li><li id=\"fn-25\">Congressional Research Service, <a href=\"https://www.everycrsreport.com/reports/IF11030.html\">U.S. Tariff Policy: Overview</a></li><li id=\"fn-26\">USAFacts, <a href=\"https://usafacts.org/articles/what-are-tariffs-and-how-do-they-work/\">What are tariffs and how do they work?</a></li><li id=\"fn-27\">Congressional Budget Office, <a href=\"https://www.cbo.gov/system/files/2020-12/56780-Net-Interest-Primer.pdf\">Net interest primer, December 2020</a></li><li id=\"fn-28\">Government Accountability Office, <a href=\"https://www.gao.gov/products/gao-27-108795\">Audit of the federal debt schedules, fiscal 2026</a></li><li id=\"fn-29\">Congressional Budget Office, <a href=\"https://www.cbo.gov/publication/62105\">The Budget and Economic Outlook: 2026 to 2036</a></li><li id=\"fn-30\">Congressional Budget Office, <a href=\"https://www.cbo.gov/publication/56542\">An Update to the Budget Outlook: 2020 to 2030</a></li><li id=\"fn-31\">Congressional Budget Office, <a href=\"https://www.cbo.gov/budget-options/62966\">Option: Raise the Full Retirement Age for Social Security</a></li><li id=\"fn-32\">Congressional Budget Office, <a href=\"https://www.cbo.gov/budget-options/62964\">Option: Reduce Social Security Benefits for High Earners</a></li><li id=\"fn-33\">Congressional Budget Office, <a href=\"https://www.cbo.gov/budget-options/62965\">Option: Establish a Uniform Social Security Benefit</a></li><li id=\"fn-34\">Congressional Budget Office, <a href=\"https://www.cbo.gov/budget-options/62969\">Option: Use an Alternative Measure of Inflation to Index Social Security and Other Mandatory Programs</a></li><li id=\"fn-35\">Congressional Budget Office, <a href=\"https://www.cbo.gov/budget-options/62967\">Option: Require Disability Insurance Applicants to Have Worked More in Recent Years</a></li><li id=\"fn-36\">Congressional Budget Office, <a href=\"https://www.cbo.gov/budget-options/62957\">Option: Increase the Premiums Paid for Medicare Part B</a></li><li id=\"fn-37\">Congressional Budget Office, <a href=\"https://www.cbo.gov/budget-options/62962\">Option: Modify Payments to Medicare Advantage Plans</a></li><li id=\"fn-38\">Congressional Budget Office, <a href=\"https://www.cbo.gov/budget-options/62961\">Option: Reduce Payments for Hospital Outpatient Departments</a></li><li id=\"fn-39\">Congressional Budget Office, <a href=\"https://www.cbo.gov/budget-options/62956\">Option: Consolidate and Limit Medicare Payments for Graduate Medical Education</a></li><li id=\"fn-40\">Congressional Budget Office, <a href=\"https://www.cbo.gov/budget-options/62955\">Option: Reduce Medicare’s Coverage of Bad Debt</a></li><li id=\"fn-41\">Congressional Budget Office, <a href=\"https://www.cbo.gov/budget-options/54733\">Option: Raise the Age of Eligibility for Medicare to 67 (2018)</a></li><li id=\"fn-42\">Congressional Budget Office, <a href=\"https://www.cbo.gov/budget-options/62992\">Option: Increase the Tax Rates on Long-Term Capital Gains and Qualified Dividends</a></li><li id=\"fn-43\">Congressional Budget Office, <a href=\"https://www.cbo.gov/budget-options/56861\">Option: Increase the Payroll Tax Rate for Social Security (2020)</a></li><li id=\"fn-44\">Congressional Budget Office, <a href=\"https://www.cbo.gov/budget-options/56860\">Option: Increase the Payroll Tax Rate for Medicare Hospital Insurance (2020)</a></li><li id=\"fn-45\">Congressional Budget Office, <a href=\"https://www.cbo.gov/budget-options/63006\">Option: Increase Excise Taxes on Motor Fuels and Adjust Them for Inflation</a></li><li id=\"fn-46\">Congressional Budget Office, <a href=\"https://www.cbo.gov/budget-options/63010\">Option: Increase Tariff Rates</a></li></ol></footer>\n<div id=\"tip\" role=\"tooltip\" hidden=\"\"></div>\n\n",
+ "text": "Tobalancethebudget,find$1.99trillionayearInfiscal20261thefederalgovernmentspent$7.40trillionandcollected$5.40trillion,leavingagapworth6.2%ofGDP4.Movetheleverstoclosethegap.Hoverortapanydottedtermforadefinition.Spending$7.40trillionInterest1,052SocialSecurity1,667Medicare1,073Defense965Medicaid723Incomesupport694Veterans416Otherhealth303Allotherprograms503Revenue$5.40trillionIncometax2,846Payrolltaxes1,754Corporatetax381Tariffs173Other249Deficit1,993$1.99trillionshortSpending$0·Revenue$0UndoResetGoalBalancedbudgetDeficitof3%ofGDPTryaplanCuteveryprogram31%Spareseniors,veterans,defenseEliminatesmallerprogramsTaxesonlyEverybenefitreformHalfcuts,halftaxesCopymyplanSocialSecurityandMedicarePoliciesCBOhasscored.11Savingsareforthetenthyear,2036,scaledto2026,becausemostphaseinslowly.SocialSecurity5731$1,667BRaisefullretirementageto7031OffBenefitformulafornewretirees3233CurrentlawTrimtop30%ofearners,over9yearsTrimtophalfofearners,over9yearsTrimtophalfofearners,over5yearsFlatbenefit,150%ofpovertylineFlatbenefit,125%ofpovertylineSlowercost-of-livingincreases34OffStricterdisabilityworkrule35OffChangeallbenefitsatonce0%Medicare389$1,073BRaiseMedicareageto6741OffPartBpremiumshare36now25%ofcost25%CutMedicareAdvantagerates9370%Equalpayforoutpatientcare38OffCapteachinghospitalpayments39OffStopcoveringbaddebt40OffChangeallMedicarespendingatonce0%$1,052billioninnetinterestislocked.Itisowedondebtalreadyissued,sonobudgetvotecancutitdirectly.Italoneismorethanhalfthedeficit.Interestrateonthedebt27283.4%Notapolicychoice,butitmatters.Nowabout3.4%.OtherprogramsChangeeachprogram's2026outlays1byapercentage.Defense5$965B0%Medicaid810$723B0%Incomesupport56$694B0%Veterans5$416B0%Otherhealth15$303B0%Transportation5$143B0%Justiceandborder56$110B0%Educationandtraining56$108B0%Foreignaffairs56$48B0%Scienceandspace5$40B0%Everythingelse56$210B0%TaxratesSettherate.Yieldsareofficialestimatesscaledto2026.Incometax,bottomthreebrackets121410,12,22%Incometax,middletwo121424,32%Incometax,toptwo121435,37%Capitalgains420,15,20%Corporateincometax1819now21%21%SocialSecuritypayrolltax151643now12.4%12.4%RemoveSocialSecuritywagecap1617OffMedicarepayrolltax151644now2.9%2.9%Value-addedtax202122nonetoday0%Averagetariff13252646nowabout10%10%Gastax45now18.4¢agallon18.4¢Carbontax2324nonetoday$0atonNosingleprogramisbigenoughShareofthedeficit23closedbyeliminatingaprogramcompletely.Theyellowlineisabalancedbudget.SocialSecurity84%Medicare54%Defense48%Medicaid36%Incomesupport35%Veterans21%Otherhealth15%Everythingelse11%Transportation7%Justiceandborder6%Educationandtraining5%Foreignaffairs2%Scienceandspace2%BenefitreformsstartsmallShareofthedeficiteachpolicyclosesatitsCBO-testedsetting,onthesamescale.Flatbenefit(125%)6.6%PartBpremium35%3.5%Advantagerates−10%3.1%Slowercost-of-living2.2%Retirementage701.7%Outpatientprices1.0%Teachinghospitals0.9%Disabilityworkrule0.4%Medicareage670.4%Baddebt0.2%Alltentogether20%NosingletaxgetsthereeasilyTherateeachtaxwouldneedalone,ifeverystepraisedasmuchasthefirst.Peopleandcompaniesrespond,sotruefigureswouldbehigher.Incometax,everybracket27%to54%Value-addedtax25%SocialSecuritypayrolltax34%Medicarepayrolltax21%Averagetariff107%GastaxAbout$14agallonCarbontaxAbout$640atonIncometax,toptwobracketsImpossible(over100%)CorporateincometaxImpossible(over100%)CapitalgainsImpossible(over100%)RemoveSocialSecuritywagecapCloses8%atmostHowthenumbersworkStartingpoint.Actualfiscal2026totalsbyfunction,October2025toSeptember2026.1CustomsdutieswereloweredbyrefundsoftariffstheSupremeCourtstruckdown,about$126billion.3SocialSecurityandMedicarepoliciesuseCBOscores.Mostapplyonlytonewretirees,sosavingsstartnearzeroandkeepgrowingfordecades.Thepagetakesthetenth-yearfigure,2036,andscalesitbyGDP29(2026÷2036=0.683).TheMedicareageestimatedatesfrom2018andcoversitssixthyear.Policiesthatoverlaparesimplyadded,whichoverstatesthetotal.Otherspendingleversarearithmetic.A10%cutsaves10%ofoutlays.Realcutsneedchangesinlawandusuallyphaseinoveryears.Taxleversusepublishedestimates.TheycomefromCBO'sDecember2026optionsreport,11withtaxfigureslargelyfromtheJointCommitteeonTaxation.Mosttakethe2029yield,whenthechangeisfullyrunning,andscalesitbyprojectedGDP29(2026÷2029=0.886).MovingfurtherthanCBOtestedextendsastraightline,andtheleversaysso.CBOscoresincometaxratesingroupsofbrackets,sotheslidersmovethosegroups.PayrollrateyieldscomefromitsDecember2020estimatesfor2026,4344scaledbyGDPasprojectedthen30andnow.ThetariffleverstartsfromCBO's10%averagerate,while2026collectionswerehelddownbyrefunds.Whatisleftout.Theeffectofyourplanongrowth,jobsandinterestrates,overlapbetweenlevers,andtheinterestsavedbyborrowingless.Changesnear$2trillion,about6%ofGDP,wouldmovetheeconomyagreatdeal.Treatresultsasasenseofscale,notaforecast.The3%goaluses2026GDPofabout$32.1trillion.Oneyearonly.CBOprojectslargerdeficitslater,reaching$3.1trillionin2036initsFebruary2026outlook.29Aplanthatbalances2026wouldnotstaybalancedonitsown.Smallprint.The\"allotherprograms\"barisnetof$155billioninoffsettingreceipts126,whichhavenolever.Interest-ratechangesapplytothe$32.4trillionofdebtheldbythepublic28asifallofitrepricedatonce.FootnotesU.S.Treasury,MonthlyTreasuryStatement,September2026GovernmentAccountabilityOffice,AGlossaryofTermsUsedintheFederalBudgetProcessCongressionalBudgetOffice,MonthlyBudgetReview:SummaryforFiscalYear2026BureauofEconomicAnalysis,Glossary:GrossdomesticproductHouseBudgetCommitteeDemocrats,BudgetFunctionsCongressionalResearchService,FunctionalCategoriesoftheFederalBudgetSocialSecurityAdministration,MonthlyStatisticalSnapshot,November2026DepartmentofHealthandHumanServices,WhatisthedifferencebetweenMedicareandMedicaid?KFF,MedicareAdvantagein2026:EnrollmentUpdateandKeyTrendsMedicaid.gov,MedicaidandCHIPEnrollmentSnapshot,August2026CongressionalBudgetOffice,OptionsforReducingtheDeficit:2027to2036InternalRevenueService,Taxinflationadjustmentsfortaxyear2026CongressionalBudgetOffice,UpdatedBudgetaryProjectionsofTariffsasofJuly31,2026CongressionalBudgetOffice,Option:IncreaseIndividualIncomeTaxRatesonOrdinaryIncomeTaxPolicyCenter,Whatarethemajorfederalpayrolltaxes,andhowmuchmoneydotheyraise?SocialSecurityAdministration,ContributionandBenefitBaseCongressionalBudgetOffice,Option:SubjectAllEarningstotheSocialSecurityPayrollTaxTaxPolicyCenter,Howdoesthecorporateincometaxwork?CongressionalBudgetOffice,Option:IncreasetheCorporateIncomeTaxRateTaxPolicyCenter,WhatisaVAT?TaxPolicyCenter,HowwouldaVATbecollected?CongressionalBudgetOffice,Option:ImposeaValue-AddedTaxTaxPolicyCenter,Whatisacarbontax?CongressionalBudgetOffice,Option:ImposeaTaxonEmissionsofGreenhouseGasesCongressionalResearchService,U.S.TariffPolicy:OverviewUSAFacts,Whataretariffsandhowdotheywork?CongressionalBudgetOffice,Netinterestprimer,December2020GovernmentAccountabilityOffice,Auditofthefederaldebtschedules,fiscal2026CongressionalBudgetOffice,TheBudgetandEconomicOutlook:2026to2036CongressionalBudgetOffice,AnUpdatetotheBudgetOutlook:2020to2030CongressionalBudgetOffice,Option:RaisetheFullRetirementAgeforSocialSecurityCongressionalBudgetOffice,Option:ReduceSocialSecurityBenefitsforHighEarnersCongressionalBudgetOffice,Option:EstablishaUniformSocialSecurityBenefitCongressionalBudgetOffice,Option:UseanAlternativeMeasureofInflationtoIndexSocialSecurityandOtherMandatoryProgramsCongressionalBudgetOffice,Option:RequireDisabilityInsuranceApplicantstoHaveWorkedMoreinRecentYearsCongressionalBudgetOffice,Option:IncreasethePremiumsPaidforMedicarePartBCongressionalBudgetOffice,Option:ModifyPaymentstoMedicareAdvantagePlansCongressionalBudgetOffice,Option:ReducePaymentsforHospitalOutpatientDepartmentsCongressionalBudgetOffice,Option:ConsolidateandLimitMedicarePaymentsforGraduateMedicalEducationCongressionalBudgetOffice,Option:ReduceMedicare’sCoverageofBadDebtCongressionalBudgetOffice,Option:RaisetheAgeofEligibilityforMedicareto67(2018)CongressionalBudgetOffice,Option:IncreasetheTaxRatesonLong-TermCapitalGainsandQualifiedDividendsCongressionalBudgetOffice,Option:IncreasethePayrollTaxRateforSocialSecurity(2020)CongressionalBudgetOffice,Option:IncreasethePayrollTaxRateforMedicareHospitalInsurance(2020)CongressionalBudgetOffice,Option:IncreaseExciseTaxesonMotorFuelsandAdjustThemforInflationCongressionalBudgetOffice,Option:IncreaseTariffRates",
+ "links": [
+  {
+   "href": "#fn-1",
+   "text": "1"
+  },
+  {
+   "href": "#fn-4",
+   "text": "4"
+  },
+  {
+   "href": "#fn-11",
+   "text": "11"
+  },
+  {
+   "href": "#fn-5",
+   "text": "5"
+  },
+  {
+   "href": "#fn-7",
+   "text": "7"
+  },
+  {
+   "href": "#fn-31",
+   "text": "31"
+  },
+  {
+   "href": "#fn-31",
+   "text": "31"
+  },
+  {
+   "href": "#fn-32",
+   "text": "32"
+  },
+  {
+   "href": "#fn-33",
+   "text": "33"
+  },
+  {
+   "href": "#fn-34",
+   "text": "34"
+  },
+  {
+   "href": "#fn-35",
+   "text": "35"
+  },
+  {
+   "href": "#fn-3",
+   "text": "3"
+  },
+  {
+   "href": "#fn-8",
+   "text": "8"
+  },
+  {
+   "href": "#fn-9",
+   "text": "9"
+  },
+  {
+   "href": "#fn-41",
+   "text": "41"
+  },
+  {
+   "href": "#fn-36",
+   "text": "36"
+  },
+  {
+   "href": "#fn-9",
+   "text": "9"
+  },
+  {
+   "href": "#fn-37",
+   "text": "37"
+  },
+  {
+   "href": "#fn-38",
+   "text": "38"
+  },
+  {
+   "href": "#fn-39",
+   "text": "39"
+  },
+  {
+   "href": "#fn-40",
+   "text": "40"
+  },
+  {
+   "href": "#fn-27",
+   "text": "27"
+  },
+  {
+   "href": "#fn-28",
+   "text": "28"
+  },
+  {
+   "href": "#fn-1",
+   "text": "1"
+  },
+  {
+   "href": "#fn-5",
+   "text": "5"
+  },
+  {
+   "href": "#fn-8",
+   "text": "8"
+  },
+  {
+   "href": "#fn-10",
+   "text": "10"
+  },
+  {
+   "href": "#fn-5",
+   "text": "5"
+  },
+  {
+   "href": "#fn-6",
+   "text": "6"
+  },
+  {
+   "href": "#fn-5",
+   "text": "5"
+  },
+  {
+   "href": "#fn-1",
+   "text": "1"
+  },
+  {
+   "href": "#fn-5",
+   "text": "5"
+  },
+  {
+   "href": "#fn-5",
+   "text": "5"
+  },
+  {
+   "href": "#fn-5",
+   "text": "5"
+  },
+  {
+   "href": "#fn-6",
+   "text": "6"
+  },
+  {
+   "href": "#fn-5",
+   "text": "5"
+  },
+  {
+   "href": "#fn-6",
+   "text": "6"
+  },
+  {
+   "href": "#fn-5",
+   "text": "5"
+  },
+  {
+   "href": "#fn-6",
+   "text": "6"
+  },
+  {
+   "href": "#fn-5",
+   "text": "5"
+  },
+  {
+   "href": "#fn-5",
+   "text": "5"
+  },
+  {
+   "href": "#fn-6",
+   "text": "6"
+  },
+  {
+   "href": "#fn-12",
+   "text": "12"
+  },
+  {
+   "href": "#fn-14",
+   "text": "14"
+  },
+  {
+   "href": "#fn-12",
+   "text": "12"
+  },
+  {
+   "href": "#fn-14",
+   "text": "14"
+  },
+  {
+   "href": "#fn-12",
+   "text": "12"
+  },
+  {
+   "href": "#fn-14",
+   "text": "14"
+  },
+  {
+   "href": "#fn-42",
+   "text": "42"
+  },
+  {
+   "href": "#fn-18",
+   "text": "18"
+  },
+  {
+   "href": "#fn-19",
+   "text": "19"
+  },
+  {
+   "href": "#fn-15",
+   "text": "15"
+  },
+  {
+   "href": "#fn-16",
+   "text": "16"
+  },
+  {
+   "href": "#fn-43",
+   "text": "43"
+  },
+  {
+   "href": "#fn-16",
+   "text": "16"
+  },
+  {
+   "href": "#fn-17",
+   "text": "17"
+  },
+  {
+   "href": "#fn-15",
+   "text": "15"
+  },
+  {
+   "href": "#fn-16",
+   "text": "16"
+  },
+  {
+   "href": "#fn-44",
+   "text": "44"
+  },
+  {
+   "href": "#fn-20",
+   "text": "20"
+  },
+  {
+   "href": "#fn-21",
+   "text": "21"
+  },
+  {
+   "href": "#fn-22",
+   "text": "22"
+  },
+  {
+   "href": "#fn-13",
+   "text": "13"
+  },
+  {
+   "href": "#fn-25",
+   "text": "25"
+  },
+  {
+   "href": "#fn-26",
+   "text": "26"
+  },
+  {
+   "href": "#fn-46",
+   "text": "46"
+  },
+  {
+   "href": "#fn-45",
+   "text": "45"
+  },
+  {
+   "href": "#fn-23",
+   "text": "23"
+  },
+  {
+   "href": "#fn-24",
+   "text": "24"
+  },
+  {
+   "href": "#fn-2",
+   "text": "2"
+  },
+  {
+   "href": "#fn-3",
+   "text": "3"
+  },
+  {
+   "href": "#fn-1",
+   "text": "1"
+  },
+  {
+   "href": "#fn-3",
+   "text": "3"
+  },
+  {
+   "href": "#fn-29",
+   "text": "29"
+  },
+  {
+   "href": "#fn-11",
+   "text": "11"
+  },
+  {
+   "href": "#fn-29",
+   "text": "29"
+  },
+  {
+   "href": "#fn-43",
+   "text": "43"
+  },
+  {
+   "href": "#fn-44",
+   "text": "44"
+  },
+  {
+   "href": "#fn-30",
+   "text": "30"
+  },
+  {
+   "href": "#fn-29",
+   "text": "29"
+  },
+  {
+   "href": "#fn-1",
+   "text": "1"
+  },
+  {
+   "href": "#fn-2",
+   "text": "2"
+  },
+  {
+   "href": "#fn-6",
+   "text": "6"
+  },
+  {
+   "href": "#fn-28",
+   "text": "28"
+  },
+  {
+   "href": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+   "text": "Monthly Treasury Statement, September 2026"
+  },
+  {
+   "href": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-05-734SP/html/GAOREPORTS-GAO-05-734SP.htm",
+   "text": "A Glossary of Terms Used in the Federal Budget Process"
+  },
+  {
+   "href": "https://www.cbo.gov/publication/61986",
+   "text": "Monthly Budget Review: Summary for Fiscal Year 2026"
+  },
+  {
+   "href": "https://bea.gov/help/glossary/gross-domestic-product-gdp",
+   "text": "Glossary: Gross domestic product"
+  },
+  {
+   "href": "https://democrats-budget.house.gov/budgets/budget-functions",
+   "text": "Budget Functions"
+  },
+  {
+   "href": "https://www.everycrsreport.com/reports/98-280.html",
+   "text": "Functional Categories of the Federal Budget"
+  },
+  {
+   "href": "https://www.ssa.gov/policy/docs/quickfacts/stat_snapshot/",
+   "text": "Monthly Statistical Snapshot, November 2026"
+  },
+  {
+   "href": "https://www.hhs.gov/answers/medicare-and-medicaid/what-is-the-difference-between-medicare-medicaid",
+   "text": "What is the difference between Medicare and Medicaid?"
+  },
+  {
+   "href": "https://www.kff.org/medicare/medicare-advantage-in-2026-enrollment-update-and-key-trends/",
+   "text": "Medicare Advantage in 2026: Enrollment Update and Key Trends"
+  },
+  {
+   "href": "https://www.medicaid.gov/resources-for-states/downloads/eligib-oper-and-enrol-snap-aug2026.pdf",
+   "text": "Medicaid and CHIP Enrollment Snapshot, August 2026"
+  },
+  {
+   "href": "https://www.cbo.gov/publication/62259",
+   "text": "Options for Reducing the Deficit: 2027 to 2036"
+  },
+  {
+   "href": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+   "text": "Tax inflation adjustments for tax year 2026"
+  },
+  {
+   "href": "https://www.cbo.gov/publication/62704",
+   "text": "Updated Budgetary Projections of Tariffs as of July 31, 2026"
+  },
+  {
+   "href": "https://www.cbo.gov/budget-options/62984",
+   "text": "Option: Increase Individual Income Tax Rates on Ordinary Income"
+  },
+  {
+   "href": "https://www.taxpolicycenter.org/briefing-book/what-are-major-federal-payroll-taxes-and-how-much-money-do-they-raise",
+   "text": "What are the major federal payroll taxes, and how much money do they raise?"
+  },
+  {
+   "href": "https://www.ssa.gov/OACT/COLA/cbb.html",
+   "text": "Contribution and Benefit Base"
+  },
+  {
+   "href": "https://www.cbo.gov/budget-options/62996",
+   "text": "Option: Subject All Earnings to the Social Security Payroll Tax"
+  },
+  {
+   "href": "https://taxpolicycenter.org/briefing-book/how-does-corporate-income-tax-work",
+   "text": "How does the corporate income tax work?"
+  },
+  {
+   "href": "https://www.cbo.gov/budget-options/62998",
+   "text": "Option: Increase the Corporate Income Tax Rate"
+  },
+  {
+   "href": "https://taxpolicycenter.org/briefing-book/what-vat",
+   "text": "What is a VAT?"
+  },
+  {
+   "href": "https://taxpolicycenter.org/briefing-book/how-would-vat-be-collected",
+   "text": "How would a VAT be collected?"
+  },
+  {
+   "href": "https://www.cbo.gov/budget-options/63007",
+   "text": "Option: Impose a Value-Added Tax"
+  },
+  {
+   "href": "https://www.taxpolicycenter.org/briefing-book/what-carbon-tax",
+   "text": "What is a carbon tax?"
+  },
+  {
+   "href": "https://www.cbo.gov/budget-options/63008",
+   "text": "Option: Impose a Tax on Emissions of Greenhouse Gases"
+  },
+  {
+   "href": "https://www.everycrsreport.com/reports/IF11030.html",
+   "text": "U.S. Tariff Policy: Overview"
+  },
+  {
+   "href": "https://usafacts.org/articles/what-are-tariffs-and-how-do-they-work/",
+   "text": "What are tariffs and how do they work?"
+  },
+  {
+   "href": "https://www.cbo.gov/system/files/2020-12/56780-Net-Interest-Primer.pdf",
+   "text": "Net interest primer, December 2020"
+  },
+  {
+   "href": "https://www.gao.gov/products/gao-27-108795",
+   "text": "Audit of the federal debt schedules, fiscal 2026"
+  },
+  {
+   "href": "https://www.cbo.gov/publication/62105",
+   "text": "The Budget and Economic Outlook: 2026 to 2036"
+  },
+  {
+   "href": "https://www.cbo.gov/publication/56542",
+   "text": "An Update to the Budget Outlook: 2020 to 2030"
+  },
+  {
+   "href": "https://www.cbo.gov/budget-options/62966",
+   "text": "Option: Raise the Full Retirement Age for Social Security"
+  },
+  {
+   "href": "https://www.cbo.gov/budget-options/62964",
+   "text": "Option: Reduce Social Security Benefits for High Earners"
+  },
+  {
+   "href": "https://www.cbo.gov/budget-options/62965",
+   "text": "Option: Establish a Uniform Social Security Benefit"
+  },
+  {
+   "href": "https://www.cbo.gov/budget-options/62969",
+   "text": "Option: Use an Alternative Measure of Inflation to Index Social Security and Other Mandatory Programs"
+  },
+  {
+   "href": "https://www.cbo.gov/budget-options/62967",
+   "text": "Option: Require Disability Insurance Applicants to Have Worked More in Recent Years"
+  },
+  {
+   "href": "https://www.cbo.gov/budget-options/62957",
+   "text": "Option: Increase the Premiums Paid for Medicare Part B"
+  },
+  {
+   "href": "https://www.cbo.gov/budget-options/62962",
+   "text": "Option: Modify Payments to Medicare Advantage Plans"
+  },
+  {
+   "href": "https://www.cbo.gov/budget-options/62961",
+   "text": "Option: Reduce Payments for Hospital Outpatient Departments"
+  },
+  {
+   "href": "https://www.cbo.gov/budget-options/62956",
+   "text": "Option: Consolidate and Limit Medicare Payments for Graduate Medical Education"
+  },
+  {
+   "href": "https://www.cbo.gov/budget-options/62955",
+   "text": "Option: Reduce Medicare’s Coverage of Bad Debt"
+  },
+  {
+   "href": "https://www.cbo.gov/budget-options/54733",
+   "text": "Option: Raise the Age of Eligibility for Medicare to 67 (2018)"
+  },
+  {
+   "href": "https://www.cbo.gov/budget-options/62992",
+   "text": "Option: Increase the Tax Rates on Long-Term Capital Gains and Qualified Dividends"
+  },
+  {
+   "href": "https://www.cbo.gov/budget-options/56861",
+   "text": "Option: Increase the Payroll Tax Rate for Social Security (2020)"
+  },
+  {
+   "href": "https://www.cbo.gov/budget-options/56860",
+   "text": "Option: Increase the Payroll Tax Rate for Medicare Hospital Insurance (2020)"
+  },
+  {
+   "href": "https://www.cbo.gov/budget-options/63006",
+   "text": "Option: Increase Excise Taxes on Motor Fuels and Adjust Them for Inflation"
+  },
+  {
+   "href": "https://www.cbo.gov/budget-options/63010",
+   "text": "Option: Increase Tariff Rates"
+  }
+ ],
+ "hooks": [
+  {
+   "key": "term:fy",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:gdp",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:out",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "segment:ir",
+   "role": null,
+   "tabindex": "0",
+   "label": "Interest, $1,052 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "segment:ss",
+   "role": null,
+   "tabindex": "0",
+   "label": "Social Security, $1,667 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "segment:mc",
+   "role": null,
+   "tabindex": "0",
+   "label": "Medicare, $1,073 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "segment:nd",
+   "role": null,
+   "tabindex": "0",
+   "label": "Defense, $965 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "segment:md",
+   "role": null,
+   "tabindex": "0",
+   "label": "Medicaid, $723 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "segment:is",
+   "role": null,
+   "tabindex": "0",
+   "label": "Income support, $694 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "segment:va",
+   "role": null,
+   "tabindex": "0",
+   "label": "Veterans, $416 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "segment:he",
+   "role": null,
+   "tabindex": "0",
+   "label": "Other health, $303 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "segment:all",
+   "role": null,
+   "tabindex": "0",
+   "label": "All other programs, $503 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "term:rec",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "segment:it",
+   "role": null,
+   "tabindex": "0",
+   "label": "Income tax, $2,846 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "segment:ptx",
+   "role": null,
+   "tabindex": "0",
+   "label": "Payroll taxes, $1,754 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "segment:co",
+   "role": null,
+   "tabindex": "0",
+   "label": "Corporate tax, $381 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "segment:cu",
+   "role": null,
+   "tabindex": "0",
+   "label": "Tariffs, $173 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "segment:oth",
+   "role": null,
+   "tabindex": "0",
+   "label": "Other, $249 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "segment:def",
+   "role": null,
+   "tabindex": "0",
+   "label": "Deficit, $1,993 billion",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "term:ss",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:fra",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:fm",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:col",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:di",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:mc",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:ag",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:pb",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:ma",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:op",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:gm",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:bd",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:ir",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:out",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:nd",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:md",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:is",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:va",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:he",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:tr",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:ju",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:ed",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:fa",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:sc",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:ot",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:b1",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:b2",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:b3",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:cg",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:co",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:sr",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:cap",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:hi",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:vt",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:cu",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:gs",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:cb",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:def",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "term:off",
+   "role": "button",
+   "tabindex": "0",
+   "label": null,
+   "describedby": "tip",
+   "term": true
+  },
+  {
+   "key": "control:fra",
+   "role": null,
+   "tabindex": null,
+   "label": "Raise full retirement age to 70",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:fm",
+   "role": null,
+   "tabindex": null,
+   "label": "Benefit formula for new retirees",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:col",
+   "role": null,
+   "tabindex": null,
+   "label": "Slower cost-of-living increases",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:di",
+   "role": null,
+   "tabindex": null,
+   "label": "Stricter disability work rule",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:ss",
+   "role": null,
+   "tabindex": null,
+   "label": "Change all benefits at once",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:ag",
+   "role": null,
+   "tabindex": null,
+   "label": "Raise Medicare age to 67",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:pb",
+   "role": null,
+   "tabindex": null,
+   "label": "Part B premium share",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:ma",
+   "role": null,
+   "tabindex": null,
+   "label": "Cut Medicare Advantage rates",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:op",
+   "role": null,
+   "tabindex": null,
+   "label": "Equal pay for outpatient care",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:gm",
+   "role": null,
+   "tabindex": null,
+   "label": "Cap teaching hospital payments",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:bd",
+   "role": null,
+   "tabindex": null,
+   "label": "Stop covering bad debt",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:mc",
+   "role": null,
+   "tabindex": null,
+   "label": "Change all Medicare spending at once",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:ir",
+   "role": null,
+   "tabindex": null,
+   "label": "Interest rate on the debt",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:nd",
+   "role": null,
+   "tabindex": null,
+   "label": "Defense",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:md",
+   "role": null,
+   "tabindex": null,
+   "label": "Medicaid",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:is",
+   "role": null,
+   "tabindex": null,
+   "label": "Income support",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:va",
+   "role": null,
+   "tabindex": null,
+   "label": "Veterans",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:he",
+   "role": null,
+   "tabindex": null,
+   "label": "Other health",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:tr",
+   "role": null,
+   "tabindex": null,
+   "label": "Transportation",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:ju",
+   "role": null,
+   "tabindex": null,
+   "label": "Justice and border",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:ed",
+   "role": null,
+   "tabindex": null,
+   "label": "Education and training",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:fa",
+   "role": null,
+   "tabindex": null,
+   "label": "Foreign affairs",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:sc",
+   "role": null,
+   "tabindex": null,
+   "label": "Science and space",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:ot",
+   "role": null,
+   "tabindex": null,
+   "label": "Everything else",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:b1",
+   "role": null,
+   "tabindex": null,
+   "label": "Income tax, bottom three brackets",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:b2",
+   "role": null,
+   "tabindex": null,
+   "label": "Income tax, middle two",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:b3",
+   "role": null,
+   "tabindex": null,
+   "label": "Income tax, top two",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:cg",
+   "role": null,
+   "tabindex": null,
+   "label": "Capital gains",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:co",
+   "role": null,
+   "tabindex": null,
+   "label": "Corporate income tax",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:sr",
+   "role": null,
+   "tabindex": null,
+   "label": "Social Security payroll tax",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:cap",
+   "role": null,
+   "tabindex": null,
+   "label": "Remove Social Security wage cap",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:hi",
+   "role": null,
+   "tabindex": null,
+   "label": "Medicare payroll tax",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:vt",
+   "role": null,
+   "tabindex": null,
+   "label": "Value-added tax",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:cu",
+   "role": null,
+   "tabindex": null,
+   "label": "Average tariff",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:gs",
+   "role": null,
+   "tabindex": null,
+   "label": "Gas tax",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "control:cb",
+   "role": null,
+   "tabindex": null,
+   "label": "Carbon tax",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-1",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 1",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-4",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 4",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-11",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 11",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-5",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 5",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-7",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 7",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-31",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 31",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-31",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 31",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-32",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 32",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-33",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 33",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-34",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 34",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-35",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 35",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-3",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 3",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-8",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 8",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-9",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 9",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-41",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 41",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-36",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 36",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-9",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 9",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-37",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 37",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-38",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 38",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-39",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 39",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-40",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 40",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-27",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 27",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-28",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 28",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-1",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 1",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-5",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 5",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-8",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 8",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-10",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 10",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-5",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 5",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-6",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 6",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-5",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 5",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-1",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 1",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-5",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 5",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-5",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 5",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-5",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 5",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-6",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 6",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-5",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 5",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-6",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 6",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-5",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 5",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-6",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 6",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-5",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 5",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-5",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 5",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-6",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 6",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-12",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 12",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-14",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 14",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-12",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 12",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-14",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 14",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-12",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 12",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-14",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 14",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-42",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 42",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-18",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 18",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-19",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 19",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-15",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 15",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-16",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 16",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-43",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 43",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-16",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 16",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-17",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 17",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-15",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 15",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-16",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 16",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-44",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 44",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-20",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 20",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-21",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 21",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-22",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 22",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-13",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 13",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-25",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 25",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-26",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 26",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-46",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 46",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-45",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 45",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-23",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 23",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-24",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 24",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-2",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 2",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-3",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 3",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-1",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 1",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-3",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 3",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-29",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 29",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-11",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 11",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-29",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 29",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-43",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 43",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-44",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 44",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-30",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 30",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-29",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 29",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-1",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 1",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-2",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 2",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-6",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 6",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:#fn-28",
+   "role": null,
+   "tabindex": null,
+   "label": "Footnote 28",
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-05-734SP/html/GAOREPORTS-GAO-05-734SP.htm",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/publication/61986",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://bea.gov/help/glossary/gross-domestic-product-gdp",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://democrats-budget.house.gov/budgets/budget-functions",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.everycrsreport.com/reports/98-280.html",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.ssa.gov/policy/docs/quickfacts/stat_snapshot/",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.hhs.gov/answers/medicare-and-medicaid/what-is-the-difference-between-medicare-medicaid",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.kff.org/medicare/medicare-advantage-in-2026-enrollment-update-and-key-trends/",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.medicaid.gov/resources-for-states/downloads/eligib-oper-and-enrol-snap-aug2026.pdf",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/publication/62259",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/publication/62704",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62984",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.taxpolicycenter.org/briefing-book/what-are-major-federal-payroll-taxes-and-how-much-money-do-they-raise",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.ssa.gov/OACT/COLA/cbb.html",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62996",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://taxpolicycenter.org/briefing-book/how-does-corporate-income-tax-work",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62998",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://taxpolicycenter.org/briefing-book/what-vat",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://taxpolicycenter.org/briefing-book/how-would-vat-be-collected",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/63007",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.taxpolicycenter.org/briefing-book/what-carbon-tax",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/63008",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.everycrsreport.com/reports/IF11030.html",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://usafacts.org/articles/what-are-tariffs-and-how-do-they-work/",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/system/files/2020-12/56780-Net-Interest-Primer.pdf",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.gao.gov/products/gao-27-108795",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/publication/62105",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/publication/56542",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62966",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62964",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62965",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62969",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62967",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62957",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62962",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62961",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62956",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62955",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/54733",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/62992",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/56861",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/56860",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/63006",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.cbo.gov/budget-options/63010",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-05-734SP/html/GAOREPORTS-GAO-05-734SP.htm",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://www.everycrsreport.com/reports/98-280.html",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "link:https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-1",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-2",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-3",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-4",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-5",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-6",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-7",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-8",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-9",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-10",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-11",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-12",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-13",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-14",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-15",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-16",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-17",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-18",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-19",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-20",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-21",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-22",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-23",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-24",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-25",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-26",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-27",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-28",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-29",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-30",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-31",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-32",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-33",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-34",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-35",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-36",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-37",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-38",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-39",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-40",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-41",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-42",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-43",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-44",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-45",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  },
+  {
+   "key": "target:fn-46",
+   "role": null,
+   "tabindex": null,
+   "label": null,
+   "describedby": null,
+   "term": false
+  }
+ ],
  "tooltips": [
   {
    "t": "fy",

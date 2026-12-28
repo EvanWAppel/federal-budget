@@ -7,15 +7,7 @@
   },
   "files": {
     "ignoreUnknown": false,
-    "includes": [
-      "**",
-      "!**/*.md",
-      "!legacy",
-      "!dist",
-      "!test/golden",
-      "!src/styles.css",
-      "!index.html"
-    ]
+    "includes": ["**", "!**/*.md", "!legacy", "!dist", "!test/golden", "!index.html"]
   },
   "formatter": {
     "enabled": true,
@@ -41,5 +33,17 @@
         "organizeImports": "on"
       }
     }
-  }
+  },
+  "overrides": [
+    {
+      "includes": ["**/*.css"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noDescendingSpecificity": "off"
+          }
+        }
+      }
+    }
+  ]
 }

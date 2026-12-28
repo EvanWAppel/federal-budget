@@ -78,4 +78,30 @@ describe("view", () => {
     expect(out.levers.sr).toMatchObject({ value: "12.4", checked: null });
     expect(out.goal).toBe(963);
   });
+
+  it("reports the bars' scale: baseline outlays, or a bigger total (v2 scale ticks)", () => {
+    expect(view(boot(null)).scale).toBe(7395.8);
+    // Taxes only raises revenue past baseline outlays, so the bars rescale to fit it.
+    const taxes = reduce(boot(null), { type: "preset", index: 3 });
+    expect(view(taxes).scale).toBeGreaterThan(7395.8);
+    // Revenue sets the scale, so its segments span the full bar.
+    const pct = view(taxes).revenueBar.map((g) => Number(g.width.match(/calc\(([\d.]+)%/)?.[1]));
+    expect(pct.reduce((a, b) => a + b, 0)).toBeCloseTo(100, 6);
+  });
+
+  it("says whether the goal is met (v2 readout color)", () => {
+    expect(view(boot(null)).met).toBe(false);
+    expect(view(reduce(boot(null), { type: "preset", index: 0 })).met).toBe(true);
+    const threePct = reduce(boot(null), { type: "goal", goal: 963 });
+    expect(view(threePct).met).toBe(false);
+  });
+
+  it("flags a lever that widens the gap (v2 amber effect)", () => {
+    const set = (id: string, value: number) =>
+      view(reduce(boot(null), { type: "input", id, value })).levers[id];
+    expect(set("ed", 50)).toMatchObject({ effect: "Adds $54B", widens: true });
+    expect(set("ed", -10)?.widens).toBe(false);
+    expect(set("co", 15)?.widens).toBe(true);
+    expect(view(boot(null)).levers.ed?.widens).toBe(false);
+  });
 });

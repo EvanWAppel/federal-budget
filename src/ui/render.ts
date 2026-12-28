@@ -87,7 +87,10 @@ export function renderStatic(doc: Document): void {
   renderRows(byId(doc, "Z"), p.eliminate);
   renderRows(byId(doc, "Y"), p.reforms);
   byId(doc, "A").innerHTML = p.alone
-    .map(([t, d]) => `<div><dt>${t}</dt><dd>${d}</dd></div>`)
+    .map(
+      ([t, d]) =>
+        `<div><dt>${t}</dt><dd${/^Impossible/.test(d) ? ' class="no"' : ""}>${d}</dd></div>`,
+    )
     .join("");
 }
 
